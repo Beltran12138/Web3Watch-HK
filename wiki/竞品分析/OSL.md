@@ -43,8 +43,8 @@ sources: [OSL官网, SFC公告, BC Group财报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-11-08
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-11-29
 
-- **[OSL Group Powers 2WA's Tokenization of the First USDGO Stablecoin Market-Neutral Strategy Fund](https://www.prnewswire.com/apac/news-releases/osl-group-powers-2was-tokenization-of-the-first-usdgo-stablecoin-market-neutral-strategy-fund-302902264.html)** (2026-10-09 | Alpha 72)
+- **[OSL 集团与华赢证券加强合作，推动香港现货虚拟资产 ETF 实物申购赎回创新服务](https://www.techub.news/articleDetail/66fcccaa-7a1d-4263-9a0d-980ca0904a83)** (2026-11-28 | Alpha 78)
 
 <!-- AUTO_NEWS_END -->
