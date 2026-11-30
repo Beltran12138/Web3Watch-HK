@@ -1,36 +1,36 @@
 {
- "built": "2026-11-30T00:58+08:00",
+ "built": "2026-11-30T08:23+08:00",
  "since": "2026-11-23",
  "log": [
   {
    "topic": "监管",
    "q": "香港 虚拟资产 牌照",
-   "fetched": 26,
+   "fetched": 25,
    "in_window": 16
   },
   {
    "topic": "监管",
    "q": "证监会 虚拟资产 交易平台",
-   "fetched": 22,
+   "fetched": 21,
    "in_window": 12
   },
   {
    "topic": "监管",
    "q": "香港 稳定币 牌照",
-   "fetched": 25,
-   "in_window": 13
+   "fetched": 32,
+   "in_window": 19
   },
   {
    "topic": "监管",
    "q": "Hong Kong SFC virtual asset licence",
    "fetched": 21,
-   "in_window": 17
+   "in_window": 18
   },
   {
    "topic": "监管",
    "q": "Hong Kong stablecoin licence HKMA",
-   "fetched": 22,
-   "in_window": 18
+   "fetched": 21,
+   "in_window": 16
   },
   {
    "topic": "中资券商",
@@ -41,25 +41,25 @@
   {
    "topic": "中资券商",
    "q": "券商 香港 虚拟资产交易 升级",
-   "fetched": 11,
+   "fetched": 13,
    "in_window": 2
   },
   {
    "topic": "中资券商",
    "q": "中资券商 香港 内地客户",
-   "fetched": 15,
+   "fetched": 13,
    "in_window": 0
   },
   {
    "topic": "竞品",
    "q": "HashKey",
-   "fetched": 19,
+   "fetched": 18,
    "in_window": 9
   },
   {
    "topic": "竞品",
    "q": "OSL 数字资产",
-   "fetched": 12,
+   "fetched": 13,
    "in_window": 4
   },
   {
@@ -72,31 +72,31 @@
    "topic": "竞品",
    "q": "HKbitEX OR 香港数字资产交易所",
    "fetched": 12,
-   "in_window": 0
+   "in_window": 1
   },
   {
    "topic": "RWA",
    "q": "香港 RWA 代币化",
-   "fetched": 31,
-   "in_window": 16
+   "fetched": 32,
+   "in_window": 17
   },
   {
    "topic": "RWA",
    "q": "Hong Kong tokenized fund",
-   "fetched": 57,
-   "in_window": 52
+   "fetched": 71,
+   "in_window": 57
   },
   {
    "topic": "机构需求",
    "q": "家族办公室 加密资产 配置 香港",
-   "fetched": 14,
-   "in_window": 4
+   "fetched": 13,
+   "in_window": 3
   },
   {
    "topic": "机构需求",
    "q": "Hong Kong family office crypto allocation",
-   "fetched": 12,
-   "in_window": 0
+   "fetched": 13,
+   "in_window": 1
   },
   {
    "topic": "SFC 新闻稿",
@@ -105,8 +105,113 @@
    "in_window": 5
   }
  ],
- "articles": 170,
+ "articles": 182,
  "stories": [
+  {
+   "id": "日本央行警告稳定币或致全球货币分裂",
+   "title": "日本央行警告稳定币或致全球货币分裂",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T00:00+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "日本央行警告稳定币或致全球货币分裂",
+     "src": "中金网",
+     "url": "https://www.cngold.com.cn/202611309704876386.html",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T00:00+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "blackrocktakesits100mtokenizedfundintoho",
+   "title": "BlackRock takes its $100M tokenized fund into Hong Kong",
+   "date": "2026-11-24",
+   "last": "2026-11-29",
+   "ts": "2026-11-29T20:00+08:00",
+   "topics": [
+    "RWA",
+    "监管"
+   ],
+   "n": 12,
+   "articles": [
+    {
+     "title": "BlackRock takes its $100M tokenized fund into Hong Kong",
+     "src": "CoinCentral",
+     "url": "https://coincentral.com/blackrock-takes-its-100m-tokenized-fund-into-hong-kong/",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T13:55+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
+     "src": "ADVFN Brasil",
+     "url": "https://br.advfn.com/noticias/NEWSBTC/2026/artigo/99775072",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T14:36+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnRWV2ZKTUNyTjcxM0g4OVgxZ2NBS0g1RkdIMjFsMnVVMnhMYnhNZDVDWUp1RGFTZDlweXRBZFJzZEdnVjBVMG56LWhoSTc1UEZSRkpBYk56UzMzQi16Q1JxY3RGZXcyVGN2Y0lSZnBsN1hHTmV0Y0wtSUI1TVpNaG1uV0lKaUU0cG5zdEdXQmYzZ1VtSHpJbG80SU4wbFdrZnB5WWU4S1dMM0MwT2c0R0FYeE85cUd5S3dyVWVtblBQNFBo?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T22:35+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Launches $100M Tokenized Fund in Hong Kong",
+     "src": "ForkLog",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEZza2JiTVJZYklManM0RFBqNV9zdXoyaGRvNjQtZUZ1YWJLQjdsTnZUT203UHdMNElUWDM0NzQ5bXVsR2lnb2tCOTYxaWk2UDVXVVVCQUplVVZMVUkyeGU2anFIVjk0MDZBS0hYZ1FfVG1WcHBXUFBMcENDTWZrXw?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T23:00+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Tokenized Fund Launches $100M HK Money Market",
+     "src": "The Cryptonomist",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycmVEeHE1UWtHN1MwLTVua21KVkZyQy0tSTJsbjctVk1sbGZrWnBTWl9LNUc1WlRqWGM3X2JaNWpGWFEtOF9telN2Y0I4YXd1SmhQb2l2OEZuQjhCQ2Y4eEEzelpON3JnRnhkUEpLUXo?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T23:03+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock launches Hong Kong tokenized money market fund with HK$10 minimum",
+     "src": "Holder.io",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdkRBU1FpYmxMdWhxRU9fUmZWUnlmb3kzM1RrbzJiLWtxWm8zWFAwSHo1TUJoY1RabzNnWlNDMTQ4Zk1jSlhQbXpfdGJ6T05tODIyU3BHYkhHUDlZb3Vn?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T22:35+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
+     "src": "NewsBTC",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWVJRVdwcV9jaGtraUpObW5wLVpENW4yaXlWUFJjLXVsTzhVZkc1cFJCeHVMcFVJUzlXSVFmQ0pFa3F5YXl3b1F1WFQ5UVBNNTktR285WE5vMDczS3dYT0p3YVU1amp6TUlHbU9Wbm5YVHJiVFlOTUVHclFyakVpV096Y2JwT1R2WXfSAY8BQVVfeXFMTmQyNU1CYnpCeEl0Q3Y2YnBiMHFfTlFsZUt2R3E5RkxXRGpCQ1o1eUliTFgwd3hMbGJaRk92SFFGMXY1X1o0N2c4QVdJUjFsTUg4TGlrVE9VdlA4ZlgxcHZUYVNHM0p5SDJiNnJxQTQ2WkQtRXp0NW5CZjlsdHg2TDExZG8xR2JyUWVQc0dGOTg?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T22:37+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock opens liquidity tokenization in Hong Kong",
+     "src": "Observatorio Blockchain",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdEMEFlRi1oWl9BWk5ETVRZTEhYSEtRUjBhakFteXBlX3BIWS1qUWFwNXVLbGQ5MlA1NmI1dmM5Zk9vQ1NQd2Z4Mm54U2NqU0g4aVlfcGhBdnZDbUhjN0Y4STVmWmtrZU1EZUZWMDY4SUdudC1RVzR5cTNFNHlLdV9zWU1jTU5OSzFxWkw1ZldHUS1ESFV3SjZB?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T16:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
   {
    "id": "hongkongcryptoregulationnewlicensingbill",
    "title": "Hong Kong Crypto Regulation: New Licensing Bill Targets Exchanges, Brokers, Advisers and Custodians",
@@ -164,11 +269,92 @@
    "role": "监管"
   },
   {
+   "id": "binanceplanstokenizedhongkongstocksafter",
+   "title": "Binance Plans Tokenized Hong Kong Stocks After $40B bStocks Volume",
+   "date": "2026-11-29",
+   "last": "2026-11-29",
+   "ts": "2026-11-29T16:48+08:00",
+   "topics": [
+    "RWA",
+    "监管"
+   ],
+   "n": 2,
+   "articles": [
+    {
+     "title": "Binance Plans Tokenized Hong Kong Stocks After $40B bStocks Volume",
+     "src": "OneBullEx",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHJ6WTAyQV9fc0dRaE1VYllBQTFsQ2c0TDltLWtFaE5uNmh2ZkxCZ0J4U1V0ZXRNdU1ITFg2ZGxNVTBIaE1IY3g4UHlRUVhfVmdGR1RmWUMwdlZxcUk2RU5vdTZod1o0SUdhbmR4OUhvR0JySGF5YW15VHlkdHk4aDIyeG9Rb2FXUDI1WENiN05nOFdXT3Z3OXU1V2pONFlBdzZKNlRJNzI?oc=5",
+     "date": "2026-11-29",
+     "ts": "2026-11-29T13:56+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "Binance Expands to U.S. and Hong Kong Stocks with Tokenized Securities",
+     "src": "Blockchain News",
+     "url": "https://blockchain.news/news/binance-expands-us-hong-kong-stocks-tokenized-securities",
+     "date": "2026-11-29",
+     "ts": "2026-11-29T16:48+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "香港证监会投资产品部执行董事吴家俐融通中外以三大主线巩固香港国际金融中心地位",
+   "title": "香港证监会投资产品部执行董事吴家俐： 融通中外 以三大主线巩固香港 国际金融中心地位",
+   "date": "2026-11-29",
+   "last": "2026-11-29",
+   "ts": "2026-11-29T17:30+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "香港证监会投资产品部执行董事吴家俐： 融通中外 以三大主线巩固香港 国际金融中心地位",
+     "src": "chnfund",
+     "url": "https://www.chnfund.com/article/AR20261129104546406",
+     "date": "2026-11-29",
+     "ts": "2026-11-29T17:30+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "在亚洲各地政府正在通过加密货币法律批准稳定币并将传统金融引入区块链",
+   "title": "在亚洲各地，政府正在通过加密货币法律，批准稳定币，并将传统金融引入区块链。",
+   "date": "2026-11-29",
+   "last": "2026-11-29",
+   "ts": "2026-11-29T23:06+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "在亚洲各地，政府正在通过加密货币法律，批准稳定币，并将传统金融引入区块链。",
+     "src": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaml3T0xCXzNzQ1ZIb0lMT0dzOUprSE11LTBBOHJFT3NkOGhaVXF3cnVCb3lOdTR2UWxrOWFDMU1leGVlanZQNnhyamlLLWlzMXJqRkdMRGY0WGhVSEE1WlZ6bjBNYmdyVkZraF93SkFSQXI5OENteVJCWDZPdkl2SE12ckNVd0h3WHB6VW0zdVZjd1kwM3VxMTJfR2tuSDJ4UURyQUxqS0pCUlk5dldJal9LaVdfOE5k?oc=5",
+     "date": "2026-11-29",
+     "ts": "2026-11-29T23:06+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "vatplicencehongkongtheoperatingmodelteam",
    "title": "VATP Licence Hong Kong: The Operating Model, Team and Vendors Behind Approval",
    "date": "2026-11-29",
    "last": "2026-11-29",
-   "ts": "2026-11-29T17:14+08:00",
+   "ts": "2026-11-29T17:19+08:00",
    "topics": [
     "监管"
    ],
@@ -179,7 +365,7 @@
      "src": "Global Advisory Experts",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1IwSm01dC1UOVg2TUpUYjdTSU5hNmVKTjZLVnRuTVh0UURUQkFBUnFrOHlndGZ3Ynl6VnJjQnAtQXJITHlpYlpzbGt2VTFNRUJMOUVwOWdfZFBQdWl4emg3Qlk0X29KaU9QdUpfa2tXeVNiQW5JM3gybjAzODFuZWo4YVBjMnI4ZGJVUnpmeDg0dUty?oc=5",
      "date": "2026-11-29",
-     "ts": "2026-11-29T17:14+08:00",
+     "ts": "2026-11-29T17:19+08:00",
      "via": "Google"
     }
    ],
@@ -188,71 +374,104 @@
    "role": "监管"
   },
   {
-   "id": "binanceplanstokenizedhongkongstocksafter",
-   "title": "Binance Plans Tokenized Hong Kong Stocks After $40B bStocks Volume",
+   "id": "xrpledgerrecords1billionintokenizedfundg",
+   "title": "XRP Ledger Records $1 Billion in Tokenized Fund Growth in 24 Hours, Outpacing Rivals",
    "date": "2026-11-29",
    "last": "2026-11-29",
-   "ts": "2026-11-29T13:56+08:00",
+   "ts": "2026-11-29T01:58+08:00",
    "topics": [
-    "监管"
+    "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Binance Plans Tokenized Hong Kong Stocks After $40B bStocks Volume",
-     "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHJ6WTAyQV9fc0dRaE1VYllBQTFsQ2c0TDltLWtFaE5uNmh2ZkxCZ0J4U1V0ZXRNdU1ITFg2ZGxNVTBIaE1IY3g4UHlRUVhfVmdGR1RmWUMwdlZxcUk2RU5vdTZod1o0SUdhbmR4OUhvR0JySGF5YW15VHlkdHk4aDIyeG9Rb2FXUDI1WENiN05nOFdXT3Z3OXU1V2pONFlBdzZKNlRJNzI?oc=5",
+     "title": "XRP Ledger Records $1 Billion in Tokenized Fund Growth in 24 Hours, Outpacing Rivals",
+     "src": "Hokanews",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKYkpsbmFsNHJITzM4XzM5Mk93ZUFabTlXS2h3VlJ5V3ZZUTA4UkdRSGdtTkFnWHR6OXZzUU43QThFbC03dzBBaW1DQkE1M3RsRXVxUlNCelVUQ3ZXV21WSlJIejM3YTY4X3dGNVNwRVJFNjgyazFHMw?oc=5",
      "date": "2026-11-29",
-     "ts": "2026-11-29T13:56+08:00",
+     "ts": "2026-11-29T01:58+08:00",
      "via": "Google"
     }
    ],
    "sfc": false,
    "hits": [],
-   "role": "监管"
+   "role": "资讯"
   },
   {
-   "id": "hsbcopenstokenizedhongkongdollarmoneymar",
-   "title": "HSBC Opens Tokenized Hong Kong Dollar Money Market Fund Class to Retail Clients via RedCoin on Ethereum",
-   "date": "2026-11-23",
+   "id": "blackrockopenstokenizedmoneymarketfundin",
+   "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
+   "date": "2026-11-24",
    "last": "2026-11-28",
    "ts": "2026-11-28T07:30+08:00",
    "topics": [
     "RWA",
+    "监管",
     "竞品"
    ],
-   "n": 4,
+   "n": 20,
    "articles": [
     {
-     "title": "HSBC Opens Tokenized Hong Kong Dollar Money Market Fund Class to Retail Clients via RedCoin on Ethereum",
-     "src": "Crowdfund Insider",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVDhSMG1odWFxTnVBR3k5M0dTbmZRcFlROTQ4YTAtbU1hWl90VUsydFg4c2hHNlpOVU5DWFdKSEpacXNJN0IwWjZyTUhydk9VVW5LUWNDR1hoRUhsSmlmeEwybVBxZEwtNmNmV19fQV9GdW5SdmwzcDhCSEFjYTBFeGdRYnZubTNPTFkteF9KMVdHMXcyUDJIRlBvcHBMMHNiVENsZm1OUTd1cHlxbGFXR3BCRWtRQnNYeWFqYUFESDhoY2Z2bVI5NUdJY0JuTV9rYnlJTkNHOGJUYzVVUklrUVA0eUl3YzA?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T01:43+08:00",
+     "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
+     "src": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tOU1iQldDdkFLMzBlazIzTFlkU3k5SUhyVnlTVVg1aUNWXzNmTThKZGRCUkNkb2pZamRzQzJpekVtaFlOUnJzVHJUaVZpUDFfNG5KTml5ZTlVOTYxWTd1RXlpRHR4bFFiUGNZVmFSVHVQbnpQM3Jaa29RWFNOdw?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T22:20+08:00",
      "via": "Google"
     },
     {
-     "title": "HSBC Opens Tokenized Hong Kong Dollar Money Market Fund Class to Retail Clients via RedCoin on Ethereum",
-     "src": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWlpjRW52bHZEZ2pZbGFzVHdicjVEWnNfVkR3QnlCWGpxQVBCS29IcTNOa2c0ZXRCSk1kN181R3lrYS1jU1VOWTFrT0hqOF95QURwS2otRkpwc0pNek96bDcyekhFMHhBcGFZeGNycjlCLTlZVTk4LTV3LUlLYklja1FLbnFPc1VEaVgxZV9fVVJEWl9XalFoUnRqNW95Mkpnb0hPMGdMbnBkWF81LUZadm9XNHJMRUdkcjJOSUROR3BTcF9PdmhKek96bzFNa2VfdzdWbVlpWnJ2ZG55QnFYa1hB?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T13:50+08:00",
+     "title": "BlackRock Opens Hong Kong Money Market Fund to Stablecoin Investors",
+     "src": "Blockonomi",
+     "url": "https://blockonomi.com/blackrock-opens-hong-kong-money-market-fund-to-stablecoin-investors/",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T10:59+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "BlackRock opens tokenized money market fund with $100 million in assets to Hong Kong investors",
+     "src": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Z6Z0x4em5pSG92OGVud3lHem1zM3pZVG1HOThOci15cEZBOHFGV01TZDh0RVM0bkpmRU93SDFQZGRDY182MHZ4R1I0aEFLMDJiVXI0MU83T3JCN2kxWkpjOTRmRW5rZHByY3p3MWdlLU4yTmdaRXBQQ3dyaVZJT0MtQzBVRFJ1bXpnQlVkblpiaVFMUXRyU0ZUZTl2bTZNOWpzejZCSm9CVW5LVEh0WUU3czlKWkYxZ0tEY0JBdU5xRDRDVHlHblZROG1QclBSNDg1Z2pJWFJyNkFDckNnNTQwYw?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T21:27+08:00",
      "via": "Google"
     },
     {
-     "title": "HSBC opens its tokenized money market fund to retail investors",
-     "src": "Bit2Me News",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNE9xbHppTjl6NmFjajhYcHpTeDNhWlYzZHM1S2xaQzNzaGo0eWJieXZORTExSUZ2SFN2YmFySGZCRUlCVmVhd0lZQ01US0d6bnRDc3NpLU5vZFFJcmQ1TmNSWVVNMlB3ejJSSk5GakVYOXEtbGc?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T21:00+08:00",
+     "title": "BlackRock taps Hong Kong stablecoins for new money market fund",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzl6ekJwNy0zUVBrekEwVWZIRkl6Q3lBTmQ5S2tkLUZ6NHdSS0ZnQjVqb0pvdG5xV1F4WGFoRzJGeTJ3b2JKR21VbWF2ZnQ1VTB2aDhBMEJLSFhWcGlibm0xaDlUaG1hdnBiUGZCM2gxcnNvVG5LV1JrZDMxbmlrNmRiVXJsQzZGbzNTRmdEZU9tSGRTYWpMQW1FTVpQWW1ERkp6TGtVNElHTF9tbU1LSmhDbVU5OC1jMFpJRw?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T14:07+08:00",
      "via": "Google"
     },
     {
-     "title": "Franklin Templeton, HashKey Bring Tokenized Money Market Fund to Asian Investors",
-     "src": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHQ3NXFDS3YwNzgzSGx4dmJwODZkUElzY3dXd1VBWF9GRy1QVk9nS1Jnb2lLOGpyX2JDSl9abkRjMVpuTk5EY20xUG9sSzFZM2ZiWHBMMnY2dDhYeDRiSjQ3NFRmeG9TZm4zdTVRNlllaUlWVXVQN0dpalF5UE5YX0xQbFZCZkRvZ04xQmI5dnZsLXJYSS1FVmc0MEYweE11RUc4?oc=5",
-     "date": "2026-11-28",
-     "ts": "2026-11-28T07:30+08:00",
+     "title": "BlackRock Opens Hong Kong Fund to Stablecoin Payments",
+     "src": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjd5M3lmbHJDcnVJN1N2UmZqbEdUeWNtRHdIOHl6RHhCZHVrYm5lSXItNEZZQWVIS0hWVXZzRmxmLVhsc3JWelVFSmxkcWZfdXo1UWh3NS0xeko3ME01Vnl4dHp3T21KblVQU2NoTUstdWNBblBqTGJTczlrb2JMdm80aUtGMEJReHlOZDlXWTJDbEJHQmhlSzBkWE1pMDZPUkZCRll3?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T21:25+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Debuts Tokenized HKD Money Market Fund, Lets Investors Subscribe With Licensed Stablecoin",
+     "src": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HS21yZGFqNmNQUnJPWEZzeU1EcTMwYUlKMDJmNzNUZmZUcUlBejZGLVNLblNMN2h4X2N6d2lBZVNWTG1jdUkxdkoxMEZkNVVhY3NxQllFRkY0MmJIRjZIbUJLMlZrSTg5UUJiNVUwMlZWaWdBbHc?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T15:55+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock opens Hong Kong tokenized money market fund with $100 million in assets",
+     "src": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS19LTzJJOTBrSHhlVlZKbndXZTVIaWpJZ3ZlVGVLN1k1bTNVZmpXU3h6QWNHdlU3UG1HZzVjbmhid2hzR3hLQ0I0NzBNVUU1QnFSRTRrZ3otYkxyYno5LVctNVJaM0luN0J3SWdZQUxMNDJSb3ZwNDA4M3JZWGlBaEp3SEhkcF9YbEYyT3Q2UmVBZzRjdVVaYWxVME1TM2lfek5IQ3l3?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T21:24+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Launches First Tokenized Money Market Fund in Hong Kong, Allowing Stablecoin Investments",
+     "src": "CoinGape",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnRwSzRvZWJtbkN3dUQzRTBaQ0lsVFRmVTBRc0ZpQy1sV3FXNEljeWIxRC0xZENNUDZvbGNiY0Nqb0o0bTlZQUxQa2ZHRTlnRkZNUTBZLTRKZzJZZ0lrRl9PWThXMDF0YTdmNzFEZ2N5M3dIWjZBN0tBLVBqdTJHWmV5akdfbVpvSmNXLThmVFlPNk5MQmI1V1hGaFNPRDBjNFRLSFUwNzdsOUp6enVxS2RnNkQ5UjlqYmhv?oc=5",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T14:56+08:00",
      "via": "Google"
     }
    ],
@@ -368,8 +587,32 @@
    "role": "监管"
   },
   {
-   "id": "赵长鹏公布yzilabs三轨投资策略加密早期ai中后期生物科技属个人兴趣",
-   "title": "赵长鹏公布YZi Labs三轨投资策略：加密早期、AI中后期、生物科技属个人兴趣",
+   "id": "nvtlaunchesreservoiranrwaotcsecondarymar",
+   "title": "NVT launches Reservoir, an RWA OTC secondary marketplace in Hong Kong",
+   "date": "2026-11-28",
+   "last": "2026-11-28",
+   "ts": "2026-11-28T20:00+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "NVT launches Reservoir, an RWA OTC secondary marketplace in Hong Kong",
+     "src": "Bit2Me News",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pLUtCMVljSEljbzh6Zk4wUFptcW9VN1NTZUFhUkNDLU1aNzVwTmo2aHlEc3BBWUFuVkZWQzJsMzVkT0M0XzJ1aGFqM2V2Q01HMjdIdTVBM1VjaDVRcUhPNWlVQzh1MEYzNWs2OVR1cnZyeTExN3dXQUdjc0FFbFU?oc=5",
+     "date": "2026-11-28",
+     "ts": "2026-11-28T20:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "czsplitsyzilabs10bportfoliointocryptoaia",
+   "title": "CZ Splits YZi Labs $10B Portfolio Into Crypto, AI And Personal Biotech Bets",
    "date": "2026-11-28",
    "last": "2026-11-28",
    "ts": "2026-11-28T18:34+08:00",
@@ -379,9 +622,9 @@
    "n": 1,
    "articles": [
     {
-     "title": "赵长鹏公布YZi Labs三轨投资策略：加密早期、AI中后期、生物科技属个人兴趣",
+     "title": "CZ Splits YZi Labs $10B Portfolio Into Crypto, AI And Personal Biotech Bets",
      "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFFDc0xpMDhfbWVaOXJ3V1M3bmNOS1RaQjROQUZ3dUhNT2NkWVRnaFFjVURSWEd0WUx4bWlLeUtBQmhvVDFVUkRzV3MwQmFvckxsTVVsMUNncWYyMEtCeER2T2c2SlF6R2c3M1MzM2M5SVprbEp2MzZnNW9TVExTRUpQRDBDR3pkOUNocHZaYVJZWVBqQVdHQ3hMbDBUSVFuaGV6X09ZdkFaOW0wUzFVLUx1U2FnTTExVnZFblNR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0Z2RDU5c1RHSDBNUUlTQVN5b29GZVJnRzVjWlFHS0d4M0NXcndYREt6RXBJZ1NCUkZKSXZuaDUzeTIwV08xclNzSndHaUF6TGxFdmFJOUFKTlNIa1R3R0Nmc2x4ZXhXVDhyWWRmZFRZbmtfYXQyaHlOZmRGSlBrdkIxMkJwcVliS3NDVmttR2ltVmhYNi1ld1hwS05WcTVXamtMRTlNUlhfRWJYaXppb2NQOA?oc=5",
      "date": "2026-11-28",
      "ts": "2026-11-28T18:34+08:00",
      "via": "Google"
@@ -392,79 +635,55 @@
    "role": "资讯"
   },
   {
-   "id": "blackrockopenstokenizedmoneymarketfundin",
-   "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
-   "date": "2026-11-24",
+   "id": "hsbcstablecoinsurpasses100000usersinfirs",
+   "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
+   "date": "2026-11-26",
    "last": "2026-11-27",
-   "ts": "2026-11-27T21:29+08:00",
+   "ts": "2026-11-27T14:28+08:00",
    "topics": [
     "RWA",
     "监管"
    ],
-   "n": 22,
+   "n": 5,
    "articles": [
     {
-     "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
+     "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
      "src": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tOU1iQldDdkFLMzBlazIzTFlkU3k5SUhyVnlTVVg1aUNWXzNmTThKZGRCUkNkb2pZamRzQzJpekVtaFlOUnJzVHJUaVZpUDFfNG5KTml5ZTlVOTYxWTd1RXlpRHR4bFFiUGNZVmFSVHVQbnpQM3Jaa29RWFNOdw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:20+08:00",
-     "via": "Google"
+     "url": "https://financefeeds.com/hsbc-stablecoin-surpasses-100000-users-in-first-month-as-hong-kong-digital-payments-gain-momentum/",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T08:05+08:00",
+     "via": "Bing"
     },
     {
-     "title": "BlackRock opens tokenized money market fund with $100 million in assets to Hong Kong investors",
-     "src": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Z6Z0x4em5pSG92OGVud3lHem1zM3pZVG1HOThOci15cEZBOHFGV01TZDh0RVM0bkpmRU93SDFQZGRDY182MHZ4R1I0aEFLMDJiVXI0MU83T3JCN2kxWkpjOTRmRW5rZHByY3p3MWdlLU4yTmdaRXBQQ3dyaVZJT0MtQzBVRFJ1bXpnQlVkblpiaVFMUXRyU0ZUZTl2bTZNOWpzejZCSm9CVW5LVEh0WUU3czlKWkYxZ0tEY0JBdU5xRDRDVHlHblZROG1QclBSNDg1Z2pJWFJyNkFDckNnNTQwYw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:27+08:00",
-     "via": "Google"
+     "title": "HSBC Stablecoin Draws 100,000 Users a Month After Hong Kong Launch",
+     "src": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/hsbc-redcoin-stablecoin-hong-kong-users/",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T00:00+08:00",
+     "via": "Bing"
     },
     {
-     "title": "BlackRock taps Hong Kong stablecoins for new money market fund",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzl6ekJwNy0zUVBrekEwVWZIRkl6Q3lBTmQ5S2tkLUZ6NHdSS0ZnQjVqb0pvdG5xV1F4WGFoRzJGeTJ3b2JKR21VbWF2ZnQ1VTB2aDhBMEJLSFhWcGlibm0xaDlUaG1hdnBiUGZCM2gxcnNvVG5LV1JrZDMxbmlrNmRiVXJsQzZGbzNTRmdEZU9tSGRTYWpMQW1FTVpQWW1ERkp6TGtVNElHTF9tbU1LSmhDbVU5OC1jMFpJRw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:07+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Opens Hong Kong Fund to Stablecoin Payments",
-     "src": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjd5M3lmbHJDcnVJN1N2UmZqbEdUeWNtRHdIOHl6RHhCZHVrYm5lSXItNEZZQWVIS0hWVXZzRmxmLVhsc3JWelVFSmxkcWZfdXo1UWh3NS0xeko3ME01Vnl4dHp3T21KblVQU2NoTUstdWNBblBqTGJTczlrb2JMdm80aUtGMEJReHlOZDlXWTJDbEJHQmhlSzBkWE1pMDZPUkZCRll3?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:25+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Debuts Tokenized HKD Money Market Fund, Lets Investors Subscribe With Licensed Stablecoin",
+     "title": "HSBC's RedCoin Tops 100,000 Users in First Month as Tokenized Fund Fuels Supply Surge",
      "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HS21yZGFqNmNQUnJPWEZzeU1EcTMwYUlKMDJmNzNUZmZUcUlBejZGLVNLblNMN2h4X2N6d2lBZVNWTG1jdUkxdkoxMEZkNVVhY3NxQllFRkY0MmJIRjZIbUJLMlZrSTg5UUJiNVUwMlZWaWdBbHc?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T15:55+08:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WUnVDVnpaNldKWGREeGZWNFBIVGVhUTJUb2tlem9jdm9FNTdMTjhuNHg4VFBZam5pY2FhMTZVeWk0bHJqc1I5RS1hc1JlbllVc1Z0dG5KWXVPSnZub0ZlaWs3cjBfR3pIU0haVWdYdGR1ZEtheUE?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T22:35+08:00",
      "via": "Google"
     },
     {
-     "title": "BlackRock opens Hong Kong tokenized money market fund with $100 million in assets",
-     "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS19LTzJJOTBrSHhlVlZKbndXZTVIaWpJZ3ZlVGVLN1k1bTNVZmpXU3h6QWNHdlU3UG1HZzVjbmhid2hzR3hLQ0I0NzBNVUU1QnFSRTRrZ3otYkxyYno5LVctNVJaM0luN0J3SWdZQUxMNDJSb3ZwNDA4M3JZWGlBaEp3SEhkcF9YbEYyT3Q2UmVBZzRjdVVaYWxVME1TM2lfek5IQ3l3?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:24+08:00",
-     "via": "Google"
+     "title": "HSBC's RedCoin Tops 100,000 Users in First Month as Tokenized Fund Fuels Supply Surge",
+     "src": "finance.biggo",
+     "url": "https://finance.biggo.com/news/fc985f8e-f3fa-4aa2-97df-d5fd9c7c1ba3",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T06:35+08:00",
+     "via": "Bing"
     },
     {
-     "title": "BlackRock Launches First Tokenized Money Market Fund in Hong Kong, Allowing Stablecoin Investments",
-     "src": "CoinGape",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnRwSzRvZWJtbkN3dUQzRTBaQ0lsVFRmVTBRc0ZpQy1sV3FXNEljeWIxRC0xZENNUDZvbGNiY0Nqb0o0bTlZQUxQa2ZHRTlnRkZNUTBZLTRKZzJZZ0lrRl9PWThXMDF0YTdmNzFEZ2N5M3dIWjZBN0tBLVBqdTJHWmV5akdfbVpvSmNXLThmVFlPNk5MQmI1V1hGaFNPRDBjNFRLSFUwNzdsOUp6enVxS2RnNkQ5UjlqYmhv?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:56+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Launches $100M Tokenized Fund in Hong Kong",
-     "src": "ForkLog",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEZza2JiTVJZYklManM0RFBqNV9zdXoyaGRvNjQtZUZ1YWJLQjdsTnZUT203UHdMNElUWDM0NzQ5bXVsR2lnb2tCOTYxaWk2UDVXVVVCQUplVVZMVUkyeGU2anFIVjk0MDZBS0hYZ1FfVG1WcHBXUFBMcENDTWZrXw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T23:00+08:00",
+     "title": "HSBC's RedCoin Stablecoin Passes 100,000 Users in First Month",
+     "src": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONEZlWmV3cGREbk0xWHEwODBzOXA0VHA2Vk9tZVVUSGNueTBLNjVja3E1RllKOE1DZXM2OEJkS1llYTBlZndqV1RpNVd6Szc0ekhLNjB1dTJnTXVpTWRQcnVzTEUwaVQ5cGZ3YzRxNmVyZU9ta0ExT3JHa3Y3ZllsSzA1b2c?oc=5",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T14:28+08:00",
      "via": "Google"
     }
    ],
@@ -474,7 +693,7 @@
   },
   {
    "id": "rwa进入大基建时代资产上链之后竞争才刚刚开始",
-   "title": "RWA 进入“大基建”时代：资产上链之后，竞争才刚刚开始",
+   "title": "RWA 进入「大基建」时代：资产上链之后，竞争才刚刚开始",
    "date": "2026-11-27",
    "last": "2026-11-27",
    "ts": "2026-11-27T21:35+08:00",
@@ -486,12 +705,12 @@
    "n": 3,
    "articles": [
     {
-     "title": "RWA 进入“大基建”时代：资产上链之后，竞争才刚刚开始",
-     "src": "techflowpost",
-     "url": "https://www.techflowpost.com/article/35763/imtoken-rwa",
+     "title": "RWA 进入「大基建」时代：资产上链之后，竞争才刚刚开始",
+     "src": "PANews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56OHpVbGk0VjNwLWp4ejlweUVfTjNoNkxVUTZfaWk2eUVZdGlpZHNhUE9JY1BMS0tPS0ctdEpITGh0WGNrTGo5YUpfN0xwTUlSNW5vR2oya1Z5d1ZoTTRhZ0xlX2ZtNFpnekQyOTNTaEpzN1NJME81YkEySS1LcGs?oc=5",
      "date": "2026-11-27",
-     "ts": "2026-11-27T12:44+08:00",
-     "via": "Bing"
+     "ts": "2026-11-27T18:00+08:00",
+     "via": "Google"
     },
     {
      "title": "RWA 进入「大基建」时代：资产上链之后，竞争才刚刚开始",
@@ -563,6 +782,38 @@
    "role": "资讯"
   },
   {
+   "id": "香港数字资产平台落地数字货币板块大涨多只概念股获机构密集调研名单股市聚焦市场",
+   "title": "香港数字资产平台落地！数字货币板块大涨多只概念股获机构密集调研(名单)_股市聚焦_市场",
+   "date": "2026-11-27",
+   "last": "2026-11-27",
+   "ts": "2026-11-27T13:33+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 2,
+   "articles": [
+    {
+     "title": "香港数字资产平台落地！数字货币板块大涨多只概念股获机构密集调研(名单)_股市聚焦_市场",
+     "src": "中金在线",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFRXgtR0NMSzNaZ0xrbUU3V29ueGR2YUU3SDZwQWhmMmpabm5SU015OXRUQjdvZXdrM29BcGNON0pIQVlvbnRKUWpyeEJUazJ0WWc2TWMyNWxBS3BfcGJIY1puR2dnUGRfREdVOVhR?oc=5",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T13:33+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "香港数字资产平台落地！数字货币板块大涨 多只概念股获机构密集调研(名单)",
+     "src": "天天基金网",
+     "url": "https://fund.eastmoney.com/a/202611273941535817.html",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T11:00+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "stablecoinissuerlicenceafoundersbudgetan",
    "title": "Stablecoin Issuer Licence: A Founder's Budget and Operating Plan",
    "date": "2026-11-26",
@@ -599,7 +850,7 @@
    "title": "JPEX爆煲三年 自封加密貨幣顧問可罰10萬？｜梁偉聰",
    "date": "2026-11-27",
    "last": "2026-11-27",
-   "ts": "2026-11-27T17:00+08:00",
+   "ts": "2026-11-27T16:11+08:00",
    "topics": [
     "监管"
    ],
@@ -607,10 +858,10 @@
    "articles": [
     {
      "title": "JPEX爆煲三年 自封加密貨幣顧問可罰10萬？｜梁偉聰",
-     "src": "singtao.ca",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdTFTRXYtczBISzAyTVk1RUFIQkJ4ZWtkZkNwOURWUGhmMjk2bXJZblBJTzh3R0g2MWQ0NmdGWVBsQk9ZUmpHTE1TSTlRb1lOZUxkczV4X2p2RW9CYmZNTFEtamM1Z0hpU21YbmRUbEd6cDF3c3VhdjZaRFRZWlZCbFd3Y0tIaF9FVURUeXA2ajDSAYwBQVVfeXFMUDRZRV9SamxaTnJPclpma1ZycTYtUXVydzB5Nl9VbS00dkozdmRTUGs1NTZkVWMyeWpkYkd0MDFMejhKWUhqMXNqSTJlV2xGbGVkbUtRbjVNNkFhWWdOeGZBOEMyWDV3WjV4eTRtNGgzUzE0Rl9lVWtiTDlQVUZfajltT2MtUkhSS3lEMC0?oc=5",
+     "src": "星島頭條",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOM3VaM20tRkZpSlBWQVptdkhUS29xQUxjNG9ETzFSOHZxN3FGRTl4c3Q4N0JWei1rYThIMmlZZ1UzNnlYVjBiLXVpeVhKbjlUaDdxdm5zWVZOX1hta2wyaEpxSXlYbmk3djlUNURkNTVjZHBST1VsSVlYZXF0OFRsZmlZdjhVajhuWmtjem0tZENBX1VPYk90NXdsS1MwdmZocFREQ3RJRkVSemxpb1FmaWlybWpYelhtTldWS19oaTBaX3ViVzZ5YmxUaThyNlZKZUY1RTVjb3NTVlpJU3FKYUh2YjVwU3hSZDFDUnpyUFpoeG9reXRCVzVMNlo4LW5VYXdJMkV6alRuMXNPSmd3a3kwY3oyUkptLUI5Yi1TbjdKVUpRd0twQlRzQ1IxRFoxQmpPWEtTMXJLeUU?oc=5",
      "date": "2026-11-27",
-     "ts": "2026-11-27T17:00+08:00",
+     "ts": "2026-11-27T16:11+08:00",
      "via": "Google"
     }
    ],
@@ -693,30 +944,6 @@
      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPOUZHWEFnNVRrQVVWVF9LVV8zYzhvYzM4aU5OdFg4ajk2UzE1eDdPU3BKS1MtMklNNFMzNE1DdmRfZmlCT1gyX0RybmxHRi1iaFliVUFWdnBpWVhSTVE3WkhvVXRJR2VGNmViYXg0alZOVGFWVzkydTAwUkZwSVk4TWd5TGdFZ0RJZjIwdkFjcVRMRUo4Zi1DUlp3c2s4LVdESU9waHRtbm44bjBJX0pkVUR1NmVtSDV6RnhHZzJSdXg2WkQ3OVFFbS1iS2lkUnhXRWdvd1d2Q1hHSi1EUV93WkNvY0JaRlJ6VGpmUzF1bmE3a1R0VzhJeUdTVFZMQ1hnUjM3Ujloc1lZUDVreldyX1A0aEV6VTE3UHJTOUw2R21ZazFiaW9yaUhjYkE3ZVZCQnUtZkYxRXltMVFGRFVqUG1KWERrS2EycXd0d3pya19CVEhjSk5EUGRMUVd3T2NJcXRMUkxPd0p6cGRaU3QxM1NR?oc=5",
      "date": "2026-11-27",
      "ts": "2026-11-27T02:27+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "香港数字资产平台落地数字货币板块大涨多只概念股获机构密集调研名单股市聚焦市场",
-   "title": "香港数字资产平台落地！数字货币板块大涨多只概念股获机构密集调研(名单)_股市聚焦_市场",
-   "date": "2026-11-27",
-   "last": "2026-11-27",
-   "ts": "2026-11-27T13:33+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "香港数字资产平台落地！数字货币板块大涨多只概念股获机构密集调研(名单)_股市聚焦_市场",
-     "src": "中金在线",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFRXgtR0NMSzNaZ0xrbUU3V29ueGR2YUU3SDZwQWhmMmpabm5SU015OXRUQjdvZXdrM29BcGNON0pIQVlvbnRKUWpyeEJUazJ0WWc2TWMyNWxBS3BfcGJIY1puR2dnUGRfREdVOVhR?oc=5",
-     "date": "2026-11-27",
-     "ts": "2026-11-27T13:33+08:00",
      "via": "Google"
     }
    ],
@@ -850,6 +1077,30 @@
    "role": "竞品动态"
   },
   {
+   "id": "megaschnäppchenbeilidlschöneslegogeschen",
+   "title": "Mega-Schnäppchen bei Lidl: Schönes Lego-Geschenk für Erwachsene kostet nur 9,49 Euro",
+   "date": "2026-11-27",
+   "last": "2026-11-27",
+   "ts": "2026-11-27T13:42+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Mega-Schnäppchen bei Lidl: Schönes Lego-Geschenk für Erwachsene kostet nur 9,49 Euro",
+     "src": "GIGA on MSN",
+     "url": "https://www.msn.com/de-de/lifestyle/other/mega-schn%C3%A4ppchen-bei-lidl-sch%C3%B6nes-lego-geschenk-f%C3%BCr-erwachsene-kostet-nur-9-49-euro/ar-AA2bzpUO",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T13:42+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "rwa周刊香港金管局推出cmu债券代币化结算平台摩根大通和汇丰首次在伦敦交易数字",
    "title": "RWA周刊：香港金管局推出CMU债券代币化结算平台；摩根大通和汇丰首次在伦敦交易数字黄金",
    "date": "2026-11-27",
@@ -882,6 +1133,30 @@
    "role": "资讯"
   },
   {
+   "id": "监管部门将加强rwa代币化等新型业务监管和风险防控",
+   "title": "监管部门将加强RWA代币化等新型业务监管和风险防控",
+   "date": "2026-11-27",
+   "last": "2026-11-27",
+   "ts": "2026-11-27T13:48+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "监管部门将加强RWA代币化等新型业务监管和风险防控",
+     "src": "新浪财经",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MMWlFdWV5RlFaOGR6SHRxTmVqU1hzRm9SN3NlMFozMnVCUWdhWmViQ29jOUtBVV9kdkRiaFZtREdLMjU3VmtXcEJFblltNjY0SFBFNlN1dXdQYmxTbDZlamFSNG05UXVSUVhsTzZDRU1RTk5mNERDQg?oc=5",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T13:48+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "何一币安将推出代币化ipo并支持打新正等待监管批准数字经济",
    "title": "何一：幣安將推出代幣化IPO並支持打新 正等待監管批准- 數字經濟",
    "date": "2026-11-27",
@@ -906,8 +1181,32 @@
    "role": "资讯"
   },
   {
-   "id": "hongkongtokenizationplatformopensfordigi",
-   "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
+   "id": "stellarleadstokenizedfundgrowthwith804m",
+   "title": "Stellar Leads Tokenized Fund Growth With $80.4M",
+   "date": "2026-11-27",
+   "last": "2026-11-27",
+   "ts": "2026-11-27T11:18+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Stellar Leads Tokenized Fund Growth With $80.4M",
+     "src": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2RHZVFSRGxNa3FDdE5BVWRZakRwelJwMWZ6cFBXeWlidjdMQXRrMDZ3TWs2VGtXZXNRZnR5Uy1nbDV1WndmWVdpWFNBN1BEbGRUdUJMelVWSXo5cUpUX09vWTg0aHZmeUJWU3dGVTZPeHY4Z25fdGw3QnVhc3pOSXA2NkJLRVlKNm5DUkNB?oc=5",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T11:18+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "hkmalaunchescmudigitalassetplatformforto",
+   "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
    "date": "2026-11-25",
    "last": "2026-11-26",
    "ts": "2026-11-26T23:20+08:00",
@@ -915,15 +1214,23 @@
     "RWA",
     "监管"
    ],
-   "n": 8,
+   "n": 11,
    "articles": [
     {
-     "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
-     "src": "The Coin Republic",
-     "url": "https://www.thecoinrepublic.com/2026/11/25/hong-kong-tokenization-platform-opens-for-digital-bond-settlement/",
+     "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
+     "src": "CoinLaw",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTXpKVkVMVXdFNE9JSmJHNEVBQ2tCU3R2d3hjZUNSSVV3d3JxT0Q1eGVDOG16d2RTQVlJNlI1MGQ5Sjl0VWlIc2p0YkRmbUdsSHZhUUFwVDdBVTFoaWd3RFFqdndwMG9QMUE?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T13:30+08:00",
-     "via": "Bing"
+     "ts": "2026-11-25T20:12+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "Hong Kong Monetary Authority launches digital asset platform for tokenized debt securities",
+     "src": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXhfUXk1bC1neGpOVkJZcXZtdHlBTGhvSG0xUG1uUVlMTndNZHUtaXVaMzRmRGQyUUJtSURUS3BIWkF3elQ5Q09kTm5XY2ZORVNHVVdpYktkVFlGaC1rTEcwV2lidXBSbklmZ3dhNjVhanI4dkNqemNybjhHSmxhNTg0T0JMRFVvR2FMT0h0aV9IMzJ5NERCWl9rTm8?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T18:05+08:00",
+     "via": "Google"
     },
     {
      "title": "Hong Kong launches blockchain-based digital asset platform for tokenized bond settlement",
@@ -942,69 +1249,28 @@
      "via": "Google"
     },
     {
-     "title": "Hong Kong launches tokenized debt platform with 24-hour settlement",
-     "src": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/hong-kong-central-bank-platform-tokenized-debt-securities",
+     "title": "Hong Kong Launches CMU Digital Asset Platform",
+     "src": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQUFnUEg3b0F1SUg1X3BsRWdrUDBZaDhtVUNuRFpPY3BFRy16dS1rU01XaFNHR25zdXRvV2lhVjB0ek03MW1LN3BrWGZ4SjZ2aXpianM3OEJjLXdWa0RNc0tpVnlsTnVrNi1LUVlWZVpyVmRGRi0weUs1M3l5TWpmSTBIREtZLUJJMnc?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T11:30+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "Hong Kong Monetary Authority launches digital asset platform for tokenized debt securities",
-     "src": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-11-25-hong-kong-debt-securities-tokenization-446132",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T10:05+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "Hong Kong Launches 24-Hour Tokenized Bond Platform",
-     "src": "IDNFinancials",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb2VYRER1OUNKZF9BRzVkTkpxa2pBNmhVbFZvc3hDX0dBcnRoTEJJNElpRnd0VlY3ZWdtei1RbWxRWUlmZXlvMjAwQXlEcV9mWUlGR19XUjAwaXRmZmxkc2JNM3VWQUtEMHJBdHU0MWlPLTBwYXNiMHV4UUd5ZF9UbXROTzlSUTFlUTJaOUtXZDVlZ09hMEF2NEFSeWNJSDl0dVE?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T23:20+08:00",
+     "ts": "2026-11-25T23:53+08:00",
      "via": "Google"
     },
     {
-     "title": "Hong Kong Launches 24-Hour Tokenized Bond Platform",
-     "src": "idnfinancials",
-     "url": "https://www.idnfinancials.com/digital-asset/72315/hong-kong-launches-24-hour-tokenized-bond-platform",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T22:20+08:00",
-     "via": "Bing"
+     "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
+     "src": "The Coin Republic",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0pUQndjU0kyTXRfSDZyUTFfc01RWFg4WDJUQVdQcGdDT1N0YTJrNHFaSVVoVTdRaXZHaldRUDRsUElDajNJNjJLV01kTkFMU1pQLThPNlBoN1BZUlcwcGJfRHlPdWh2Z2tIUHFHcWtWNE1DMFdqUGM0TGg0NHp1ZnRIX29zQWNnZTF5U0QyM3JZV1BjZHBoRmV3YVBSWmFLRGlqY0tmWGZmVkNxMlHSAbMBQVVfeXFMUGFpYmlSc1Jlb2Z1VFYwLVY1LVZvdDZGdGprTzNWOWtGc0UyNVZLV1B4VDllM1pURU1ZVkVBeFJEVHZPdnQ2SDZrN1NkcTREdUJkbExzWThXOEJFbzVNazhfck1BdUl0YzFRRk5YMTZTU1J2dXA3aHZXcmdQUE5HVU5tXzRXNmlvUE5zWURfRTBKazNzaG00M0FUWVNnYnlINnh0NzVKTHdXTFVoaW1XTjJ0V2M?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T21:30+08:00",
+     "via": "Google"
     },
     {
-     "title": "Hong Kong Tokenized Bond Platform Opens 24/7 Settlement for Banks",
-     "src": "Crypto News Flash",
-     "url": "https://www.crypto-news-flash.com/hong-kong-tokenized-bond-platform-banks/",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T16:13+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hkmalaunchescmudigitalassetplatformforto",
-   "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
-   "date": "2026-11-25",
-   "last": "2026-11-26",
-   "ts": "2026-11-26T08:56+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 4,
-   "articles": [
-    {
-     "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
-     "src": "CoinLaw",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTXpKVkVMVXdFNE9JSmJHNEVBQ2tCU3R2d3hjZUNSSVV3d3JxT0Q1eGVDOG16d2RTQVlJNlI1MGQ5Sjl0VWlIc2p0YkRmbUdsSHZhUUFwVDdBVTFoaWd3RFFqdndwMG9QMUE?oc=5",
+     "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
+     "src": "The Coin Republic",
+     "url": "https://www.thecoinrepublic.com/2026/11/25/hong-kong-tokenization-platform-opens-for-digital-bond-settlement/",
      "date": "2026-11-25",
-     "ts": "2026-11-25T20:12+08:00",
-     "via": "Google"
+     "ts": "2026-11-25T13:30+08:00",
+     "via": "Bing"
     },
     {
      "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
@@ -1013,87 +1279,6 @@
      "date": "2026-11-25",
      "ts": "2026-11-25T12:27+08:00",
      "via": "Bing"
-    },
-    {
-     "title": "Hong Kong Launches CMU Digital Asset Platform as 10 Banks Join the Push",
-     "src": "CoinCentral",
-     "url": "https://coincentral.com/hong-kong-launches-cmu-digital-asset-platform-as-10-banks-join-the-push/",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T10:35+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "HKMA Launches CMU Digital Asset Platform to Transform Financial Markets",
-     "src": "Blockchain News",
-     "url": "https://blockchain.news/news/hkma-launches-cmu-digital-asset-platform",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T08:56+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hsbcstablecoinsurpasses100000usersinfirs",
-   "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
-   "date": "2026-11-26",
-   "last": "2026-11-26",
-   "ts": "2026-11-26T22:35+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 4,
-   "articles": [
-    {
-     "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
-     "src": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFk5YUZqaVRLX0RtYkc2Ulc5U2ZfY2h3dVh2QmNwV0lWblV4T29JTVRTU2pQZE9pWUlqWVVrZzZLaUJJTHE4S1V6MUYtZm01Q25jeU90YWxua3FIOW8xN0RJemh4NUlObWVsS1VuX1BKaUtqZktrLVljSUJOV1ZpV1h4U3hJdmEtbmV1WmZqVUdHckJHTm4yaDB3aklfa2ZZbWI0alFSZDhxZTVIUmRDWlpVUFpWai1qUlJzQnk0ZUY?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T16:04+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "HSBC Stablecoin Draws 100,000 Users a Month After Hong Kong Launch",
-     "src": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xaEVvWHFhR2R1bEFTUGE3aEo4REdWREZhUTA1bzBVZ3pYVXhhTWlmN2FSMDJwLUR0NUZrTE9FbWttR0dqbFBZRUlpbDF4blJ1NmxQaWJqVXN1WUFOeTZzUTlEZ2FVZGgzcmYyd0VEUGNHOU53cEJ6ZW9B?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T13:51+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
-     "src": "FinanceFeeds",
-     "url": "https://financefeeds.com/hsbc-stablecoin-surpasses-100000-users-in-first-month-as-hong-kong-digital-payments-gain-momentum/",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T08:05+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "HSBC Stablecoin Draws 100,000 Users a Month After Hong Kong Launch",
-     "src": "Cryptopolitan",
-     "url": "https://www.cryptopolitan.com/hsbc-redcoin-stablecoin-hong-kong-users/",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T00:00+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "HSBC's RedCoin Tops 100,000 Users in First Month as Tokenized Fund Fuels Supply Surge",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WUnVDVnpaNldKWGREeGZWNFBIVGVhUTJUb2tlem9jdm9FNTdMTjhuNHg4VFBZam5pY2FhMTZVeWk0bHJqc1I5RS1hc1JlbllVc1Z0dG5KWXVPSnZub0ZlaWs3cjBfR3pIU0haVWdYdGR1ZEtheUE?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T22:35+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "HSBC's Hong Kong dollar stablecoin hits 100,000 users, boosted by low-cost money market fund access.",
-     "src": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTG9FSzFkVDk4ZFpIMkZhZVJUYmJTcWpBc3FodzFsSHQ3YktFS2Y4Q0RZX1FSd0diUW1GaXVsaTFFc0xmMWZFYzg4dWR1cE1pMXFSUi1FOFdzRVJiQ0xDYTFrNGdjNkFOTUFKMGZyZm9yVTZjR3RYbDV4cXNaMnZUOHZtMA?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T16:45+08:00",
-     "via": "Google"
     }
    ],
    "sfc": false,
@@ -1109,7 +1294,7 @@
    "topics": [
     "监管"
    ],
-   "n": 3,
+   "n": 4,
    "articles": [
     {
      "title": "香港证监会吴家俐：18项代币化零售产品获认可 资管规模约13亿美元",
@@ -1133,6 +1318,14 @@
      "url": "https://www.zhitongcaijing.com/content/detail/1529600.html",
      "date": "2026-11-26",
      "ts": "2026-11-26T21:05+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "香港证监会：获证监会认可代币化零售产品增至 18 项，总资产管理规模约 13 亿美元",
+     "src": "foresightnews",
+     "url": "https://foresightnews.pro/news/detail/118600",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T00:30+08:00",
      "via": "Bing"
     }
    ],
@@ -1162,11 +1355,35 @@
     },
     {
      "title": "Hyperliquid 为何被香港证监会列入警示名单？有什么影响？",
-     "src": "搜狐",
-     "url": "https://www.sohu.com/a/1106797985_382039",
+     "src": "腾讯网",
+     "url": "https://news.qq.com/rain/a/20261126A0DT7M00",
      "date": "2026-11-26",
      "ts": "2026-11-26T18:12+08:00",
      "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "汇丰redcoin港元稳定币推出首月用户数破10万将逐步拓展场景",
+   "title": "汇丰RedCoin港元稳定币推出首月用户数破10万，将逐步拓展场景",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T12:26+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "汇丰RedCoin港元稳定币推出首月用户数破10万，将逐步拓展场景",
+     "src": "移动支付网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91RkJ3QU9aZUtEV0JZRmZaZU44aTdkdC1nQUNsLWI2UGdzZFVFT3R6c2h2bmQwaDN1OURIZmxFYl9Cel9QNzRSQ3pKbUdzRmJ5Y1JuWXJlblI5SENoZmtzTTdnZw?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T12:26+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -1223,6 +1440,30 @@
      "date": "2026-11-26",
      "ts": "2026-11-26T06:00+08:00",
      "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "stablecoinregulationbycountry2026tracker",
+   "title": "Stablecoin Regulation by Country: 2026 Tracker",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T23:54+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Stablecoin Regulation by Country: 2026 Tracker",
+     "src": "OneSafe",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZGtyamwzSkFHNW5nblNhSDBkM1RIREo0clhFY0ttY1h2YXJsSUtkeGdmdXRZajZ3QzZhVzZZcGNDamlwdkxMZWRJRWI2NVN6ZWVpSkF0SS15RF9ZY3pmOTJIbDkzakstVC1zN3pFVlJXVWRlQWlta2lpSERRQQ?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T23:54+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -1432,6 +1673,54 @@
    "role": "资讯"
   },
   {
+   "id": "tokenizedhkdfundadvancesdigitaltreasurym",
+   "title": "Tokenized HKD fund advances digital treasury management",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T20:34+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Tokenized HKD fund advances digital treasury management",
+     "src": "Asset Publishing and Research",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkNkUG11V3h6NGt4ZmtSRzVzSjVVS0lrUzdxRmNyOUFXWklvRU9ZUzI2cGd2TWlMaXIwNEtYZFNPV295MmRxUjR1NjRQRmw5R0pVaFFTRTVrZkxuOGNSN2hRazhoT1V2NGFnYUh0dWRiMlNubXItU3FRY1FqT0lPaGJfTkJKdGFBbFp3YTJFS0N2Z3ZWOFlNRDZ3?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T20:34+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "hkrecordshk1019bnofaumasofoctoberwith18a",
+   "title": "HK records HK$10.19 bn of AUM as of October with 18 approved tokenized retail products",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T20:23+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "HK records HK$10.19 bn of AUM as of October with 18 approved tokenized retail products",
+     "src": "The Standard (HK)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdTdoWk0wcXZ5V3VKQi1ua3otTm1wUWtRb2hzTTQ5WmgybW9sN0F6Qkh0N0FycVBPeWl3Wl90Z0dwaFh1NHc2RDZ5RHVZLVQ3Mmw5cDZGcVpqNURkdlZZZUZRczgteHllY1BVXzhFVmNZOGZQMy1lek1oSU1nTWhJeEpvUGhxZzUzX01DN0xmZkZZMmlqT3RQU1lacXI4QkVBT2pGMnZ4UVliUFF3alY5c3hPQ2VvRHpDYnR2bUFwcWtETlFMUEtiUHhWWk5sMlNMX3VubQ?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T20:23+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "sfcobtainsdisqualificationordersagainstt",
    "title": "SFC obtains disqualification orders against three former directors of China Longevity Group Company Limited over material financial misstatements and disclosure failures",
    "date": "2026-11-26",
@@ -1480,70 +1769,14 @@
    "role": "监管"
   },
   {
-   "id": "blackrocklauncheshongkongtokenizedfundwi",
-   "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-   "date": "2026-11-24",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T04:56+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 5,
-   "articles": [
-    {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "ADVFN Brasil",
-     "url": "https://br.advfn.com/noticias/NEWSBTC/2026/artigo/99775072",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:36+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnRWV2ZKTUNyTjcxM0g4OVgxZ2NBS0g1RkdIMjFsMnVVMnhMYnhNZDVDWUp1RGFTZDlweXRBZFJzZEdnVjBVMG56LWhoSTc1UEZSRkpBYk56UzMzQi16Q1JxY3RGZXcyVGN2Y0lSZnBsN1hHTmV0Y0wtSUI1TVpNaG1uV0lKaUU0cG5zdEdXQmYzZ1VtSHpJbG80SU4wbFdrZnB5WWU4S1dMM0MwT2c0R0FYeE85cUd5S3dyVWVtblBQNFBo?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:35+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock launches Hong Kong tokenized money market fund with HK$10 minimum",
-     "src": "Holder.io",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdkRBU1FpYmxMdWhxRU9fUmZWUnlmb3kzM1RrbzJiLWtxWm8zWFAwSHo1TUJoY1RabzNnWlNDMTQ4Zk1jSlhQbXpfdGJ6T05tODIyU3BHYkhHUDlZb3Vn?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:35+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "NewsBTC",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWVJRVdwcV9jaGtraUpObW5wLVpENW4yaXlWUFJjLXVsTzhVZkc1cFJCeHVMcFVJUzlXSVFmQ0pFa3F5YXl3b1F1WFQ5UVBNNTktR285WE5vMDczS3dYT0p3YVU1amp6TUlHbU9Wbm5YVHJiVFlOTUVHclFyakVpV096Y2JwT1R2WXfSAY8BQVVfeXFMTmQyNU1CYnpCeEl0Q3Y2YnBiMHFfTlFsZUt2R3E5RkxXRGpCQ1o1eUliTFgwd3hMbGJaRk92SFFGMXY1X1o0N2c4QVdJUjFsTUg4TGlrVE9VdlA4ZlgxcHZUYVNHM0p5SDJiNnJxQTQ2WkQtRXp0NW5CZjlsdHg2TDExZG8xR2JyUWVQc0dGOTg?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:37+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock launches $100m HKD tokenized MMF with Ant Intl, StanChart as investors",
-     "src": "Ledger Insights",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVKV19RVDJkMEtTRm1BQ2t4VEs0U3N0RGJlcWVfZUxURGhXMTBSVVV5Rzc3blVXVnlySG9ZU2ZJeUZscDE2dU5sbUJ1M1NoOUlJV2k4NWM1QW5mNm44R0FmcHJjNVIySjBxSlhjenVRVHFKdEVfUWg4TUxZS1MtOGxpODJNbllQM3c3ZUZPUm13R0RjNmo0NlI1TzJNWGpYRkVoU2ZtNFJXcDQzV1pj?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T04:56+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "数码港区块链与数字资产试点资助计划20现正接受申请聚焦rwa稳定币及agenti",
    "title": "数码港「区块链与数字资产试点资助计划2.0」现正接受申请聚焦RWA、稳定币及Agentic AI等前沿应用每个获批项目最高资助50万港元",
    "date": "2026-11-24",
    "last": "2026-11-25",
    "ts": "2026-11-25T12:24+08:00",
    "topics": [
-    "RWA"
+    "RWA",
+    "监管"
    ],
    "n": 3,
    "articles": [
@@ -1582,7 +1815,7 @@
    ],
    "sfc": false,
    "hits": [],
-   "role": "资讯"
+   "role": "监管"
   },
   {
    "id": "hongkongplanstorequirebankstoprovideprer",
@@ -1878,6 +2111,30 @@
    "role": "监管"
   },
   {
+   "id": "稳定币为何能长期存在盘点五大头部稳定币的生存之道",
+   "title": "稳定币为何能长期存在？盘点五大头部稳定币的生存之道",
+   "date": "2026-11-25",
+   "last": "2026-11-25",
+   "ts": "2026-11-25T15:37+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "稳定币为何能长期存在？盘点五大头部稳定币的生存之道",
+     "src": "币界网",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15UGVILVNRU3VfZkdCbGc2bV94aW5aN1Joak14RDNMaTM3VlZaYjlWc1I4c1Q1QXNyMy0zUTRONTQ1U01selZVTHJIdEZGZjdOblhfbA?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T15:37+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "osl集团发布企业稳定币应用指南助企业制定专属稳定币战略",
    "title": "OSL集团发布企业稳定币应用指南，助企业制定专属稳定币战略",
    "date": "2026-11-25",
@@ -2052,6 +2309,30 @@
    "role": "资讯"
   },
   {
+   "id": "blackrocklaunches100mhkdtokenizedmmfwith",
+   "title": "BlackRock launches $100m HKD tokenized MMF with Ant Intl, StanChart as investors",
+   "date": "2026-11-25",
+   "last": "2026-11-25",
+   "ts": "2026-11-25T04:56+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "BlackRock launches $100m HKD tokenized MMF with Ant Intl, StanChart as investors",
+     "src": "Ledger Insights",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVKV19RVDJkMEtTRm1BQ2t4VEs0U3N0RGJlcWVfZUxURGhXMTBSVVV5Rzc3blVXVnlySG9ZU2ZJeUZscDE2dU5sbUJ1M1NoOUlJV2k4NWM1QW5mNm44R0FmcHJjNVIySjBxSlhjenVRVHFKdEVfUWg4TUxZS1MtOGxpODJNbllQM3c3ZUZPUm13R0RjNmo0NlI1TzJNWGpYRkVoU2ZtNFJXcDQzV1pj?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T04:56+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "hongkongdebuts247multicurrencysettlement",
    "title": "Hong Kong Debuts 24/7 Multi-Currency Settlement for Tokenized Bonds",
    "date": "2026-11-25",
@@ -2076,23 +2357,23 @@
    "role": "资讯"
   },
   {
-   "id": "hongkongcsdlaunchescmudapaddstokenizatio",
-   "title": "Hong Kong CSD launches CMU DAP, adds tokenization of conventional bonds",
+   "id": "hincopenshighyieldtokenizationonaavehori",
+   "title": "HINC opens high-yield tokenization on Aave Horizon",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T12:23+08:00",
+   "ts": "2026-11-25T17:00+08:00",
    "topics": [
     "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Hong Kong CSD launches CMU DAP, adds tokenization of conventional bonds",
-     "src": "Ledger Insights",
-     "url": "https://www.ledgerinsights.com/hong-kong-csd-launches-cmu-dap-adds-tokenization-of-conventional-bonds/",
+     "title": "HINC opens high-yield tokenization on Aave Horizon",
+     "src": "Observatorio Blockchain",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2o4OFZTS1piRlVvSk82MWxPRUZZZWZ3T3JacDFQVkw5N2RueGpKQ0ZhU21VQUtRcDZiTEZ1cjRDZ0ZNMmMxOUlTWFpEVTVJcUlyWmtwWUFxTFpJd3VseDFrdGpUUDBhN252Z2xOTmUwbmQ5OGQ3b0FZeDRjNXVqXzR1UUxTQnZUa0VHMTV0ellya0RqN2N5QWI4QjdiTTQ?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T12:23+08:00",
-     "via": "Bing"
+     "ts": "2026-11-25T17:00+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -2184,6 +2465,30 @@
    "role": "线索"
   },
   {
+   "id": "贝莱德blkus港元数字流动性基金正式推出为首只香港注册代币化货币市场基金",
+   "title": "贝莱德(BLK.US)港元数字流动性基金正式推出 为首只香港注册代币化货币市场基金",
+   "date": "2026-11-24",
+   "last": "2026-11-24",
+   "ts": "2026-11-24T14:34+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "贝莱德(BLK.US)港元数字流动性基金正式推出 为首只香港注册代币化货币市场基金",
+     "src": "feng.ifeng.com",
+     "url": "https://feng.ifeng.com/c/8yJWGQfcpNh",
+     "date": "2026-11-24",
+     "ts": "2026-11-24T14:34+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "advancedaipoweredcryptoinvestmentresearc",
    "title": "Advanced AI-Powered Crypto Investment Research Platform",
    "date": "2026-11-24",
@@ -2232,38 +2537,6 @@
    "role": "资讯"
   },
   {
-   "id": "香港证监会hyperliquid为可疑虚拟资产交易平台",
-   "title": "香港证监会：Hyperliquid为可疑虚拟资产交易平台",
-   "date": "2026-11-23",
-   "last": "2026-11-23",
-   "ts": "2026-11-23T14:44+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "香港证监会：Hyperliquid为可疑虚拟资产交易平台",
-     "src": "移动支付网",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BYzJVX1hFd2JPRThpbkFEYU8zU1UyYUhFSnAyQmNzdzRzWURvN1ozZ3VkTE5LNTJjZnhFU0VwSkxFM3ZZVy13TDEtOFpWTkdsVXFvVjdWcWFBdldZTnVscGZndw?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T14:44+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "香港证监会：Hyperliquid为可疑虚拟资产交易平台",
-     "src": "mpaypass",
-     "url": "https://www.mpaypass.com.cn/news/202611/23144643.html",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T14:44+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "香港推动将加密托管商和顾问纳入许可监管规则",
    "title": "香港推动将加密托管商和顾问纳入许可监管规则",
    "date": "2026-11-23",
@@ -2296,31 +2569,30 @@
    "role": "监管"
   },
   {
-   "id": "从宣布到刊宪香港虚拟资产法案进入首读倒计时",
-   "title": "从宣布到刊宪：香港虚拟资产法案进入首读倒计时",
+   "id": "香港证监会hyperliquid为可疑虚拟资产交易平台",
+   "title": "香港证监会：Hyperliquid为可疑虚拟资产交易平台",
    "date": "2026-11-23",
    "last": "2026-11-23",
-   "ts": "2026-11-23T20:32+08:00",
+   "ts": "2026-11-23T14:44+08:00",
    "topics": [
-    "监管",
-    "竞品"
+    "监管"
    ],
    "n": 2,
    "articles": [
     {
-     "title": "从宣布到刊宪：香港虚拟资产法案进入首读倒计时",
-     "src": "a.foresightnews.pro",
-     "url": "https://a.foresightnews.pro/article/detail/101847",
+     "title": "香港证监会：Hyperliquid为可疑虚拟资产交易平台",
+     "src": "mpaypass",
+     "url": "https://www.mpaypass.com.cn/news/202611/23144643.html",
      "date": "2026-11-23",
-     "ts": "2026-11-23T20:32+08:00",
+     "ts": "2026-11-23T14:44+08:00",
      "via": "Bing"
     },
     {
-     "title": "从宣布到刊宪：香港虚拟资产法案进入首读倒计时",
-     "src": "foresightnews",
-     "url": "https://foresightnews.pro/article/detail/101847",
+     "title": "香港将 Hyperliquid 列入“可疑”加密平台名单",
+     "src": "中金网",
+     "url": "https://www.cngold.com.cn/202611233464278964.html",
      "date": "2026-11-23",
-     "ts": "2026-11-23T04:31+08:00",
+     "ts": "2026-11-23T00:00+08:00",
      "via": "Bing"
     }
    ],
@@ -2353,47 +2625,24 @@
    "role": "监管"
   },
   {
-   "id": "香港打击虚拟资产业务冒牌宣传冒称牌照申请人可判监两年违规使用称衔可罚10万港元",
-   "title": "香港打擊虛擬資產業務冒牌宣傳：冒稱牌照申請人可判監兩年，違規使用稱銜可罰10萬港元",
+   "id": "从宣布到刊宪香港虚拟资产法案进入首读倒计时",
+   "title": "从宣布到刊宪：香港虚拟资产法案进入首读倒计时",
    "date": "2026-11-23",
    "last": "2026-11-23",
-   "ts": "2026-11-23T01:43+08:00",
+   "ts": "2026-11-23T20:32+08:00",
    "topics": [
-    "监管"
+    "监管",
+    "竞品"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "香港打擊虛擬資產業務冒牌宣傳：冒稱牌照申請人可判監兩年，違規使用稱銜可罰10萬港元",
-     "src": "鉅亨網",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSRWxmQllIZ0tVM3gzMG1uZko4MGdUb3NJOTRkX0NDRmpHTU5rWG1faFB3YzlXU05uZzdwRXZPOVBXOVNCQUVjVEppYTVnVDQ?oc=5",
+     "title": "从宣布到刊宪：香港虚拟资产法案进入首读倒计时",
+     "src": "a.foresightnews.pro",
+     "url": "https://a.foresightnews.pro/article/detail/101847",
      "date": "2026-11-23",
-     "ts": "2026-11-23T01:43+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "港拟扩虚拟资产发牌四类服务纳证监规管",
-   "title": "港擬擴虛擬資產發牌 四類服務納證監規管",
-   "date": "2026-11-23",
-   "last": "2026-11-23",
-   "ts": "2026-11-23T07:03+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "港擬擴虛擬資產發牌 四類服務納證監規管",
-     "src": "力報",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUmRTcmVhcXZqVU53NUJCQTVQOVAtaklqMVMyWm9KR2ZBZ29mUE45X0dpUFN3Y29yZG4xYmJEc3JEdjl1TVVnRXUya3IyM2MtLVhB?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T07:03+08:00",
-     "via": "Google"
+     "ts": "2026-11-23T20:32+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -2457,6 +2706,49 @@
    "role": "监管"
   },
   {
+   "id": "代币化存款落地香港兴业银行香港分行加入ensembletx引爆2026数字金融新",
+   "title": "代币化存款落地香港！兴业银行香港分行加入EnsembleTX引爆2026数字金融新浪潮",
+   "date": "2026-11-23",
+   "last": "2026-11-23",
+   "ts": "2026-11-23T20:14+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "代币化存款落地香港！兴业银行香港分行加入EnsembleTX引爆2026数字金融新浪潮",
+     "src": "搜狐",
+     "url": "https://www.sohu.com/a/1105383226_122066679",
+     "date": "2026-11-23",
+     "ts": "2026-11-23T20:14+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "兴业银行",
+     "kind": "银行",
+     "firms": [
+      {
+       "ce": "ALZ901",
+       "en": "Industrial Bank Co., Ltd.",
+       "zh": "興業銀行股份有限公司",
+       "ras": [
+        "T1",
+        "T13",
+        "T4",
+        "T9"
+       ],
+       "va": []
+      }
+     ]
+    }
+   ],
+   "role": "线索"
+  },
+  {
    "id": "hongkongbillexpandsvirtualassetlicensing",
    "title": "Hong Kong bill expands virtual asset licensing framework",
    "date": "2026-11-23",
@@ -2474,54 +2766,6 @@
      "date": "2026-11-23",
      "ts": "2026-11-23T02:21+08:00",
      "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hongkongexploresagenticaitocatchcryptocr",
-   "title": "Hong Kong Explores Agentic AI to Catch Crypto Crime as Stablecoins Carry 84% of Illicit Volume",
-   "date": "2026-11-23",
-   "last": "2026-11-23",
-   "ts": "2026-11-23T08:12+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Hong Kong Explores Agentic AI to Catch Crypto Crime as Stablecoins Carry 84% of Illicit Volume",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DQU1keVA5TkE5U0V6WkVzbjJjaHp0OGNuYzRzVmhOX3JIUlBmU1V2X19IeDlLaHhVM1NhUXY0bGd0R0NFQWlWWTBqS2k0UjRvSzRTZENldTFyUQ?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T08:12+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hongkongpoliceandregulatorstestagenticai",
-   "title": "Hong Kong Police And Regulators Test Agentic AI For Crypto Crime Detection With No Vendor Confirmed",
-   "date": "2026-11-23",
-   "last": "2026-11-23",
-   "ts": "2026-11-23T07:53+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Hong Kong Police And Regulators Test Agentic AI For Crypto Crime Detection With No Vendor Confirmed",
-     "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMGlDaGMxeUlRenFxNlhKMXZPU3hXRzJTREJiWU1WcGVUc0pxb1VIV1R1bGdnaU9zRnplNTFFeU9IV2xFcGxCQXNYbkxJV01WLUpIeGZKZU1tVWZUdFFYZ3pPZTFLWFc2U09hVmN4dUZyYUhtM3dOZXVabVh0Zzd6ai00MnlleEZFUm1SNThmWHI5TGY3dk5qYjRyM21HZTBDajhpcl9fMWVMUjM0OTFUSDR1dmlaVnhyUHpjcFRYcmdmRjlTQ01NU2dOV050QnpaazI2bVBR?oc=5",
-     "date": "2026-11-23",
-     "ts": "2026-11-23T07:53+08:00",
-     "via": "Google"
     }
    ],
    "sfc": false,
@@ -2611,22 +2855,46 @@
    "role": "资讯"
   },
   {
-   "id": "stablecoinregulationgetsrealhsbcstokeniz",
-   "title": "Stablecoin Regulation Gets Real: HSBC's Tokenized Fund Move",
+   "id": "hongkongenactscryptoandamendedcrsreporti",
+   "title": "Hong Kong Enacts Crypto and Amended CRS Reporting Law",
    "date": "2026-11-23",
    "last": "2026-11-23",
-   "ts": "2026-11-23T09:30+08:00",
+   "ts": "2026-11-23T16:00+08:00",
    "topics": [
     "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Stablecoin Regulation Gets Real: HSBC's Tokenized Fund Move",
-     "src": "OneSafe",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGFSNEVET01yankxMUthSXlqQUp1M3NjUHNZVFk3dDRwVjhhRFFIRE9uUmJaRUxlV0FQUmRCZ09oeGpZMXJPR282N3FzWkhyTWJIUlB3QmQ2eXBSV2FwYmpNLWZiSVNfTmJkY2RhTTRIcFJCTGxsWGZOSTlZeGxWZDdmTDZwS0YzazJMSElR?oc=5",
+     "title": "Hong Kong Enacts Crypto and Amended CRS Reporting Law",
+     "src": "Outbound Investment Group",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vOEF3WXVFWG1vdVlFXzRpa3IzU1VfbWp6MmxhRVNZLWpYWmxWWEpYVkttZDVGQXlPYnJVYzVOVkZRQVVoR0x1ZmpZNmV6Q21NU3lxcUMtc3pDNFBCY24tNEZGZ1hDTm9QT0F3Vm1pQnF1R3Bsc2RCeFRVOTlmQQ?oc=5",
      "date": "2026-11-23",
-     "ts": "2026-11-23T09:30+08:00",
+     "ts": "2026-11-23T16:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "hsbcopenstokenizedhongkongdollarmoneymar",
+   "title": "HSBC Opens Tokenized Hong Kong Dollar Money Market Fund Class to Retail Clients via RedCoin on Ethereum",
+   "date": "2026-11-23",
+   "last": "2026-11-23",
+   "ts": "2026-11-23T13:50+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "HSBC Opens Tokenized Hong Kong Dollar Money Market Fund Class to Retail Clients via RedCoin on Ethereum",
+     "src": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWlpjRW52bHZEZ2pZbGFzVHdicjVEWnNfVkR3QnlCWGpxQVBCS29IcTNOa2c0ZXRCSk1kN181R3lrYS1jU1VOWTFrT0hqOF95QURwS2otRkpwc0pNek96bDcyekhFMHhBcGFZeGNycjlCLTlZVTk4LTV3LUlLYklja1FLbnFPc1VEaVgxZV9fVVJEWl9XalFoUnRqNW95Mkpnb0hPMGdMbnBkWF81LUZadm9XNHJMRUdkcjJOSUROR3BTcF9PdmhKek96bzFNa2VfdzdWbVlpWnJ2ZG55QnFYa1hB?oc=5",
+     "date": "2026-11-23",
+     "ts": "2026-11-23T13:50+08:00",
      "via": "Google"
     }
    ],
