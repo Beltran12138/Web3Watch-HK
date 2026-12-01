@@ -1,42 +1,42 @@
 {
- "built": "2026-12-01T10:23+08:00",
- "since": "2026-11-24",
+ "built": "2026-12-02T06:45+08:00",
+ "since": "2026-11-25",
  "log": [
   {
    "topic": "监管",
    "q": "香港 虚拟资产 牌照",
-   "fetched": 24,
+   "fetched": 25,
    "in_window": 19
   },
   {
    "topic": "监管",
    "q": "证监会 虚拟资产 交易平台",
-   "fetched": 31,
-   "in_window": 28
+   "fetched": 29,
+   "in_window": 24
   },
   {
    "topic": "监管",
    "q": "香港 稳定币 牌照",
-   "fetched": 40,
-   "in_window": 14
+   "fetched": 27,
+   "in_window": 15
   },
   {
    "topic": "监管",
    "q": "Hong Kong SFC virtual asset licence",
-   "fetched": 18,
+   "fetched": 20,
    "in_window": 14
   },
   {
    "topic": "监管",
    "q": "Hong Kong stablecoin licence HKMA",
-   "fetched": 21,
-   "in_window": 17
+   "fetched": 22,
+   "in_window": 18
   },
   {
    "topic": "中资券商",
    "q": "中资券商 虚拟资产 香港",
    "fetched": 16,
-   "in_window": 4
+   "in_window": 3
   },
   {
    "topic": "中资券商",
@@ -47,26 +47,26 @@
   {
    "topic": "中资券商",
    "q": "中资券商 香港 内地客户",
-   "fetched": 12,
+   "fetched": 9,
    "in_window": 0
   },
   {
    "topic": "竞品",
    "q": "HashKey",
-   "fetched": 19,
-   "in_window": 9
+   "fetched": 24,
+   "in_window": 13
   },
   {
    "topic": "竞品",
    "q": "OSL 数字资产",
-   "fetched": 13,
-   "in_window": 4
+   "fetched": 15,
+   "in_window": 6
   },
   {
    "topic": "竞品",
    "q": "EX.IO 香港",
-   "fetched": 11,
-   "in_window": 1
+   "fetched": 9,
+   "in_window": 0
   },
   {
    "topic": "竞品",
@@ -77,26 +77,26 @@
   {
    "topic": "RWA",
    "q": "香港 RWA 代币化",
-   "fetched": 37,
-   "in_window": 19
+   "fetched": 31,
+   "in_window": 15
   },
   {
    "topic": "RWA",
    "q": "Hong Kong tokenized fund",
-   "fetched": 56,
-   "in_window": 45
+   "fetched": 44,
+   "in_window": 32
   },
   {
    "topic": "机构需求",
    "q": "家族办公室 加密资产 配置 香港",
-   "fetched": 14,
+   "fetched": 15,
    "in_window": 4
   },
   {
    "topic": "机构需求",
    "q": "Hong Kong family office crypto allocation",
-   "fetched": 14,
-   "in_window": 3
+   "fetched": 16,
+   "in_window": 2
   },
   {
    "topic": "SFC 新闻稿",
@@ -105,25 +105,270 @@
    "in_window": 4
   }
  ],
- "articles": 188,
+ "articles": 172,
  "stories": [
+  {
+   "id": "hashkeyexchangehasaddedtethersusatstable",
+   "title": "HashKey Exchange has added Tether’s USAT stable...",
+   "date": "2026-12-01",
+   "last": "2026-12-02",
+   "ts": "2026-12-02T02:19+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 6,
+   "articles": [
+    {
+     "title": "HashKey Exchange has added Tether’s USAT stable...",
+     "src": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3Ewc0xmUHhHY3JoYTA5RjFMLXpUSjRqNGNRNzVaZmdBbmZxbXRMbVV6ck1YcnJUYWU1LXNPd3gxRzVQcFJUTWlPRW1hM3dxMkVDeHcwbHR0MmVsVktIODhjekgzdXkzYTMyd0E4LUFrbGhvNjlzank2LUViZDlqQzNaWU40enNNcTFN?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T21:26+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HashKey Exchange Adds Tether’s Regulated USAT Stablecoin",
+     "src": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pTkVKRWRsREJlRWxSZjlOQ2s2YVR4VlVCczdYZ3J0N2NueTh6NFp4aDBkUHFNU2JYZkwwd3lEbkZFaUduTHJkOUpnTzF2bWtocVlzeVdXbEE?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T21:07+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "Tether’s USAT stablecoin lands on HashKey Exchange in Hong Kong",
+     "src": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/tether-usat-stablecoin-hashkey-exchange-listing/",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T17:29+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "Tether’s USAT lists on Hong Kong’s HashKey Exchange for qualified investors",
+     "src": "coinness",
+     "url": "https://coinness.com/en/news/1177514",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T09:41+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "HashKey Exchange Lists Tether-Backed USAT Stablecoin for Asian Users",
+     "src": "phemex",
+     "url": "https://phemex.com/news/article/hashkey-exchange-lists-tetherbacked-usat-stablecoin-for-asian-users-105324",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T09:28+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "Tether’s USAT stablecoin lands on HashKey Exchange in Hong Kong",
+     "src": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0k0V3FFRmpseTlZQ21Vc3UxLXpfdUJDLXlFc0lDTm5Nd3VXVE12WDBhNnB3MnpJeHhnWmJIY1lQS2gxRGNKTWo4SmdJdHhBT3RWejFJcWN5bkxhNEV4X2x6VDd5ZjY5WnA3U0c3VGJtcUQxbXprSy1MLWtNcHI0eA?oc=5",
+     "date": "2026-12-02",
+     "ts": "2026-12-02T01:30+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HashKey Lists Tether's USAT Stablecoin",
+     "src": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUlWZ2ZxamlzY3dWcVFuS2VUaVBfQ3MzU0ktZko0VFZ5azB0TkNXV1BvRlB3Wkx3WVpDdWxIM0xIeXMtRTRzRTlpZ2Fab1AybFhMWEZzTU1yRHdyaXVlVktBenMxWlljVjQ0dzJHQXJHbUpielhBZmhNdmxyM0hHWA?oc=5",
+     "date": "2026-12-02",
+     "ts": "2026-12-02T02:19+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "hongkonglaunchesdigitalassetplatformford",
+   "title": "Hong Kong launches digital asset platform for debt securities",
+   "date": "2026-12-01",
+   "last": "2026-12-02",
+   "ts": "2026-12-02T03:10+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Hong Kong launches digital asset platform for debt securities",
+     "src": "DL News",
+     "url": "https://www.dlnews.com/articles/markets/hong-kong-launches-digital-asset-platform-for-debt-securities/",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T11:10+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "Hong Kong launches digital asset platform for debt securities",
+     "src": "DL News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmtrQ1lEQ2xUV2ZycnhxWjdsNFRrcldSYUlFMEc2U3V4S0ZncENXUUhBRWxsTEVSNjYtZ1V4N0t1aHVmUzA5TnRjczlOWEo2RXBvcWJfQWJOWm5OM0gyWTFhX0UtVElEZW1zMlNmbTA4LVpPQjBVNlgtZUJRcENBVHZvLW5YV200WkJxT3gwQVJISjNLbHFTTDRSTEpBOXZDRE94RA?oc=5",
+     "date": "2026-12-02",
+     "ts": "2026-12-02T03:10+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "blackrockopensliquiditytokenizationinhon",
+   "title": "BlackRock opens liquidity tokenization in Hong Kong",
+   "date": "2026-11-25",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T14:03+08:00",
+   "topics": [
+    "RWA",
+    "竞品"
+   ],
+   "n": 7,
+   "articles": [
+    {
+     "title": "BlackRock opens liquidity tokenization in Hong Kong",
+     "src": "Observatorio Blockchain",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdEMEFlRi1oWl9BWk5ETVRZTEhYSEtRUjBhakFteXBlX3BIWS1qUWFwNXVLbGQ5MlA1NmI1dmM5Zk9vQ1NQd2Z4Mm54U2NqU0g4aVlfcGhBdnZDbUhjN0Y4STVmWmtrZU1EZUZWMDY4SUdudC1RVzR5cTNFNHlLdV9zWU1jTU5OSzFxWkw1ZldHUS1ESFV3SjZB?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T16:00+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Opens a Tokenised HKD Money Fund in Hong Kong",
+     "src": "Blockhead",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVU0xM1B6U2xzN0prNGlmbE0wUUZVbGViY3dMRU9NMElSYW8wUmwya2JHU1JvU2ZkWDBReE1VLUNqbFRUVHN2SGxLUTExSlRDa2NOUVJFaVJCdFJnWTVleEl6Z0RxWmx4anlSWUEtSWE4WjJTS2pzLTZrOXVhMkswcWU2SVBWelBYc1FONjZfSjVleTNCUUVJ?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T15:19+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Launches Tokenised Money Market Fund in Hong Kong",
+     "src": "Serrari Group",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamZHWTFhcGRpaVBaU2N5Tm1GUDNDejRDREZsOFdwdEZLVHNHa01ZaUNuZU1PUzZLWlJaamNLNjBCUERIODF1V1ktQzRnVDFUZTluWWZ6enQzNUhHTHlZX0RwaU9iQ1lEdTQ5Z0tEOVpIY1JrSGdsemlRNnhaSjR1Q25XNGVSTjNPRmg5NWR3?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T15:23+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Opens Tokenized HKD Money Market Fund to Hong Kong Investors",
+     "src": "ValueWalk",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcThxSWt4VnVXemU5Umg2clJKZ0xvSWo3eHRISDRWVUQybXktRjlqbml4bWVDVXNCMTY2Nl9MdnFMM0RKOHpnNkt5OFAxWWZNYm9GR2dSZHNDT0pULXRPSUpBUlZFSkZSb0VvcEpWNnIwc0VfTkE5cmFKLW5meXN4UEN1dnU?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T17:09+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Launches Tokenized Hong Kong Dollar Cash Fund",
+     "src": "Outbound Investment Group",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2dwWFpFRDJQNlJDWktwTjVsc1MwSDdXd0N5UTEzOUh3OHF5cDdhV3JIek92OGFsbWFUWlduR05tTEVrdWZFRjBDZW4xRkNGSzdtT0RpRzdGSzU1dmsxQUlrV3VJU2lYSW5pbTAtOFJ3SlRqaUJwblgtMnktbXlpYmkyVmk?oc=5",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T21:29+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "Franklin Templeton, HashKey Bring Tokenized Money Market Fund to Asian Investors",
+     "src": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHQ3NXFDS3YwNzgzSGx4dmJwODZkUElzY3dXd1VBWF9GRy1QVk9nS1Jnb2lLOGpyX2JDSl9abkRjMVpuTk5EY20xUG9sSzFZM2ZiWHBMMnY2dDhYeDRiSjQ3NFRmeG9TZm4zdTVRNlllaUlWVXVQN0dpalF5UE5YX0xQbFZCZkRvZ04xQmI5dnZsLXJYSS1FVmc0MEYweE11RUc4?oc=5",
+     "date": "2026-11-28",
+     "ts": "2026-11-28T07:30+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "BlackRock Brings Stablecoin Payments Into Traditional Money Market Funds in Hong Kong",
+     "src": "MEXC",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlB2SzQzYUZNc2NQX01NU19jRmNKMFVlUnF3WnlDR25UR0lWY056WUhYZ0xhSU02TmVLMW9NLVptaVRsb05fcVVQcThjRWl5OS1XRUs3eTF2aU1XVE85TVZ4SzFwSWQwTXFCaHRsREhBTDF5Z0R5YllQY0pkSkhlMWNTRDVzX3FCMHBSRFpycWFBeVA4cUN2MlNuVElYSzhpLTZQU0R3LWZiQTZxQlg5X2xHRFp4bU5hVEY3TWluMFFxSWozMGNtbXh5S2QzTWM?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T14:03+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
   {
    "id": "cobosecureshongkongsfcapprovalinprincipl",
    "title": "Cobo Secures Hong Kong SFC Approval-in-Principle for Type 1 Licence",
    "date": "2026-11-30",
    "last": "2026-12-01",
-   "ts": "2026-12-01T03:20+08:00",
+   "ts": "2026-12-01T19:14+08:00",
    "topics": [
     "监管"
    ],
-   "n": 3,
+   "n": 4,
    "articles": [
     {
      "title": "Cobo Secures Hong Kong SFC Approval-in-Principle for Type 1 Licence",
-     "src": "markets.businessinsider.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHk0MnJ0QTNyNlIyS3BWRnAwYWVKeXM0bURGQ2Q3Q1VnX05Eb3hiTFNzX2Z4anNpWjc3eGNaZkpWRVB5ZkRzQW1PUHRrWXVIRmgwWlBPejcxUG1CMlFvT0hmbGppQ3BITHA1MUpFZUVVQTYxRzc3T2JYUlNXdFVVTElJZkVpTFpMcFo3WWM0VHU3MWFJdTNmVVNTY2JOVzEyRnNvM2hIMlVyVlcxMUtrY0dUZVJub0g5VjlVTmUwRzF1c2pY?oc=5",
+     "src": "The Manila Times",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWpRRVU3LWVpVnJtQ1QxV0hrcjVqTzh0eFBUdXZzNlZBR1RUNlBub25NVEZyWGZsQUxGXzBLaGlKbHVESlp1YVJzQnowRUtfLUFGS2Zobkg4T3NudnM2TkY1VXM2alo0Z213UEo3M2pmalI4dmJYT2ZNOEJOa05uWmQyc2stOGVpbHVnRXBMaFFfVDRlWHNfYlRCcDNpLVZNQmt4MHhmV1p5cjJfYzJ3QWFQNGttUHUyTGkxa0lWbXdPa0lvTEhtWlp1MjNudHVpay1Lam1QS3ZCTTgyYVHSAd4BQVVfeXFMUHVqUUVVNy1laVZybUNUMVdIa3I1ak84dHhQVHV2czZWQUdUVDZQbm9uTVRGclhmbEFMRl8wS2hpSmx1REpadWFSc0J6MEVLXy1BRktmaG5IOE9zbnZzNk5GNVVzNmpaNGdtd1BKNzNqZmpSOHZiWE9mTThCTmtOblpkMnNrLThlaWx1Z0VwTGhRX1Q0ZVhzX2JUQnAzaS1WTUJreDB4ZldaeXIyX2Myd0FhUDRrbVB1MkxpMWtJVm13T2tJb0xIbVpadTIzbnR1aWstS2ptUEt2Qk04MmFR?oc=5",
      "date": "2026-11-30",
-     "ts": "2026-11-30T23:52+08:00",
+     "ts": "2026-11-30T23:09+08:00",
      "via": "Google"
     },
     {
@@ -135,12 +380,319 @@
      "via": "Bing"
     },
     {
+     "title": "Cobo Wins SFC In-Principle Nod for Type 1 Crypto Dealing",
+     "src": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkM3QmRRN2M4ejQzcF9ZMjIyZzJOeGdTNTNTWlUtVEtsSkY4MFg2VTNVREJ3d2lOc0JWSGZ0TF82ZEVtb3ZwdDI0ZVdpSWROSjRicllFWGNaZUtFR1ItMk9kQkl6MWtrVllQOG9QU2xyT1BVTUlBRzhodnBDS1pqQkhRWDVvSzN0LU1LcWxZcWstT0RKdlV0bkh0cHlXZw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T19:14+08:00",
+     "via": "Google"
+    },
+    {
      "title": "Cobo Gains Hong Kong Licence Approval in Principle",
      "src": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjM1c3JRVWt6Y0JZV0lzVjFONERoT3g1ZFB2Ri1rRlBIOWszeHlvWnhHNEFhclU3Sk1tbC0xTjM1OHdpZ0hHOElQdU5xX3BqWmUyckRKQVdZZ3RrNjVERnBuYVYzMkVFdHdONWNpU2x2WlBzQ3FkZHNqV2EtOEFCRldpOGJ6R2lSYU9vLVdtTXQ?oc=5",
      "date": "2026-12-01",
      "ts": "2026-12-01T03:20+08:00",
      "via": "Google"
+    },
+    {
+     "title": "Cobo Secures Hong Kong Approval in Principle for Type 1 Dealing Licence",
+     "src": "FinanceFeeds",
+     "url": "https://financefeeds.com/cobo-secures-hong-kong-approval-in-principle-for-type-1-dealing-licence/",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T11:13+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "hsbcsredcoinstablecoinsurpasses100kusers",
+   "title": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
+   "date": "2026-11-30",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T21:15+08:00",
+   "topics": [
+    "RWA",
+    "监管"
+   ],
+   "n": 4,
+   "articles": [
+    {
+     "title": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
+     "src": "CoinGape",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclJLY0tuTUtVY3htZk1jSl9hZnpsNTRESHVHcWRiSFJaNTdrQmtOazZmb3gwRE4yT2lKSDZEblBzdEUtRnFya0RrR3d3RmU3WTNDOXUtS1pLN0FMTzc4cUdfaFRybG9fdzM2SWx1Q2VrTExzZkpUU2dVV2swUUNmc0FVQl9EN2xhdFp3ZDJ0V0FVaW5WaF96MUtNbE9wLUJqTWFqc19zQlBNNEk3NVMyY203MDJjQ014YXJIWDlRU2wydm4xNlFHVg?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T20:21+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HSBC’s RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/hsbc-redcoin-stablecoin-surpasses-100k-081738734.html",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T08:17+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "HSBC RedCoin stablecoin surpasses 100,000 users in first month",
+     "src": "DL News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXlmT3FLdWY1MTZFcHFHNkdPS2llMUpYa1NOM3lpQklNSnRoM0lBRVdLUk03SExHcjA5S2hzcEtuQkpCbVhmYXJJWEpYVl84ZWd4NmFWYWkweHRFMkhYZjNyX21RcnhER1RCUHk5YWRNTUllYkgzZC1SSEVYOXlwQ2pyNTdBWmpmVHN4YjJFdHp1cTQ1MHl2cG0ycnJqdTlJaTNqdw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T04:39+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HSBC's RedCoin Gains Traction as Digital Asset Expansion Accelerates",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYk9BMFhsM25HTUZqT2FyOXk4d1Jyek56RzBzWGlQMlpWUzFJOXNUUFFWREkxMVU2UU9qNml5UjNQS2JMa1g4NnJzNVpBVW53bkRhdnpyVHZKVUVnSThJLXpvVlhZMk5yOFRIN2hIVURwam96bmstOEpvcGM1M29EdlBvMjM4Y0JyWGZTZnlnbzc0UHBfY0g4VGFaRTZWN2NEV3FxVmZYUFhRUDRTdXd2ZU5HeFB1cWhYRWdSY2RKdFRjUQ?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T21:15+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "香港金管局回应第二批稳定币牌照国庆前后发放传言不评论市场传闻持开放而谨慎态度",
+   "title": "香港金管局回应“第二批稳定币牌照国庆前后发放”传言：不评论市场传闻，持开放而谨慎态度",
+   "date": "2026-11-30",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T14:05+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "香港金管局回应“第二批稳定币牌照国庆前后发放”传言：不评论市场传闻，持开放而谨慎态度",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nSE1YWVFDNnNvMlNydHNEVkVkbTg5UWZSMkxOOWpCelhYS0tWQ2V0NGNSNmd5M2k0X1ZMdG5IX2xGdlQweS1DcXJBeGhOdFlQM2lrYlFwRGlPbktxbXBoUnBEbVBhQQ?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T09:51+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "香港金管局回应“第二批稳定币牌照国庆前后发放”传言：不评论市场传闻，持开放而谨慎态度",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNWhYcUNPLWtJaGJKX1hXWlZ1OTdaVlFtYzlSOG1zRGNiS3l6Q0t0T0lUaU9EUVJlWi1Rek9NMHduc1VDZHJkTzNnQnFDTXktbWI1NVVxcU1leUJxSWRLSnFicDFmZw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T14:05+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "newspeechbyelisangspeechat2026apicpensio",
+   "title": "New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
+   "date": "2026-11-30",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T17:50+08:00",
+   "topics": [
+    "SFC 其他"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
+     "src": "SFC",
+     "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR201",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T16:29+08:00",
+     "via": "SFC"
+    },
+    {
+     "title": "New speech by Elisa Ng: Speech at AFA Executive Seminar",
+     "src": "SFC",
+     "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR202",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T17:50+08:00",
+     "via": "SFC"
+    }
+   ],
+   "sfc": true,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "移动支付网早报121国务院新条例明确支付机构义务央行注销1张支付牌照",
+   "title": "移动支付网早报12.1：国务院新条例明确支付机构义务，央行注销1张支付牌照",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T08:30+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "移动支付网早报12.1：国务院新条例明确支付机构义务，央行注销1张支付牌照",
+     "src": "移动支付网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pM2hXUzJEYUpQeDhPVTgxbGVBRWNEc045THN3M3BnXzVoT0pZLVdFSVF6b1JTbUpNbnhhVDg1SXhpTjcyZFF4azdUMjctbFlTUkhORkpvT2ItWjg0Y2dmNHZmYw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T08:30+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "深度解读u乐官网从流量红利到价值重构的数字资产新范式",
+   "title": "深度解读U乐官网：从流量红利到价值重构的数字资产新范式",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T03:38+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "深度解读U乐官网：从流量红利到价值重构的数字资产新范式",
+     "src": "集微网",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PeU5RVEpNcllLRVFhZXBzcEhha1NIVll6YzNUM1dUMlNnWHp5dkJ5VlhTNnpnc1JBZ2xOYThvZmVmWmlTejh5Y3dLSjFTMEFzaDRTa2dKX3dYX0NNNGFPLVBReUZOZXBFMzdncExVdw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T03:38+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "德林控股中期收入倍增启动新世代ai券商战略",
+   "title": "德林控股中期收入倍增 啟動「新世代AI券商」戰略",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T13:01+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "德林控股中期收入倍增 啟動「新世代AI券商」戰略",
+     "src": "newsdaily.tw",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFYUEtT0hmQWxfMktBbjhEWnhwemtqZngyTUFqMzhxVUd0TTlRVFhNdE9zWmREdkszQlBvM0hTU091SFVPZFpNa3BvUEF2UQ?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T13:01+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "2026年稳定币合规行业指南来了",
+   "title": "《2026年稳定币合规》行业指南来了！",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T17:11+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "《2026年稳定币合规》行业指南来了！",
+     "src": "移动支付网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQzVYN2JOU3lYU09nVV85VTZXeDhfOUxJandpZGFNVk5DR2dldmNYMXNFeEE5VTByVnlBbmJFMGVqODNlUzlhX2dlVWllUXBpcGJreVo0bDhVaG5zTXd1aF9hWQ?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T17:11+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "hashkeyexchange上线usat拓展美元稳定币产品及交易服务",
+   "title": "HashKey Exchange 上线 USAT，拓展美元稳定币产品及交易服务",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T08:25+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "HashKey Exchange 上线 USAT，拓展美元稳定币产品及交易服务",
+     "src": "PANews",
+     "url": "https://www.panewslab.com/zh/articles/01a230b5-b238-76b9-b668-7ea84c7f23a2",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T08:25+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "cyberportlauncheshk500000perprojectdigit",
+   "title": "Cyberport launches HK$500,000-per-project digital asset scheme as pilots reach commercial use",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T17:40+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Cyberport launches HK$500,000-per-project digital asset scheme as pilots reach commercial use",
+     "src": "South China Morning Post",
+     "url": "https://www.scmp.com/presented/business/topics/cyberports-digital-asset-grants/article/3376393/cyberport-launches-hk500000-project-digital-asset-scheme-pilots-reach-commercial-use",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T17:40+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -154,7 +706,6 @@
    "last": "2026-12-01",
    "ts": "2026-12-01T00:00+08:00",
    "topics": [
-    "机构需求",
     "监管"
    ],
    "n": 1,
@@ -171,6 +722,78 @@
    "sfc": false,
    "hits": [],
    "role": "监管"
+  },
+  {
+   "id": "rwa周刊香港金管局推出cmu债券代币化结算平台摩根大通和汇丰首次在伦敦交易数码",
+   "title": "RWA週刊：香港金管局推出CMU債券代幣化結算平台；摩根大通和滙豐首次在倫敦交易數碼黃金",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T15:00+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "RWA週刊：香港金管局推出CMU債券代幣化結算平台；摩根大通和滙豐首次在倫敦交易數碼黃金",
+     "src": "PANews",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzVZVE13NDl1bUN1ekxZeVBLcTlOckFNY1YyQkRqMTdSSWtNbTBDa2thTHBQaXYwQm01VWxFakxISlNnZFNBNktJc2ZqVGJJaXNaRUU4STNVOE1hdkphbFhsRTdUekptTk9QbGtkeFJ5X3hjVDBrQ1VPdmwtMVR3TEQwY2M4dw?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T15:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "xrpledgerstokenizedfundmarketposts10xann",
+   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T03:26+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFB5aG9EVGtsWjkzaEpVbHhJOUt6eUFkancyb2UwdWRGNUs4Z3I1MDZibXZ1cDZMT3hwTGgyVGtBcWg4TVNOZXRFNXczNTZQblI4M0ZhZm5iSlJ3RGVJNTJVM1NITm11Zk42Mzh1U09JN0RPUGtIdVBXdndjUzNqOWJTQ3VBM0Vab1VicjY3SzVidmtMOExfREo2RXBnUHR4UHZ0dzV0ZUtrZmI5N0JTMkdCWXBIV0hZcWpjTVJjUGNzSlVzeE1Oak02YjZwSXM0ZUdJWGIyT0hPQQ?oc=5",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T03:26+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "binancebringschinastokenizedaistocksinto",
+   "title": "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading",
+   "date": "2026-12-01",
+   "last": "2026-12-01",
+   "ts": "2026-12-01T03:44+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading",
+     "src": "Bitcoinist",
+     "url": "https://bitcoinist.com/binance-china-tokenized-ai-stocks-crypto-margin-trading/",
+     "date": "2026-12-01",
+     "ts": "2026-12-01T03:44+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
   },
   {
    "id": "inheritanceassetmanagementlimitedwasinvi",
@@ -197,8 +820,8 @@
    "role": "资讯"
   },
   {
-   "id": "新火集团01611新火资管取得证监会监管批准以扩展虚拟资产及证券服务证券之星",
-   "title": "新火集团(01611)：新火资管取得证监会监管批准以扩展虚拟资产及证券服务-证券之星",
+   "id": "新火集团01611新火资管取得证监会监管批准以扩展虚拟资产及证券服务",
+   "title": "新火集团(01611)：新火资管取得证监会监管批准以扩展虚拟资产及证券服务",
    "date": "2026-11-30",
    "last": "2026-11-30",
    "ts": "2026-11-30T17:56+08:00",
@@ -209,9 +832,9 @@
    "n": 6,
    "articles": [
     {
-     "title": "新火集团(01611)：新火资管取得证监会监管批准以扩展虚拟资产及证券服务-证券之星",
-     "src": "证券之星",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GcUVRa2VPTk5YczVueG5lTUVicjlwUnRGM3I1d01kcHQ3WDE5WWoyeUVwVDlmeTRtdDRXcXRIZWgxTmtYZ3QwaHUwV09QcGpVMi1wRVAyQ3k2SE1pZFE?oc=5",
+     "title": "新火集团(01611)：新火资管取得证监会监管批准以扩展虚拟资产及证券服务",
+     "src": "凤凰网",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCX3E2Nm9RcmdqWmEzREl5V1NMdF9qRm1rcVlDcE9ULXNFMjZjNUJjdUtzbENCS0Q5S0tIa1AyQWY5OW5YV21rb1BzLWo?oc=5",
      "date": "2026-11-30",
      "ts": "2026-11-30T17:50+08:00",
      "via": "Google"
@@ -222,6 +845,14 @@
      "url": "https://news.qq.com/rain/a/20261130A0DINK00",
      "date": "2026-11-30",
      "ts": "2026-11-30T17:56+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "新火集团(01611)公告及通告 - [其他-业务发展最新情况]自愿公告 - 新火资管取得证监会监管批准以扩展虚拟资产及证券服务",
+     "src": "搜狐",
+     "url": "https://www.sohu.com/a/1108428115_122014422",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T17:50+08:00",
      "via": "Bing"
     },
     {
@@ -249,17 +880,9 @@
      "via": "Google"
     },
     {
-     "title": "新火集团(01611)：新火资管取得证监会监管批准以扩展虚拟资产及证券服务",
-     "src": "凤凰网",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCX3E2Nm9RcmdqWmEzREl5V1NMdF9qRm1rcVlDcE9ULXNFMjZjNUJjdUtzbENCS0Q5S0tIa1AyQWY5OW5YV21rb1BzLWo?oc=5",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T17:50+08:00",
-     "via": "Google"
-    },
-    {
      "title": "新火集團(01611.HK)：新火資管取得證監會監管批准以擴展虛擬資產及證券服務",
      "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTkZGZkM4ZkRCeTlLS0t0c2xYby16eTVub3QwRGJLYlVBbkpBT0xIWU9vRGhyeFllUWRCSXFTOVlZRm1BbVgzcmh5QWJsOXYxVzJxck9ZWkx1UTJfazQ3Y01ESk1EYmlTYmc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nckN1cUoxOWQwN2pUWllyTnptbVQzeHVxeUNjZEw2WXN0cTdkTlBveV9oTG9UWWZiOThJZ3YyMU5STUIwWVdBY3dDT3E3MzVJbFhLQ2Vqc0ZiNjE1SGcyVFJuOXljR0l4bnc?oc=5",
      "date": "2026-11-30",
      "ts": "2026-11-30T17:47+08:00",
      "via": "Google"
@@ -286,7 +909,7 @@
    "topics": [
     "监管"
    ],
-   "n": 5,
+   "n": 4,
    "articles": [
     {
      "title": "香港证监会提醒：无牌交易平台Ju. com有投资者报称提取资产遇困难",
@@ -313,14 +936,6 @@
      "via": "Google"
     },
     {
-     "title": "香港证监会提醒：无牌交易平台Ju. com有投资者报称提取资产遇困难",
-     "src": "BlockBeats",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzWHJqcWZ4MzNQVkl3azJyZGJjb2F3MUdaT2JZdDh5aTg0aXhqM0pyakFMYnNnVVJaYjlZUmNZRXhiX2xpVTBKT2wyUkdOM24yQnhpcnNn?oc=5",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T19:43+08:00",
-     "via": "Google"
-    },
-    {
      "title": "香港证监会提醒投资者提防无牌虚拟资产交易平台Ju.com（聚币）",
      "src": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcEx5MW5hVE9RdzRXMTdEak5sdmNRQ2NpU0d6MVFMTksxQWJ2YWt5M0k2UW5FeTdqM1BKSjNaMHRteWMyNllmNFNiYVQxcE55bV9zdTRnbkFkTUxsRi1Eb1RsSHdpanM?oc=5",
@@ -342,51 +957,11 @@
    "role": "监管"
   },
   {
-   "id": "hongkongregulatorexplorestokenizedfundsd",
-   "title": "Hong Kong Regulator Explores Tokenized Funds, Deposits as AUM Reaches About $1.3B",
-   "date": "2026-11-30",
-   "last": "2026-11-30",
-   "ts": "2026-11-30T09:48+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 3,
-   "articles": [
-    {
-     "title": "Hong Kong Regulator Explores Tokenized Funds, Deposits as AUM Reaches About $1.3B",
-     "src": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbzlpUldmd1BRZmJuUUJ3S0dYSG9qMG1sQ0RJZWlONXBlRDN6WlVGMlRsZHpXdk5pNTJoUlM2V3p5MUhyWE5qVG5nemdDQlU1NlJlWS1wUXA1Wnc?oc=5",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T09:48+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "Hong Kong SFC: Tokenized Retail Product AUM Hits $1.3B Across 18 Approved Funds",
-     "src": "phemex",
-     "url": "https://phemex.com/news/article/hong-kong-sfc-tokenized-retail-product-aum-hits-13b-across-18-approved-funds-105116",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T01:45+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "Hong Kong SFC: AUM of Tokenized Retail Products Reaches $1.3 Billion, Plans to Explore Interconnection Between Tokenized Funds and Tokenized Deposits",
-     "src": "panews.io",
-     "url": "https://panews.io/articles/01a22a21-33d8-748f-9274-5f531e1ae55f",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T01:45+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
-  {
    "id": "香港证监会代币化零售产品aum达13亿美元拟探索代币化基金与代币化存款互联",
    "title": "香港证监会：代币化零售产品AUM达13亿美元，拟探索代币化基金与代币化存款互联",
    "date": "2026-11-30",
    "last": "2026-11-30",
-   "ts": "2026-11-30T09:46+08:00",
+   "ts": "2026-11-30T09:59+08:00",
    "topics": [
     "监管"
    ],
@@ -423,6 +998,14 @@
      "date": "2026-11-30",
      "ts": "2026-11-30T01:45+08:00",
      "via": "Google"
+    },
+    {
+     "title": "香港证监会：代币化零售产品AUM达13亿美元，拟探索代币化基金与代币化存款互联",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zd21hNEhGR3IzYm55dWlZNkZ3OHlGMkVnQ0dYOC1VQlBaSTFJZ054TWFUd1FQMFI0NU1yYUZVVV9BcENvaGdfN3JSOWs2bDc1RXBCSVZOaExvaWVzbDZ6ZGZ2d1gzZw?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T09:59+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -430,30 +1013,30 @@
    "role": "监管"
   },
   {
-   "id": "hsbcsredcoinstablecoinsurpasses100kusers",
-   "title": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
+   "id": "bitfireassetmanagementreceivessfcapprova",
+   "title": "Bitfire Asset Management Receives SFC Approvals for Virtual Asset and Securities Services",
    "date": "2026-11-30",
    "last": "2026-11-30",
-   "ts": "2026-11-30T20:21+08:00",
+   "ts": "2026-11-30T18:35+08:00",
    "topics": [
     "监管"
    ],
    "n": 2,
    "articles": [
     {
-     "title": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
-     "src": "CoinGape",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclJLY0tuTUtVY3htZk1jSl9hZnpsNTRESHVHcWRiSFJaNTdrQmtOazZmb3gwRE4yT2lKSDZEblBzdEUtRnFya0RrR3d3RmU3WTNDOXUtS1pLN0FMTzc4cUdfaFRybG9fdzM2SWx1Q2VrTExzZkpUU2dVV2swUUNmc0FVQl9EN2xhdFp3ZDJ0V0FVaW5WaF96MUtNbE9wLUJqTWFqc19zQlBNNEk3NVMyY203MDJjQ014YXJIWDlRU2wydm4xNlFHVg?oc=5",
+     "title": "Bitfire Asset Management Receives SFC Approvals for Virtual Asset and Securities Services",
+     "src": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGRSVkVsMWVGUWVwbUE5VWRLMlprUzlDWDU5NEN3eGZkaG5peS0xLU1xV3hvU3JVV2hGd1QxdWtYd05EOXBxdUxIWjJwWi1IRWFPaEd3WWpPZHdNSEpxTEV3a09keXdlWlJac2p3RWJ2QUlOVjFkLUJlc3pGaXQ1R3FoSVFidmNWaVhkeDBQYnE2ZEtHQkNMdm1ISjBJdktpeGJaNW5jcU5qN2RVTlVBZkJJTEc4TkE4QTlsLURWbDJpRUxDOU5XSzNCNHdDYUlwSVZQNExBNDI?oc=5",
      "date": "2026-11-30",
-     "ts": "2026-11-30T20:21+08:00",
+     "ts": "2026-11-30T18:35+08:00",
      "via": "Google"
     },
     {
-     "title": "HSBC’s RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
-     "src": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/hsbc-redcoin-stablecoin-surpasses-100k-081738734.html",
+     "title": "Bitfire Unit Wins SFC Approval to Expand Virtual Asset and Securities Services",
+     "src": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/bitfire-unit-wins-sfc-approval-to-expand-virtual-asset-and-securities-services-ce7851dedc8df626",
      "date": "2026-11-30",
-     "ts": "2026-11-30T08:17+08:00",
+     "ts": "2026-11-30T11:33+08:00",
      "via": "Bing"
     }
    ],
@@ -478,6 +1061,30 @@
      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaks4V3hmS0dpdHltQlJ5VVp4QWtuWnlVX2VvQl9mNERkdWJPemxSaFR1TkdwN0d3c1ZDdnBpWE01UnhsbDRfbU0zOXB3Y3hVUXVnd3E5OXJJYWhySUxDSkd2cGV2MWRLZ2JhRi16a1VPeThValJtRG1SZWFPUWJHUHJuckpZc1NPT3FHcHFoQzY1WjBGTXg4cjVwMjFXSVJmYTJuX3Q2VjBBang0ck5uMGpXak5UMHZwc1ZISmVXeXdVenNfNmNEZGlfbVlEcURYY3V0eWdOMzE4eFNBd1BzcnFDaXNlWEhQVE5abDlMOGVVajVGMUZwQTFGd1ZBLUxnWEZtQ3QxaG5LREVsc2ZvWGNSczZtWXlCTmtYSGV4LUtJaGhXTEtabVJLaHphTlNva2dhUHMzaW85NjA2RlVMcGlKUlpUQUlyRnhwMGE2ZGd1dDZkWUNhLXBKWTFfMUFrMm1hUDBBRXk?oc=5",
      "date": "2026-11-30",
      "ts": "2026-11-30T11:36+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "韩国拟修订虚拟资产经营者申报手册加强对新型未申报加密业务监管",
+   "title": "韩国拟修订虚拟资产经营者申报手册，加强对新型未申报加密业务监管",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T19:15+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "韩国拟修订虚拟资产经营者申报手册，加强对新型未申报加密业务监管",
+     "src": "BlockBeats",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IOFdfeW1HcDFHSWZfQzZLRnhwQmlmSXhjVHJybnNxa0ZIbnpfdkNlX3pYdmk4ZmtBMHk4Zkl5ZlZ5NTJVLXA3ekJaWUxZNFRoUzAxU1d3?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T19:15+08:00",
      "via": "Google"
     }
    ],
@@ -534,22 +1141,46 @@
    "role": "监管"
   },
   {
-   "id": "sumsub发布2026年稳定币合规指南全球监管框架加速落地企业如何应对跨境合规",
-   "title": "Sumsub 发布《2026 年稳定币合规》指南：全球监管框架加速落地，企业如何应对跨境合规挑战？",
+   "id": "汇丰银行碇点金融在香港获得稳定币牌照",
+   "title": "汇丰银行、碇点金融在香港获得稳定币牌照",
    "date": "2026-11-30",
    "last": "2026-11-30",
-   "ts": "2026-11-30T17:49+08:00",
+   "ts": "2026-11-30T23:46+08:00",
    "topics": [
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Sumsub 发布《2026 年稳定币合规》指南：全球监管框架加速落地，企业如何应对跨境合规挑战？",
-     "src": "https://www.me.news/",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41QWtSVEtrNFJOd3B3cWJGbGpuREQtcXZWX0I3ZE1KblJySV9iXzJXMVltbVAzSEZiS1lRbGg4VEhMZTlHcTdSbWdVSQ?oc=5",
+     "title": "汇丰银行、碇点金融在香港获得稳定币牌照",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PSXFRTFZZalFreXFFNzE1VkxpQTQ5V0d3Q0FkRTNsV3FwTDBQdjdjemFXXzFBMTVjOHZZRHY2OTJTZFl3emtESXhFa29NNWRNT2Fra2NDa0NFdHdibzVDYzdIbmtheE8zdlE?oc=5",
      "date": "2026-11-30",
-     "ts": "2026-11-30T17:49+08:00",
+     "ts": "2026-11-30T23:46+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "加密创新委员会敦促美联储在稳定币品牌规则上与occ保持一致",
+   "title": "加密创新委员会敦促美联储在稳定币品牌规则上与OCC保持一致",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T19:05+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "加密创新委员会敦促美联储在稳定币品牌规则上与OCC保持一致",
+     "src": "OneBullEx",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWU90ODNMVUotMnhGQmVZUXhJTjMyWndsT21kVkhFaVpROVdCNkFWTzVkQmhjalE3WHhVdXV6Und5Q2ZGcFkxVmtMV0JFUkpxVXZBanl3V2xyWlBFa0dkRDBPNFpNZWNZaHF2eTlhaUxlcnVBNjJ4WHRvY2s3amNsOTBWXzJfM2tIRlJKa3V6VTl4NlRjUnoydkJzWlhWczI3ak5HN1RUN0pob0JuTE5xYWktUWdqSUJsN0tSaS1lblZiUGZNb1hIXzhpZXJ6MlRrcndLMV9xaWFDVWQ3djVSWkRuMlo1VDQ?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T19:05+08:00",
      "via": "Google"
     }
    ],
@@ -574,55 +1205,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Mnp1ZXgtbER3cmFubmVrMG9WNm4yUFhWRm4xaFhjNWhLZVJEQzA0Nk1fQWZRczVrMEdhOEx3cDJULUtTbWJkYm1JV05LMmc1VmRDRHlES1VxOHo0S0NLb0Q5YXBvT0k1?oc=5",
      "date": "2026-11-30",
      "ts": "2026-11-30T14:01+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "移动支付网佘云峰读懂代币化存款与数字人民币20",
-   "title": "移动支付网佘云峰：读懂代币化存款与数字人民币2.0",
-   "date": "2026-11-30",
-   "last": "2026-11-30",
-   "ts": "2026-11-30T08:54+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "移动支付网佘云峰：读懂代币化存款与数字人民币2.0",
-     "src": "移动支付网",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OMXJWQ0NjUS1DWjVxaHYtelFoNjJmWGtiVGw1UTNKWTBVS3N0WnJRX0dDOHJYNXJ6ckZwaXVhTEFweE5kVGstR1NDenVNM0VPV19XTWcwR2pYM2FCXzVzcVJLQQ?oc=5",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T08:54+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "bitfireassetmanagementreceivessfcapprova",
-   "title": "Bitfire Asset Management Receives SFC Approvals for Virtual Asset and Securities Services",
-   "date": "2026-11-30",
-   "last": "2026-11-30",
-   "ts": "2026-11-30T18:35+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Bitfire Asset Management Receives SFC Approvals for Virtual Asset and Securities Services",
-     "src": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGRSVkVsMWVGUWVwbUE5VWRLMlprUzlDWDU5NEN3eGZkaG5peS0xLU1xV3hvU3JVV2hGd1QxdWtYd05EOXBxdUxIWjJwWi1IRWFPaEd3WWpPZHdNSEpxTEV3a09keXdlWlJac2p3RWJ2QUlOVjFkLUJlc3pGaXQ1R3FoSVFidmNWaVhkeDBQYnE2ZEtHQkNMdm1ISjBJdktpeGJaNW5jcU5qN2RVTlVBZkJJTEc4TkE4QTlsLURWbDJpRUxDOU5XSzNCNHdDYUlwSVZQNExBNDI?oc=5",
-     "date": "2026-11-30",
-     "ts": "2026-11-30T18:35+08:00",
      "via": "Google"
     }
    ],
@@ -711,6 +1293,131 @@
     }
    ],
    "role": "竞品动态"
+  },
+  {
+   "id": "oslindonesia扩大可持续发展承诺咖啡豆壳废料变成优质产品",
+   "title": "OSL Indonesia扩大可持续发展承诺， 咖啡豆壳废料变成优质产品",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T14:20+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "OSL Indonesia扩大可持续发展承诺， 咖啡豆壳废料变成优质产品",
+     "src": "VOI.ID",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0xkVFZHQUIxTnB6TnVLNXlGYzMyMEl3alZjdnJ4UWFwek5TcnAxaldnMFVudjdSeXl4aGthVnczVEpQbjFSQ2U4NFV6LVFoVU41UWczeC1WemF3VXIxeU1lTGJYYTJZSTVrSTVhVXF4S1JjcmdiQm1qZk82ZFpYNENiUmZ0ZUFNRkdzSXRwUHpqU2RCSVplUExaSG5KSnl3ZGVqeEhTUmVaSDktUWFDdkNmMzRsa25aeHI1dndCU20?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T14:20+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "OSL",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPJ213",
+       "en": "OSL Digital Securities Limited",
+       "zh": "OSL數字證券有限公司",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BTF661",
+       "en": "OSL Asset Management Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": []
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "庆祝8周年upbitindonesia将加密教育扩展到东印度尼西亚",
+   "title": "庆祝8周年，Upbit Indonesia 将加密教育扩展到东印度尼西亚",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T10:52+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "庆祝8周年，Upbit Indonesia 将加密教育扩展到东印度尼西亚",
+     "src": "VOI.ID",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3VScWEzMWR0bm9ERVc3OUN0MEFWT2lLZVd4eHUwTnZxRGN2SnpVU3BlNnI4RkM0OFJNN2l0dmdpVHh2VVVmeE5ueXZTRVphSUY4eXRqdjdEUW5YWDZRYXhIejRSTUY5YkM0WGRIeUZxQVlrcGlMajRBN2hxZl94ZmpkNlhRZ3d0bG96VXZFdHN4UDl1eEV0bkRsS2FQb2tLTGJoRWJPQ3lfV2xxVG1V?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T10:52+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "移动支付网佘云峰读懂代币化存款与数字人民币20",
+   "title": "移动支付网佘云峰：读懂代币化存款与数字人民币2.0",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T08:54+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "移动支付网佘云峰：读懂代币化存款与数字人民币2.0",
+     "src": "移动支付网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OMXJWQ0NjUS1DWjVxaHYtelFoNjJmWGtiVGw1UTNKWTBVS3N0WnJRX0dDOHJYNXJ6ckZwaXVhTEFweE5kVGstR1NDenVNM0VPV19XTWcwR2pYM2FCXzVzcVJLQQ?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T08:54+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "新火集团01611hk已成功构建起成熟的数字资产托管交易及资管服务能力",
+   "title": "新火集团(01611.HK)：已成功构建起成熟的数字资产托管、交易及资管服务能力",
+   "date": "2026-11-30",
+   "last": "2026-11-30",
+   "ts": "2026-11-30T18:18+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "新火集团(01611.HK)：已成功构建起成熟的数字资产托管、交易及资管服务能力",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WbUJ6ZGNtMU9DSF9mZkFONFRwRFdCa2VmUnRLc2hKVEtSVm0xSF9UaW1ETDd0N2ZVQ2JCREcwVDR2STdHNTlHaVlLYVF3c3NHSS1sZ1ctQ0gwYWJFcVBpY01Yc3hTNHQzZVE?oc=5",
+     "date": "2026-11-30",
+     "ts": "2026-11-30T18:18+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
   },
   {
    "id": "第十三届港股100强于佳宁境内算力资产赴港rwa尚缺通道明年创新可期",
@@ -817,144 +1524,28 @@
    "role": "资讯"
   },
   {
-   "id": "newspeechbyelisangspeechat2026apicpensio",
-   "title": "New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
+   "id": "hongkongsfctokenizedretailproductaumhits",
+   "title": "Hong Kong SFC: Tokenized Retail Product AUM Hits $1.3B Across 18 Approved Funds",
    "date": "2026-11-30",
    "last": "2026-11-30",
-   "ts": "2026-11-30T16:29+08:00",
+   "ts": "2026-11-30T01:45+08:00",
    "topics": [
-    "SFC 其他"
+    "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
-     "src": "SFC",
-     "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR201",
+     "title": "Hong Kong SFC: Tokenized Retail Product AUM Hits $1.3B Across 18 Approved Funds",
+     "src": "phemex",
+     "url": "https://phemex.com/news/article/hong-kong-sfc-tokenized-retail-product-aum-hits-13b-across-18-approved-funds-105116",
      "date": "2026-11-30",
-     "ts": "2026-11-30T16:29+08:00",
-     "via": "SFC"
-    }
-   ],
-   "sfc": true,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "blackrockopenstokenizedmoneymarketfundin",
-   "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
-   "date": "2026-11-24",
-   "last": "2026-11-29",
-   "ts": "2026-11-29T20:00+08:00",
-   "topics": [
-    "RWA",
-    "监管",
-    "竞品"
-   ],
-   "n": 24,
-   "articles": [
-    {
-     "title": "BlackRock Opens Tokenized Money Market Fund in Hong Kong With $100 Million and HKDAP Stablecoin Access",
-     "src": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tOU1iQldDdkFLMzBlazIzTFlkU3k5SUhyVnlTVVg1aUNWXzNmTThKZGRCUkNkb2pZamRzQzJpekVtaFlOUnJzVHJUaVZpUDFfNG5KTml5ZTlVOTYxWTd1RXlpRHR4bFFiUGNZVmFSVHVQbnpQM3Jaa29RWFNOdw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:20+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock opens tokenized money market fund with $100 million in assets to Hong Kong investors",
-     "src": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Z6Z0x4em5pSG92OGVud3lHem1zM3pZVG1HOThOci15cEZBOHFGV01TZDh0RVM0bkpmRU93SDFQZGRDY182MHZ4R1I0aEFLMDJiVXI0MU83T3JCN2kxWkpjOTRmRW5rZHByY3p3MWdlLU4yTmdaRXBQQ3dyaVZJT0MtQzBVRFJ1bXpnQlVkblpiaVFMUXRyU0ZUZTl2bTZNOWpzejZCSm9CVW5LVEh0WUU3czlKWkYxZ0tEY0JBdU5xRDRDVHlHblZROG1QclBSNDg1Z2pJWFJyNkFDckNnNTQwYw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:27+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock taps Hong Kong stablecoins for new money market fund",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzl6ekJwNy0zUVBrekEwVWZIRkl6Q3lBTmQ5S2tkLUZ6NHdSS0ZnQjVqb0pvdG5xV1F4WGFoRzJGeTJ3b2JKR21VbWF2ZnQ1VTB2aDhBMEJLSFhWcGlibm0xaDlUaG1hdnBiUGZCM2gxcnNvVG5LV1JrZDMxbmlrNmRiVXJsQzZGbzNTRmdEZU9tSGRTYWpMQW1FTVpQWW1ERkp6TGtVNElHTF9tbU1LSmhDbVU5OC1jMFpJR9IBvAFBVV95cUxOZWZmR2lET2FHODYtMnBpbGtZNzVBb090Zk82RkhXZHNnVVpzd2U0bEU5OTdJbGxfQTEyQUh4V0Q3NERZd3ZyMTlmeXJpWGVaUGY4NUhVTzM5c0JUcWkweTJaaTZ6VUwzVU83WTBYRmtVenR2Yk0tRmZlemxQbi1QUWlZb0lRZDlFSWJNbUt3UzVLQ3FjeDFWbFg0UXlFUE9sT1lPbjdSRV9SdzhBLXd0N29LTmpMczFFXy1mNw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:07+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Opens Hong Kong Fund to Stablecoin Payments",
-     "src": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjd5M3lmbHJDcnVJN1N2UmZqbEdUeWNtRHdIOHl6RHhCZHVrYm5lSXItNEZZQWVIS0hWVXZzRmxmLVhsc3JWelVFSmxkcWZfdXo1UWh3NS0xeko3ME01Vnl4dHp3T21KblVQU2NoTUstdWNBblBqTGJTczlrb2JMdm80aUtGMEJReHlOZDlXWTJDbEJHQmhlSzBkWE1pMDZPUkZCRll3?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:25+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Debuts Tokenized HKD Money Market Fund, Lets Investors Subscribe With Licensed Stablecoin",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HS21yZGFqNmNQUnJPWEZzeU1EcTMwYUlKMDJmNzNUZmZUcUlBejZGLVNLblNMN2h4X2N6d2lBZVNWTG1jdUkxdkoxMEZkNVVhY3NxQllFRkY0MmJIRjZIbUJLMlZrSTg5UUJiNVUwMlZWaWdBbHc?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T15:55+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock opens Hong Kong tokenized money market fund with $100 million in assets",
-     "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS19LTzJJOTBrSHhlVlZKbndXZTVIaWpJZ3ZlVGVLN1k1bTNVZmpXU3h6QWNHdlU3UG1HZzVjbmhid2hzR3hLQ0I0NzBNVUU1QnFSRTRrZ3otYkxyYno5LVctNVJaM0luN0J3SWdZQUxMNDJSb3ZwNDA4M3JZWGlBaEp3SEhkcF9YbEYyT3Q2UmVBZzRjdVVaYWxVME1TM2lfek5IQ3l3?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:24+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Launches First Tokenized Money Market Fund in Hong Kong, Allowing Stablecoin Investments",
-     "src": "CoinGape",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnRwSzRvZWJtbkN3dUQzRTBaQ0lsVFRmVTBRc0ZpQy1sV3FXNEljeWIxRC0xZENNUDZvbGNiY0Nqb0o0bTlZQUxQa2ZHRTlnRkZNUTBZLTRKZzJZZ0lrRl9PWThXMDF0YTdmNzFEZ2N5M3dIWjZBN0tBLVBqdTJHWmV5akdfbVpvSmNXLThmVFlPNk5MQmI1V1hGaFNPRDBjNFRLSFUwNzdsOUp6enVxS2RnNkQ5UjlqYmhv?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:56+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Launches $100M Tokenized Fund in Hong Kong",
-     "src": "ForkLog",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEZza2JiTVJZYklManM0RFBqNV9zdXoyaGRvNjQtZUZ1YWJLQjdsTnZUT203UHdMNElUWDM0NzQ5bXVsR2lnb2tCOTYxaWk2UDVXVVVCQUplVVZMVUkyeGU2anFIVjk0MDZBS0hYZ1FfVG1WcHBXUFBMcENDTWZrXw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T23:00+08:00",
-     "via": "Google"
+     "ts": "2026-11-30T01:45+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
-   "hits": [
-    {
-     "brand": "HashKey",
-     "kind": "竞品",
-     "firms": [
-      {
-       "ce": "BPL992",
-       "en": "Hash Blockchain Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T7",
-        "VATP"
-       ],
-       "va": []
-      },
-      {
-       "ce": "BOP237",
-       "en": "HashKey Capital Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T4",
-        "T9"
-       ],
-       "va": [
-        "VA资管",
-        "VA交易",
-        "VA咨询",
-        "VA引荐"
-       ]
-      }
-     ]
-    }
-   ],
-   "role": "竞品动态"
+   "hits": [],
+   "role": "资讯"
   },
   {
    "id": "在亚洲各地政府正在通过加密货币法律批准稳定币并将传统金融引入区块链",
@@ -1029,6 +1620,30 @@
    "role": "监管"
   },
   {
+   "id": "xrpledgerrecords1billionintokenizedfundg",
+   "title": "XRP Ledger Records $1 Billion in Tokenized Fund Growth in 24 Hours, Outpacing Rivals",
+   "date": "2026-11-29",
+   "last": "2026-11-29",
+   "ts": "2026-11-29T01:58+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "XRP Ledger Records $1 Billion in Tokenized Fund Growth in 24 Hours, Outpacing Rivals",
+     "src": "Hokanews",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKYkpsbmFsNHJITzM4XzM5Mk93ZUFabTlXS2h3VlJ5V3ZZUTA4UkdRSGdtTkFnWHR6OXZzUU43QThFbC03dzBBaW1DQkE1M3RsRXVxUlNCelVUQ3ZXV21WSlJIejM3YTY4X3dGNVNwRVJFNjgyazFHMw?oc=5",
+     "date": "2026-11-29",
+     "ts": "2026-11-29T01:58+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "虚拟资产监管最后拼图香港经济日报",
    "title": "虛擬資產監管最後拼圖|香港經濟日報",
    "date": "2026-11-28",
@@ -1078,30 +1693,6 @@
    "role": "监管"
   },
   {
-   "id": "香港数字资产平台落地数字货币板块大涨多只概念股获机构密集调研名单",
-   "title": "香港数字资产平台落地！数字货币板块大涨 多只概念股获机构密集调研(名单)",
-   "date": "2026-11-28",
-   "last": "2026-11-28",
-   "ts": "2026-11-28T10:07+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "香港数字资产平台落地！数字货币板块大涨 多只概念股获机构密集调研(名单)",
-     "src": "东方财富",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPLXo1LXFvV1ZRbEI5Nll3WmpTRVFqSkZUa1hrOXBZWlJJa2h3c2xzWUpiSFpQa2k0bjZvNmVWdnA4bnQ0eWx4dHh5S0Q2aUlVNjBObUdnbEx0TjZEdFVSb0Vnb2lkUQ?oc=5",
-     "date": "2026-11-28",
-     "ts": "2026-11-28T10:07+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "hsbclaunchesredcoinstablecoinfor33mpayme",
    "title": "HSBC Launches RedCoin Stablecoin for 3.3M PayMe Users",
    "date": "2026-11-28",
@@ -1124,30 +1715,6 @@
    "sfc": false,
    "hits": [],
    "role": "监管"
-  },
-  {
-   "id": "nvtlaunchesreservoiranrwaotcsecondarymar",
-   "title": "NVT launches Reservoir, an RWA OTC secondary marketplace in Hong Kong",
-   "date": "2026-11-28",
-   "last": "2026-11-28",
-   "ts": "2026-11-28T20:00+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "NVT launches Reservoir, an RWA OTC secondary marketplace in Hong Kong",
-     "src": "Bit2Me News",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91UEdVUmF1bHBzd3FnLWtKd0ZZSm9RV1pmUTNKN3g3QWxUT2NsMFI4eWxZSHVDT1h0SU5XRGpIMVhtdFFzUUJMZGo0OUF4VEs4dmo0bkU0dlVScDVMT0JBbUt6Q1dhQnY3YV9scVZTTEdQWmJqX3BZTkhwSk4?oc=5",
-     "date": "2026-11-28",
-     "ts": "2026-11-28T20:00+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
   },
   {
    "id": "赵长鹏公布yzilabs三轨投资策略加密早期ai中后期生物科技属个人兴趣",
@@ -1238,38 +1805,6 @@
    "role": "资讯"
   },
   {
-   "id": "hongkonggazettesbilltoexpandcryptolicens",
-   "title": "Hong Kong Gazettes Bill to Expand Crypto Licensing",
-   "date": "2026-11-24",
-   "last": "2026-11-27",
-   "ts": "2026-11-27T12:04+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "Hong Kong Gazettes Bill to Expand Crypto Licensing",
-     "src": "The Defiant",
-     "url": "https://thedefiant.io/converge/regulation/hong-kong-gazettes-bill-to-expand-crypto-licensing",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T03:16+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "Hong Kong Crypto Licensing Bill: What the End-2026 Deadlines Means",
-     "src": "CoinGabbar",
-     "url": "https://www.coingabbar.com/en/hong-kong-crypto-licensing-bill-2026-deadlines",
-     "date": "2026-11-27",
-     "ts": "2026-11-27T12:04+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "rwa进入大基建时代资产上链之后竞争才刚刚开始",
    "title": "RWA 进入「大基建」时代：资产上链之后，竞争才刚刚开始",
    "date": "2026-11-27",
@@ -1335,30 +1870,6 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQalIzd3cwZFoyVTRpNUh6cW11dlhZZ3Jlel9HX0FRMVB4ZUZ5QV9qZzF3VFBaMmNfbDJpWGpQU2I3ZGNKYnNBa2hwN3NsWWsweVN1SzQ4eWV6R3J6MHhtb0hzaXdUOTFTcE1sZTlFSjB2UEdTclUzNFBrRndYNWR6eGxjOUlrSFFBSFNxb2V1RQ?oc=5",
      "date": "2026-11-27",
      "ts": "2026-11-27T20:54+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "币安联席ceo亚洲在清晰规则下测试加密货币稳定币进入支付代币化资产进入投资组合",
-   "title": "币安联席CEO：亚洲在清晰规则下测试加密货币，稳定币进入支付、代币化资产进入投资组合",
-   "date": "2026-11-27",
-   "last": "2026-11-27",
-   "ts": "2026-11-27T19:34+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "币安联席CEO：亚洲在清晰规则下测试加密货币，稳定币进入支付、代币化资产进入投资组合",
-     "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYUFUXzh4ZGNnWUkwZ19YNzhnT2wtd0VJQ2o0XzNYRzl2N0pycTFodUR3WUtfTkVTSTVkZ1lMVC12MHZ3a3lTbV9aWXA1WFNTVmdwOGFPMkNaOFZxdGNWVVdoV0FUOW1WZnhmNkh5TGRIUWJFV1AzU3dvUWRpRVNidlJvQ3JkUmZzZHpQcWdPN0Rqb29aNE9oWTVrWEpqMFdRemJlVVBLRzh4Zm9FWWxLX003Mi1GWTkyekYweE1mczFFUzVzdmpXeWZHcm1DN1ZkQ0RCMnFn?oc=5",
-     "date": "2026-11-27",
-     "ts": "2026-11-27T19:34+08:00",
      "via": "Google"
     }
    ],
@@ -1461,11 +1972,35 @@
    "articles": [
     {
      "title": "台湾稳定币监管细则披露：银行主导、全额储备与双重审批机制",
-     "src": "移动支付网",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RUg0bkU2VmloUHl1QWR6eUNLY1lOekM5cjhublNTOThXdWZPM2hoQ3RYRk5GQVRmSjdoWkNaMUxoeWlVRXFPV0RTREdOdUYwanN2VkVLQm1sUkwxbC1UNC1oMA?oc=5",
+     "src": "mpaypass",
+     "url": "https://www.mpaypass.com.cn/news/202611/27094536.html",
      "date": "2026-11-27",
      "ts": "2026-11-27T09:35+08:00",
-     "via": "Google"
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "hongkongcryptolicensingbillwhattheend202",
+   "title": "Hong Kong Crypto Licensing Bill: What the End-2026 Deadlines Means",
+   "date": "2026-11-27",
+   "last": "2026-11-27",
+   "ts": "2026-11-27T12:04+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Hong Kong Crypto Licensing Bill: What the End-2026 Deadlines Means",
+     "src": "CoinGabbar",
+     "url": "https://www.coingabbar.com/en/hong-kong-crypto-licensing-bill-2026-deadlines",
+     "date": "2026-11-27",
+     "ts": "2026-11-27T12:04+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -1646,85 +2181,28 @@
    "role": "资讯"
   },
   {
-   "id": "aiagent估助攻链上用户暴增50倍有望成现实资产代币化主力买家",
-   "title": "AI Agent 估助攻鏈上用戶暴增 50 倍 有望成現實資產代幣化主力買家",
+   "id": "nasdaqexecutiverolandchaiurgeseu28thregi",
+   "title": "Nasdaq Executive Roland Chai Urges EU “28th Regime” For Tokenized Securities: 9 outlets compared",
    "date": "2026-11-27",
    "last": "2026-11-27",
-   "ts": "2026-11-27T19:51+08:00",
+   "ts": "2026-11-27T01:25+08:00",
    "topics": [
     "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "AI Agent 估助攻鏈上用戶暴增 50 倍 有望成現實資產代幣化主力買家",
-     "src": "商傳媒",
-     "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOTVVlTExrNDNtUTRMOE1SQnZzWUc4R3lJQklvblVpRk9RUEtvSHRXZVlRemJHSjZmc05WVlo2V2pMb1c5dmQwZTR1UTgxazRzbl9ITGh2T3kxSDJyWWFwMFRMVDRscVVZRC1SMUVkM25WS1NSQ0M5Zno5UWZ5eWhMWGUwWTc0aWJjUmJKMWhWUlhIazhsNkJURHRWZzZDaHgwNFdxSXVqU0xSTUtaS29IUktuWHNVZi1YZTJZUzI0dFgxX1dHQ0RxbnBYU3cxaExzNDVoakV1YlJLdmVBYVhsUXU0TDZ2anZ6eE9ZMkFjdDRIODZXdk1QUGl1QzN3NG5EcThCS19jekE2NVRJdWhxdmxnelRJeUlkTXVNU2tyeTExUms1bzJSSHVOV0FKZElKWFNYbjdFbFNYSllNRnhmRXNFSDRNVVMyQjFLekJ5anktQTM0ek5wcjFDYm9Nd0tEa2Ezckt4M1Zub3NUTk5iVFdaNWJUX0RHUWkzaFpEQ3R1R2U1akdGdkdaVE0yeTVZcDgxOVlhQ0tvdmFXQzlyeXRDRQ?oc=5",
+     "title": "Nasdaq Executive Roland Chai Urges EU “28th Regime” For Tokenized Securities: 9 outlets compared",
+     "src": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONFJ4cUxkakttd0llTzVkTHBCSHVGbF9ZYWlETWgyZWNUcTZ5aFhPNV9jYmVDbzU2aFdYVFVvUzFySG5GVUFYck45am1EdFBUREVlTXBwSVhpOVdTTEZaRDkwcjdpb002WDBaWmVKZ3RjZzRCUVB6RC1wYkczVEhsU2NsVkR0Y09ZS09RcHU1U29FNGtqN3BOUW9vWENuVmJEajRQWDNuTUw2Q1p3Z0JFalpsTk4yeUhCLUZ5c1lnTVFjUTZKXzU2M3NWSWthLVFCbWVPR25rRDVzNHVnVEVEZS1R?oc=5",
      "date": "2026-11-27",
-     "ts": "2026-11-27T19:51+08:00",
+     "ts": "2026-11-27T01:25+08:00",
      "via": "Google"
     }
    ],
    "sfc": false,
    "hits": [],
    "role": "资讯"
-  },
-  {
-   "id": "hkmalaunchescmudigitalassetplatformforto",
-   "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
-   "date": "2026-11-25",
-   "last": "2026-11-26",
-   "ts": "2026-11-26T23:20+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 5,
-   "articles": [
-    {
-     "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
-     "src": "CoinLaw",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTXpKVkVMVXdFNE9JSmJHNEVBQ2tCU3R2d3hjZUNSSVV3d3JxT0Q1eGVDOG16d2RTQVlJNlI1MGQ5Sjl0VWlIc2p0YkRmbUdsSHZhUUFwVDdBVTFoaWd3RFFqdndwMG9QMUE?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T20:12+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "Hong Kong Goes Live With CMU Digital Asset Platform for Bonds",
-     "src": "CoinGabbar",
-     "url": "https://www.coingabbar.com/en/hkma-launches-cmu-digital-asset-platform-for-tokenized-bonds",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T12:25+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "Hong Kong launches blockchain-based digital asset platform for tokenized bond settlement",
-     "src": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwdTAtRktWMnhRVW03aEhnbjExcUNqU2NRd3ZINk94NXozNHJObThsX0VpWkhOYmtDSjdjNFZwWXJYcUg2MXpvZFE0MU5PbmQ0T2RVLXY1VnpJQUZxT2QwZk5NT1FyMnhJeWFQV2xsLWszel9VVWFjNG9jcVFzZw?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T16:56+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
-     "src": "The Coin Republic",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0pUQndjU0kyTXRfSDZyUTFfc01RWFg4WDJUQVdQcGdDT1N0YTJrNHFaSVVoVTdRaXZHaldRUDRsUElDajNJNjJLV01kTkFMU1pQLThPNlBoN1BZUlcwcGJfRHlPdWh2Z2tIUHFHcWtWNE1DMFdqUGM0TGg0NHp1ZnRIX29zQWNnZTF5U0QyM3JZV1BjZHBoRmV3YVBSWmFLRGlqY0tmWGZmVkNxMlHSAbMBQVVfeXFMUGFpYmlSc1Jlb2Z1VFYwLVY1LVZvdDZGdGprTzNWOWtGc0UyNVZLV1B4VDllM1pURU1ZVkVBeFJEVHZPdnQ2SDZrN1NkcTREdUJkbExzWThXOEJFbzVNazhfck1BdUl0YzFRRk5YMTZTU1J2dXA3aHZXcmdQUE5HVU5tXzRXNmlvUE5zWURfRTBKazNzaG00M0FUWVNnYnlINnh0NzVKTHdXTFVoaW1XTjJ0V2M?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T21:30+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "Hong Kong Launches 24-Hour Tokenized Bond Platform",
-     "src": "IDNFinancials",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb2VYRER1OUNKZF9BRzVkTkpxa2pBNmhVbFZvc3hDX0dBcnRoTEJJNElpRnd0VlY3ZWdtei1RbWxRWUlmZXlvMjAwQXlEcV9mWUlGR19XUjAwaXRmZmxkc2JNM3VWQUtEMHJBdHU0MWlPLTBwYXNiMHV4UUd5ZF9UbXROTzlSUTFlUTJaOUtXZDVlZ09hMEF2NEFSeWNJSDl0dVE?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T23:20+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
   },
   {
    "id": "hsbcstablecoinsurpasses100000usersinfirs",
@@ -1736,7 +2214,7 @@
     "RWA",
     "监管"
    ],
-   "n": 4,
+   "n": 5,
    "articles": [
     {
      "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
@@ -1753,6 +2231,14 @@
      "date": "2026-11-26",
      "ts": "2026-11-26T13:51+08:00",
      "via": "Google"
+    },
+    {
+     "title": "HSBC sees more than 100,000 users of its stablecoin in first month since launch",
+     "src": "South China Morning Post on MSN",
+     "url": "https://www.msn.com/en-xl/money/other/hsbc-sees-more-than-100000-users-of-its-stablecoin-in-first-month-since-launch/ar-AA2ifswD",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T11:58+08:00",
+     "via": "Bing"
     },
     {
      "title": "HSBC Stablecoin Surpasses 100,000 Users in First Month as Hong Kong Digital Payments Gain Momentum",
@@ -1811,19 +2297,19 @@
      "via": "Bing"
     },
     {
-     "title": "香港证监会：获证监会认可代币化零售产品增至 18 项，总资产管理规模约 13 亿美元",
-     "src": "foresightnews",
-     "url": "https://foresightnews.pro/news/detail/118600",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T00:30+08:00",
-     "via": "Bing"
-    },
-    {
      "title": "香港证监会吴家俐：18项代币化零售产品获认可 资管规模约13亿美元",
      "src": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-11-26/doc-inkaappc3638830.shtml",
      "date": "2026-11-26",
      "ts": "2026-11-26T13:21+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "香港证监会：获证监会认可代币化零售产品增至 18 项，总资产管理规模约 13 亿美元",
+     "src": "foresightnews",
+     "url": "https://foresightnews.pro/news/detail/118600",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T00:30+08:00",
      "via": "Bing"
     }
    ],
@@ -1856,30 +2342,6 @@
    "role": "监管"
   },
   {
-   "id": "香港证监会吴家俐最新发声",
-   "title": "香港证监会吴家俐，最新发声",
-   "date": "2026-11-26",
-   "last": "2026-11-26",
-   "ts": "2026-11-26T18:49+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "香港证监会吴家俐，最新发声",
-     "src": "搜狐",
-     "url": "https://www.sohu.com/a/1106826494_465270",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T18:49+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "淘汰otp只是第一步masterconcept分享证监会反钓鱼通函的关键要点",
    "title": "淘汰OTP只是第一步：Master Concept分享證監會反釣魚通函的關鍵要點",
    "date": "2026-11-26",
@@ -1904,30 +2366,6 @@
    "role": "监管"
   },
   {
-   "id": "汇丰银行碇点金融在香港获得稳定币牌照",
-   "title": "汇丰银行、碇点金融在香港获得稳定币牌照",
-   "date": "2026-11-26",
-   "last": "2026-11-26",
-   "ts": "2026-11-26T02:16+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "汇丰银行、碇点金融在香港获得稳定币牌照",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PSXFRTFZZalFreXFFNzE1VkxpQTQ5V0d3Q0FkRTNsV3FwTDBQdjdjemFXXzFBMTVjOHZZRHY2OTJTZFl3emtESXhFa29NNWRNT2Fra2NDa0NFdHdibzVDYzdIbmtheE8zdlE?oc=5",
-     "date": "2026-11-26",
-     "ts": "2026-11-26T02:16+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "汇丰redcoin港元稳定币推出首月用户数破10万将逐步拓展场景",
    "title": "汇丰RedCoin港元稳定币推出首月用户数破10万，将逐步拓展场景",
    "date": "2026-11-26",
@@ -1944,6 +2382,30 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91RkJ3QU9aZUtEV0JZRmZaZU44aTdkdC1nQUNsLWI2UGdzZFVFT3R6c2h2bmQwaDN1OURIZmxFYl9Cel9QNzRSQ3pKbUdzRmJ5Y1JuWXJlblI5SENoZmtzTTdnZw?oc=5",
      "date": "2026-11-26",
      "ts": "2026-11-26T12:26+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "stablecoinregulationbycountry2026tracker",
+   "title": "Stablecoin Regulation by Country: 2026 Tracker",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T23:54+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Stablecoin Regulation by Country: 2026 Tracker",
+     "src": "OneSafe",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZGtyamwzSkFHNW5nblNhSDBkM1RIREo0clhFY0ttY1h2YXJsSUtkeGdmdXRZajZ3QzZhVzZZcGNDamlwdkxMZWRJRWI2NVN6ZWVpSkF0SS15RF9ZY3pmOTJIbDkzakstVC1zN3pFVlJXVWRlQWlta2lpSERRQQ?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T23:54+08:00",
      "via": "Google"
     }
    ],
@@ -2082,6 +2544,30 @@
    "role": "资讯"
   },
   {
+   "id": "香港金管局cmu数码资产平台上线债券代币化支援24小时多币种结算",
+   "title": "香港金管局CMU數碼資產平台上線 債券代幣化支援24小時多幣種結算",
+   "date": "2026-11-26",
+   "last": "2026-11-26",
+   "ts": "2026-11-26T11:51+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "香港金管局CMU數碼資產平台上線 債券代幣化支援24小時多幣種結算",
+     "src": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40VTA4ZXVkZWZWa0E1VTRJYW1tVnJoQlBhMWJRTnpEd0l1eGxrQ2YtX2xLVEVxZmtDd3Y3SkU1M0tyWDllZGFFTlMwRUViakRINmc?oc=5",
+     "date": "2026-11-26",
+     "ts": "2026-11-26T11:51+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "rwa行销的九个常识先讲为什么再讲技术",
    "title": "RWA 行銷的九個常識：先講為什麼，再講技術",
    "date": "2026-11-26",
@@ -2106,22 +2592,22 @@
    "role": "资讯"
   },
   {
-   "id": "香港金管局cmu数码资产平台上线债券代币化支援24小时多币种结算",
-   "title": "香港金管局CMU數碼資產平台上線 債券代幣化支援24小時多幣種結算",
+   "id": "tokenizedhkdfundadvancesdigitaltreasurym",
+   "title": "Tokenized HKD fund advances digital treasury management",
    "date": "2026-11-26",
    "last": "2026-11-26",
-   "ts": "2026-11-26T11:51+08:00",
+   "ts": "2026-11-26T20:34+08:00",
    "topics": [
     "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "香港金管局CMU數碼資產平台上線 債券代幣化支援24小時多幣種結算",
-     "src": "蕃新聞",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40VTA4ZXVkZWZWa0E1VTRJYW1tVnJoQlBhMWJRTnpEd0l1eGxrQ2YtX2xLVEVxZmtDd3Y3SkU1M0tyWDllZGFFTlMwRUViakRINmc?oc=5",
+     "title": "Tokenized HKD fund advances digital treasury management",
+     "src": "Asset Publishing and Research",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkNkUG11V3h6NGt4ZmtSRzVzSjVVS0lrUzdxRmNyOUFXWklvRU9ZUzI2cGd2TWlMaXIwNEtYZFNPV295MmRxUjR1NjRQRmw5R0pVaFFTRTVrZkxuOGNSN2hRazhoT1V2NGFnYUh0dWRiMlNubXItU3FRY1FqT0lPaGJfTkJKdGFBbFp3YTJFS0N2Z3ZWOFlNRDZ3?oc=5",
      "date": "2026-11-26",
-     "ts": "2026-11-26T11:51+08:00",
+     "ts": "2026-11-26T20:34+08:00",
      "via": "Google"
     }
    ],
@@ -2202,240 +2688,69 @@
    "role": "监管"
   },
   {
-   "id": "blackrocklauncheshongkongtokenizedfundwi",
-   "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-   "date": "2026-11-24",
+   "id": "hkmalaunchescmudigitalassetplatformforto",
+   "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
+   "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T04:56+08:00",
+   "ts": "2026-11-25T21:30+08:00",
    "topics": [
     "RWA",
     "监管"
    ],
-   "n": 5,
+   "n": 6,
    "articles": [
     {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "ADVFN Brasil",
-     "url": "https://br.advfn.com/noticias/NEWSBTC/2026/artigo/99775072",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T14:36+08:00",
+     "title": "HKMA Launches CMU Digital Asset Platform for Tokenized Debt",
+     "src": "CoinLaw",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTXpKVkVMVXdFNE9JSmJHNEVBQ2tCU3R2d3hjZUNSSVV3d3JxT0Q1eGVDOG16d2RTQVlJNlI1MGQ5Sjl0VWlIc2p0YkRmbUdsSHZhUUFwVDdBVTFoaWd3RFFqdndwMG9QMUE?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T20:12+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "Hong Kong Goes Live With CMU Digital Asset Platform for Bonds",
+     "src": "CoinGabbar",
+     "url": "https://www.coingabbar.com/en/hkma-launches-cmu-digital-asset-platform-for-tokenized-bonds",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T12:25+08:00",
      "via": "Bing"
     },
     {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnRWV2ZKTUNyTjcxM0g4OVgxZ2NBS0g1RkdIMjFsMnVVMnhMYnhNZDVDWUp1RGFTZDlweXRBZFJzZEdnVjBVMG56LWhoSTc1UEZSRkpBYk56UzMzQi16Q1JxY3RGZXcyVGN2Y0lSZnBsN1hHTmV0Y0wtSUI1TVpNaG1uV0lKaUU0cG5zdEdXQmYzZ1VtSHpJbG80SU4wbFdrZnB5WWU4S1dMM0MwT2c0R0FYeE85cUd5S3dyVWVtblBQNFBo?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:35+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock launches Hong Kong tokenized money market fund with HK$10 minimum",
-     "src": "Holder.io",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdkRBU1FpYmxMdWhxRU9fUmZWUnlmb3kzM1RrbzJiLWtxWm8zWFAwSHo1TUJoY1RabzNnWlNDMTQ4Zk1jSlhQbXpfdGJ6T05tODIyU3BHYkhHUDlZb3Vn?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:35+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock Launches Hong Kong Tokenized Fund With A HK$10 Entry Point",
-     "src": "NewsBTC",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWVJRVdwcV9jaGtraUpObW5wLVpENW4yaXlWUFJjLXVsTzhVZkc1cFJCeHVMcFVJUzlXSVFmQ0pFa3F5YXl3b1F1WFQ5UVBNNTktR285WE5vMDczS3dYT0p3YVU1amp6TUlHbU9Wbm5YVHJiVFlOTUVHclFyakVpV096Y2JwT1R2WXfSAY8BQVVfeXFMTmQyNU1CYnpCeEl0Q3Y2YnBiMHFfTlFsZUt2R3E5RkxXRGpCQ1o1eUliTFgwd3hMbGJaRk92SFFGMXY1X1o0N2c4QVdJUjFsTUg4TGlrVE9VdlA4ZlgxcHZUYVNHM0p5SDJiNnJxQTQ2WkQtRXp0NW5CZjlsdHg2TDExZG8xR2JyUWVQc0dGOTg?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T22:37+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "BlackRock launches $100m HKD tokenized MMF with Ant Intl, StanChart as investors",
-     "src": "Ledger Insights",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVKV19RVDJkMEtTRm1BQ2t4VEs0U3N0RGJlcWVfZUxURGhXMTBSVVV5Rzc3blVXVnlySG9ZU2ZJeUZscDE2dU5sbUJ1M1NoOUlJV2k4NWM1QW5mNm44R0FmcHJjNVIySjBxSlhjenVRVHFKdEVfUWg4TUxZS1MtOGxpODJNbllQM3c3ZUZPUm13R0RjNmo0NlI1TzJNWGpYRkVoU2ZtNFJXcDQzV1pj?oc=5",
+     "title": "Hong Kong Monetary Authority launches digital asset platform for tokenized debt securities",
+     "src": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXhfUXk1bC1neGpOVkJZcXZtdHlBTGhvSG0xUG1uUVlMTndNZHUtaXVaMzRmRGQyUUJtSURUS3BIWkF3elQ5Q09kTm5XY2ZORVNHVVdpYktkVFlGaC1rTEcwV2lidXBSbklmZ3dhNjVhanI4dkNqemNybjhHSmxhNTg0T0JMRFVvR2FMT0h0aV9IMzJ5NERCWl9rTm8?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T04:56+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "数码港区块链与数字资产试点资助计划20现正接受申请聚焦rwa稳定币及agenti",
-   "title": "数码港「区块链与数字资产试点资助计划2.0」现正接受申请聚焦RWA、稳定币及Agentic AI等前沿应用每个获批项目最高资助50万港元",
-   "date": "2026-11-24",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T12:24+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 3,
-   "articles": [
-    {
-     "title": "数码港「区块链与数字资产试点资助计划2.0」现正接受申请聚焦RWA、稳定币及Agentic AI等前沿应用每个获批项目最高资助50万港元",
-     "src": "星島頭條",
-     "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPNnFqV2ZydXY1SXlOSmtGb1NYLV9OZEVZVGxyRnFQOHR2LXM5YmJWS0RiY01hZENaM0xSS0Q4UVZMTUdkTExWYkZ5SXNsTE1QN056czBEVW5LOWxfWVpfWnN5MVhqY2JtVVM2N3pWU3JnWGd0czR0SVlyakdnSFQ0WkhyR2NBTTVKc09weENaZlBNSGE4SWV1TXhnOHd3ckhMS0I4UnQ0VDN4MTFlemRXTHFqMFlxR2gxSmhKbVpqZi1iTEQ3eV84OTc2eHJ3R05kSmdXRkJBNTBCbXlyQlhsSXZ1RGs4empyMDVwV0NzQkE2cGpxX2ZVbXZudmlkSjFOeHRuOTdObTFZa2NLZEJUOWRjVXF6dmJUd3h3R2ttMFhGOVpfS0d3MGIzU2MxZnY3Y0dwNWJnaWQxTUFHR2VPNEZxZUtPeG9KZHd2UVgtOTE3eTdJaWtlWVFpdHB6aGFaa0RGWXQ0Y0ZVcEVaWlFPTl81RFZVYy1aZUJNdXdfdEVkRnhFS1J5bDVRY3dVd1dDa3lpd3dKVUR2OEpmeUhxMHVVSlAyMkNhVzdjTHhLNXpUeHIxNWJzNmtRTktoRi1uYkJ3WWUyYXVVRkg4QXo3cy1QOWUwTHNBdzFzVklDUGUzNDAzakQ5OHNIUzBnU01OamRod0l0R0wzSlc5OWVCNU5LSzA5bzZfTDRiQlF6S2pvSkl2dWxWSWdkZk81YzVKcEt1NXgwU01MMW9ybm5SUFVfaG1adHFXd0c3eFdPaTFmSHcyYXZJVXFWWTZxZWFhaWloRlJwWmhqdTVHZHpmRzc4VXlXYVoxS2l5enVoVHEwVks1ek1WQjhOVkRGRDF4OTEzREFXRVFLX0NhbFVUNmNiZFpZV0NhMkdrRFAtR2Nvd1dmX0c4T0NvNnJHRWxDNm1kN19qMA?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T19:10+08:00",
+     "ts": "2026-11-25T18:05+08:00",
      "via": "Google"
     },
     {
-     "title": "數碼港「區塊鏈與數字資產試點資助計劃2.0」現正接受申請聚焦RWA、穩定幣及Agentic AI等前沿應用每個獲批項目最高資助50萬港元",
-     "src": "星島頭條",
-     "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOaGo5SGZrdzQ1ZVVBaVFRaXduWnNqZ2tCMmlqVExIbXNJM1dmT0xtSWlSdlhBN2RqQUVqQ1RDRlo1eUd3THk0X2R5UFpIWk54QUo5WmlPQ0J6YW80d1Bfa2FJSmJrbHY3VVF1WktKamRIN3BZeGpXQWIwczU0bDUweWN6MVl6ZzdiaTVXX1Z6OGxvQlhQaG04eEZ6WjdtZkRDd2NhaGdlUzdSOEN5WHBrR2JFUkJWYXBuWldwaWxkYXRRLWhoQnJzMFhlY0ljU29fTTlsNTNlWnJaZmtqeS1tUTJZbHVjUERQd2VPdHFzTzNmQ29XSU50MTVWRUJnRGs4Wm5IVmNfZTZWalFyLUt3bWdScU5TTG80c1FzanpUa21Yc0UxV2dvSkhwU1VQb1c0U0xXcXZBNG9haXhrYlEycURWRUp3LVBMdk9Gek1nejRuUWVoVEt1TF9OcV9RWnVfWmFURlE0Z1lLUWh6X1dfNlQwbnFsSS1za0k1VXpwdi12TV81ZV92eWpnUXFCd3BqZExMTjJlYXVsWG4xMjdDM0ppSVlrakZqZEI3VVpVMGJoQTVRYzhyYm9INGNrNFpScS15T2FwNURvMlNMVGxyUGprWFlydWd5UXZsS0ZmbWNmZnhRMnZQdHZfTXBkUnpBQ284Wmp4Y1VFaV9yVkJFRmhQamRIZGp1U29jT3VoTTBmOE02MWlQdlRoMVVlREhWVk9WNmxzTkMxV3FVcjFFYm50X285ZkMxbVpDZlZMeWxWaTJYNG10VC1yaFUzdXhNZXJRaDE5TmZmOXJjU29BQ3NHUmFFQVEyNkZQSDNuTTl2QlRXZ0dkdG1EdUdVODNackdsTFV0OXhqVmFKVkVKN3duZFowSlY2MlRieThjTlBGaEpEX2I4a1pkTlU?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T19:10+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "香港开放区块链与数字资产试点资助计划2.0申请，聚焦稳定币、智能体AI与链上金融等",
-     "src": "移动支付网",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CMEJaNlBSeElmVUt3anp4ZGtEWFdOX3U2M2dUT0dTVzlQOS1XODNCT0xwWFFjMlJqbGN3dC13STF5cm01aVV5REdmbFNMNmlpQ2tjbXl5M0YzbmtidWhPYWtYMA?oc=5",
+     "title": "Hong Kong launches blockchain-based digital asset platform for tokenized bond settlement",
+     "src": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwdTAtRktWMnhRVW03aEhnbjExcUNqU2NRd3ZINk94NXozNHJObThsX0VpWkhOYmtDSjdjNFZwWXJYcUg2MXpvZFE0MU5PbmQ0T2RVLXY1VnpJQUZxT2QwZk5NT1FyMnhJeWFQV2xsLWszel9VVWFjNG9jcVFzZw?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T12:24+08:00",
+     "ts": "2026-11-25T16:56+08:00",
      "via": "Google"
     },
     {
-     "title": "數碼港區塊鏈資助計劃2.0接受申請 聚焦RWA、穩定幣及AI金融應用",
-     "src": "Singtaousa",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUxHbi12STJaYXFybWtDSjNOcVA4Y2JSdVVQdU8tWjVBemRQTGw3ejBVVEY5bUR2M3F2WjRvRmF4c2R2cGpqX2thNURDLWFOV090bTFaQmtmQnpnSHMzS1RpelotSjdaTmNRWkpaZTVFTHVyY0d6OEloTkJiSjRLUUlWS1ZIdUJ2S3M4SndxdzAzZVk0X05OUEhn?oc=5",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T04:52+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "香港法案拟要求银行提供加密服务前须向证监会登记",
-   "title": "香港法案拟要求银行提供加密服务前须向证监会登记",
-   "date": "2026-11-24",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T08:44+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "香港法案拟要求银行提供加密服务前须向证监会登记",
-     "src": "WEEX",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQm1OQi1kXzV4TUFpT3pxTTdOQl8zaFZmb3Y4M2tUc0dKRHZCODB1eUpWYjJXUjFTUkFKc25NY2szMFd1TDJMcmNwV0ltWEJENl94bC0yeDZsQnB6UzBKdkg3SDdTUDdnQkhKek5ZaE85aXRmcDBCRGJNdTEzV1ZMMFVsYnJBYnROOEJGdjR2ekRQanYtNm5kZGwtNkJfeDZuMmRSUkFzUWl2LU8zN2tKT2hDNzhxM3BXU25IRzl6ZFp4NnVnSkZIVzZ2U2xsR1I2X3o4NmVpTmZiamc?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T17:59+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "香港拟扩大虚拟资产监管范围，银行提供加密托管等服务前须向证监会注册",
-     "src": "腾讯网",
-     "url": "https://news.qq.com/rain/a/20261125A04G9200",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T08:44+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hashkeyexchangeannouncesusatstablecoinli",
-   "title": "HashKey Exchange announces USAT stablecoin listing and spot trading launch",
-   "date": "2026-11-24",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T14:23+08:00",
-   "topics": [
-    "竞品"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "HashKey Exchange announces USAT stablecoin listing and spot trading launch",
-     "src": "tradersunion",
-     "url": "https://tradersunion.com/news/brokers-news/show/4405894-hashkey-exchange-lists-usat-stablecoin/",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T23:59+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "HashKey Exchange announces USAT stablecoin listing and spot trading launch",
+     "title": "Hong Kong launches digital debt platform as tokenized securities push expands",
      "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNlRzc1dVdRZUZwaExNWkVPUXRGTVRMWHo5aHJabEQtdVlwa1hNUGh2bUFIanI3TzJmSldIaHMzQl9jOHlkTUl6TXFYOVBkN3F6ZExIeUlBS0FBLU82bkM0WjhReklUY29xSU04RVhSWGp0VzhDeC1sc0lJM3FMN3lCN2w0cHJnMjI4bDF0cWpnczBoZjVmRVRhRQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmVEc3pwaFFYX0V4dVZYdGw2QUhuNXdvVXdEX0VEdm5ILWxYbzh2UVhsWGF3cFpMeHZUQnJTRlhEOWdDZVJTMmlacExQQ0lEV1FqYUxjbHVySWpfcHFmb1JhdE9VWENoX2hmaGRDSlVZeFpqOUJUQmNzRHpFbTA4aC1PakhoYjM3Qmx0dEF4cjQxYnJTVFNhdUhVTQ?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T14:23+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [
-    {
-     "brand": "HashKey",
-     "kind": "竞品",
-     "firms": [
-      {
-       "ce": "BPL992",
-       "en": "Hash Blockchain Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T7",
-        "VATP"
-       ],
-       "va": []
-      },
-      {
-       "ce": "BOP237",
-       "en": "HashKey Capital Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T4",
-        "T9"
-       ],
-       "va": [
-        "VA资管",
-        "VA交易",
-        "VA咨询",
-        "VA引荐"
-       ]
-      }
-     ]
-    }
-   ],
-   "role": "竞品动态"
-  },
-  {
-   "id": "贝莱德香港代币化基金正式登场开放零售与机构投资规模达1亿美元支援港元稳定币hkd",
-   "title": "貝萊德香港代幣化基金正式登場！開放零售與機構投資、規模達 1 億美元，支援港元穩定幣 HKDAP 申贖",
-   "date": "2026-11-24",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T17:24+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "貝萊德香港代幣化基金正式登場！開放零售與機構投資、規模達 1 億美元，支援港元穩定幣 HKDAP 申贖",
-     "src": "動區動趨",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWwxLWNGbmtGcS1WWFdmTkRjenJPNkhwcWVkWVFIWENyV2MwYk1tcnZCRC1UY3dUSjlwWnlTbXpZOWhlek00Z1dzU2daTjQycGZwQW5mdkpKMjhhemhaajVnMzExeE5oWkhNc010QkRCUmdmT0pwSW16VU5DVHJLdzVB?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T21:58+08:00",
+     "ts": "2026-11-25T18:12+08:00",
      "via": "Google"
     },
     {
-     "title": "貝萊德香港首推代幣化基金！規模達 1 億美元、支援港元穩定幣 HKDAP 認購",
-     "src": "區塊客",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVFQNWxMRmlVTHJucHBFZXNQeGVmeWpKaXMxVDBYRlhIUGZVMkZKVF9sUGdJMHIwS1VicjhxQnhfTjRFZTdmVEhySHJ6b25Tc0Q1d0xhSnZiMHg5Nm5VRmxhbEREUHQ1dWJmUHh0YU96eXpoTVF4WldseGVNRVdfdUhRWVdMVm5wTE4yeVFXMA?oc=5",
+     "title": "Hong Kong Tokenization Platform Opens for Digital Bond Settlement",
+     "src": "The Coin Republic",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0pUQndjU0kyTXRfSDZyUTFfc01RWFg4WDJUQVdQcGdDT1N0YTJrNHFaSVVoVTdRaXZHaldRUDRsUElDajNJNjJLV01kTkFMU1pQLThPNlBoN1BZUlcwcGJfRHlPdWh2Z2tIUHFHcWtWNE1DMFdqUGM0TGg0NHp1ZnRIX29zQWNnZTF5U0QyM3JZV1BjZHBoRmV3YVBSWmFLRGlqY0tmWGZmVkNxMlHSAbMBQVVfeXFMUGFpYmlSc1Jlb2Z1VFYwLVY1LVZvdDZGdGprTzNWOWtGc0UyNVZLV1B4VDllM1pURU1ZVkVBeFJEVHZPdnQ2SDZrN1NkcTREdUJkbExzWThXOEJFbzVNazhfck1BdUl0YzFRRk5YMTZTU1J2dXA3aHZXcmdQUE5HVU5tXzRXNmlvUE5zWURfRTBKazNzaG00M0FUWVNnYnlINnh0NzVKTHdXTFVoaW1XTjJ0V2M?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T17:24+08:00",
+     "ts": "2026-11-25T21:30+08:00",
      "via": "Google"
     }
    ],
    "sfc": false,
    "hits": [],
-   "role": "资讯"
+   "role": "监管"
   },
   {
    "id": "hashkeycloudpartnerswithokcoinjapantooff",
@@ -2504,24 +2819,23 @@
    "role": "竞品动态"
   },
   {
-   "id": "香港金管局拟要求银行须获书面批准方可持有客户加密资产",
-   "title": "香港金管局拟要求银行须获书面批准方可持有客户加密资产",
+   "id": "香港拟扩大虚拟资产监管范围银行提供加密托管等服务前须向证监会注册",
+   "title": "香港拟扩大虚拟资产监管范围，银行提供加密托管等服务前须向证监会注册",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T03:23+08:00",
+   "ts": "2026-11-25T08:44+08:00",
    "topics": [
-    "监管",
-    "竞品"
+    "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "香港金管局拟要求银行须获书面批准方可持有客户加密资产",
-     "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTW1nWnpWS3cxQV9Ga2JLbENCbXNlUG1EUzMtel9mdjZIcHBBTzRrMTZWRE14Y3JOVEJMMjgwdmdYUHNKZThnTFhHZkpWMHVma1RxbkhuNnlNdmF5WjFvVW1fU25RbTdxczVUUkNYcHRjWGR0YUNhU1VjMlo2ZmM1MTJZT0pMMGxEZHJfN2dmSlJrV1BQNzRlMF9aRTNOSmFiRmh6WXp6RHdVUHRzWnhrZW1VUnJCWjVFM0NxM0hUQmhyMUpkTGc?oc=5",
+     "title": "香港拟扩大虚拟资产监管范围，银行提供加密托管等服务前须向证监会注册",
+     "src": "腾讯网",
+     "url": "https://news.qq.com/rain/a/20261125A04G9200",
      "date": "2026-11-25",
-     "ts": "2026-11-25T03:23+08:00",
-     "via": "Google"
+     "ts": "2026-11-25T08:44+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -2529,22 +2843,23 @@
    "role": "监管"
   },
   {
-   "id": "港元稳定币走向全球香港不能只有发行权",
-   "title": "港元稳定币走向全球，香港不能只有发行权",
+   "id": "香港开放区块链与数字资产试点资助计划20申请聚焦稳定币智能体ai与链上金融等",
+   "title": "香港开放区块链与数字资产试点资助计划2.0申请，聚焦稳定币、智能体AI与链上金融等",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T06:13+08:00",
+   "ts": "2026-11-25T12:24+08:00",
    "topics": [
+    "RWA",
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "港元稳定币走向全球，香港不能只有发行权",
-     "src": "PANews",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFBjZk05bk5FUGRPZEEtZHotaHpnRmFOd3dvaUtJRW5iak4zcjBMYVJnTjhUYWV1SnM2VWI1Y3V3RGd1Z25QX21FRHBtYUcxZTRxTmttWHBzQXF5LVVRTkdNc014V0lhQmJ6c2E0NlR3eWZxcG9vVy02NEhkRHh2Y3dwSV9jdw?oc=5",
+     "title": "香港开放区块链与数字资产试点资助计划2.0申请，聚焦稳定币、智能体AI与链上金融等",
+     "src": "移动支付网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CMEJaNlBSeElmVUt3anp4ZGtEWFdOX3U2M2dUT0dTVzlQOS1XODNCT0xwWFFjMlJqbGN3dC13STF5cm01aVV5REdmbFNMNmlpQ2tjbXl5M0YzbmtidWhPYWtYMA?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T06:13+08:00",
+     "ts": "2026-11-25T12:24+08:00",
      "via": "Google"
     }
    ],
@@ -2577,23 +2892,72 @@
    "role": "监管"
   },
   {
-   "id": "香港金管局推出cmu数字资产平台10家银行首批参与",
-   "title": "香港金管局推出CMU数字资产平台，10家银行首批参与",
+   "id": "稳定币为何能长期存在盘点五大头部稳定币的生存之道",
+   "title": "稳定币为何能长期存在？盘点五大头部稳定币的生存之道",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T17:04+08:00",
+   "ts": "2026-11-25T15:37+08:00",
    "topics": [
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "香港金管局推出CMU数字资产平台，10家银行首批参与",
-     "src": "移动支付网",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tMzJjcEkxNXAtbVVERm1NU1lMQU1fUW4tU0NTbU5ZTTRNdURsVGlsLVpLb3Fnbk9KTnJ5ZFBlVEs3MlRlNmMwcm5STkMyV0trOE1JOFdHVXl4dWhkOG0yLUszdw?oc=5",
+     "title": "稳定币为何能长期存在？盘点五大头部稳定币的生存之道",
+     "src": "币界网",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15UGVILVNRU3VfZkdCbGc2bV94aW5aN1Joak14RDNMaTM3VlZaYjlWc1I4c1Q1QXNyMy0zUTRONTQ1U01selZVTHJIdEZGZjdOblhfbA?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T17:04+08:00",
+     "ts": "2026-11-25T15:37+08:00",
      "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "osl集团发布企业稳定币应用指南助企业制定专属稳定币战略",
+   "title": "OSL集团发布企业稳定币应用指南，助企业制定专属稳定币战略",
+   "date": "2026-11-25",
+   "last": "2026-11-25",
+   "ts": "2026-11-25T14:40+08:00",
+   "topics": [
+    "监管",
+    "竞品"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "OSL集团发布企业稳定币应用指南，助企业制定专属稳定币战略",
+     "src": "FT Markets",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=1330-9885101zh-Hans-6JPDNOCMUT5E7DL9SI0M1QA26Q",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T14:40+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "sbiholdings会长呼吁日本加快推出加密货币分离课税和现货比特币etf称未",
+   "title": "SBI Holdings会长呼吁日本加快推出加密货币分离课税和现货比特币ETF，称未来2至3年须作抉择",
+   "date": "2026-11-25",
+   "last": "2026-11-25",
+   "ts": "2026-11-25T10:45+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "SBI Holdings会长呼吁日本加快推出加密货币分离课税和现货比特币ETF，称未来2至3年须作抉择",
+     "src": "DigitalToday",
+     "url": "https://www.digitaltoday.co.kr/cn/view/130531/sbi-chairman-says-japan-must-hurry-separate-crypto-tax-and-spot-etf-decision-needed-within-2-to-3-years",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T10:45+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -2625,23 +2989,32 @@
    "role": "监管"
   },
   {
-   "id": "hongkongproposesregistrationrequirements",
-   "title": "Hong Kong Proposes Registration Requirements for Crypto Custody Services",
+   "id": "fromstablecointofundshareinsideblackrock",
+   "title": "From stablecoin to fund share inside BlackRock’s Hong Kong cash fund",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T09:00+08:00",
+   "ts": "2026-11-25T17:28+08:00",
    "topics": [
+    "RWA",
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Hong Kong Proposes Registration Requirements for Crypto Custody Services",
-     "src": "kucoin",
-     "url": "https://www.kucoin.com/news/flash/hong-kong-proposes-registration-requirements-for-crypto-custody-services",
+     "title": "From stablecoin to fund share inside BlackRock’s Hong Kong cash fund",
+     "src": "Crypto News",
+     "url": "https://crypto.news/from-stablecoin-to-fund-share-inside-blackrocks-hong-kong-cash-fund/",
      "date": "2026-11-25",
-     "ts": "2026-11-25T09:00+08:00",
+     "ts": "2026-11-25T09:28+08:00",
      "via": "Bing"
+    },
+    {
+     "title": "From stablecoin to fund share inside BlackRock’s Hong Kong cash fund",
+     "src": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnV5WkhEaWVBRVR5S2lFSEdaQWFCMlloTUw5RUc1cnA2dS1IVmtqZl80MVd2bHlndkFsOEpZNmlTWklydy1QTU9fVDRFcXVNYnloYmU3RzBfbFhMQlI0NEVBa1NaRUh3VG9BTVRjS2VtMWVCdkxvdHpSd2dsVmpZcV9wZDk3OUlTYXNHTC1fdHQtUQ?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T17:28+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -2674,52 +3047,62 @@
    "role": "中资券商动态"
   },
   {
-   "id": "sbiandsmfglaunchsolanaventureforstableco",
-   "title": "SBI and SMFG Launch Solana Venture for Stablecoin Payments and Tokenization",
+   "id": "hashkeyexchangeannouncesusatstablecoinli",
+   "title": "HashKey Exchange announces USAT stablecoin listing and spot trading launch",
    "date": "2026-11-25",
    "last": "2026-11-25",
-   "ts": "2026-11-25T13:43+08:00",
+   "ts": "2026-11-25T14:23+08:00",
    "topics": [
     "竞品"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "SBI and SMFG Launch Solana Venture for Stablecoin Payments and Tokenization",
-     "src": "FinanceFeeds",
-     "url": "https://financefeeds.com/sbi-and-smfg-launch-solana-venture-for-stablecoin-payments-and-tokenization/",
+     "title": "HashKey Exchange announces USAT stablecoin listing and spot trading launch",
+     "src": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNlRzc1dVdRZUZwaExNWkVPUXRGTVRMWHo5aHJabEQtdVlwa1hNUGh2bUFIanI3TzJmSldIaHMzQl9jOHlkTUl6TXFYOVBkN3F6ZExIeUlBS0FBLU82bkM0WjhReklUY29xSU04RVhSWGp0VzhDeC1sc0lJM3FMN3lCN2w0cHJnMjI4bDF0cWpnczBoZjVmRVRhRQ?oc=5",
      "date": "2026-11-25",
-     "ts": "2026-11-25T13:43+08:00",
-     "via": "Bing"
+     "ts": "2026-11-25T14:23+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
-  {
-   "id": "osl集团发布企业稳定币应用指南助企业制定专属稳定币战略",
-   "title": "OSL集团发布企业稳定币应用指南，助企业制定专属稳定币战略",
-   "date": "2026-11-25",
-   "last": "2026-11-25",
-   "ts": "2026-11-25T14:40+08:00",
-   "topics": [
-    "竞品"
-   ],
-   "n": 1,
-   "articles": [
+   "hits": [
     {
-     "title": "OSL集团发布企业稳定币应用指南，助企业制定专属稳定币战略",
-     "src": "FT Markets",
-     "url": "https://markets.ft.com/data/announce/detail?dockey=1330-9885101zh-Hans-6JPDNOCMUT5E7DL9SI0M1QA26Q",
-     "date": "2026-11-25",
-     "ts": "2026-11-25T14:40+08:00",
-     "via": "Bing"
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
     }
    ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
+   "role": "竞品动态"
   },
   {
    "id": "osl与mdaq达成合作探索亚洲市场跨境支付业务",
@@ -2799,100 +3182,28 @@
    "role": "资讯"
   },
   {
-   "id": "移动支付网早报1124建行3人收支付罚单香港新增1家可疑虚拟资产交易平台",
-   "title": "移动支付网早报11.24：建行3人收支付罚单，香港新增1家可疑虚拟资产交易平台",
-   "date": "2026-11-24",
-   "last": "2026-11-24",
-   "ts": "2026-11-24T08:40+08:00",
+   "id": "hincopenshighyieldtokenizationonaavehori",
+   "title": "HINC opens high-yield tokenization on Aave Horizon",
+   "date": "2026-11-25",
+   "last": "2026-11-25",
+   "ts": "2026-11-25T17:00+08:00",
    "topics": [
-    "监管"
+    "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "移动支付网早报11.24：建行3人收支付罚单，香港新增1家可疑虚拟资产交易平台",
-     "src": "mpaypass",
-     "url": "https://www.mpaypass.com.cn/news/202611/24084939.html",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T08:40+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "hongkongwantsbankstosecurenewapprovalbef",
-   "title": "Hong Kong wants banks to secure new approval before holding customers’ crypto",
-   "date": "2026-11-24",
-   "last": "2026-11-24",
-   "ts": "2026-11-24T19:00+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Hong Kong wants banks to secure new approval before holding customers’ crypto",
-     "src": "CryptoSlate",
-     "url": "https://cryptoslate.com/hong-kong-wants-banks-to-secure-new-approval-before-holding-customers-crypto/",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T19:00+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "advancedaipoweredcryptoinvestmentresearc",
-   "title": "Advanced AI-Powered Crypto Investment Research Platform",
-   "date": "2026-11-24",
-   "last": "2026-11-24",
-   "ts": "2026-11-24T16:00+08:00",
-   "topics": [
-    "竞品"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Advanced AI-Powered Crypto Investment Research Platform",
-     "src": "SoSoValue",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OcEFJTEJvN2lSV0lBblpGdzlka0N4bTRDYWNiME9hdkR1ODRQNWNHRnFyU05JRTJfd1hjaVJOM3U5OGhwa2c2d2NzSUhmdzhlMmxqWWNraw?oc=5",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T16:00+08:00",
+     "title": "HINC opens high-yield tokenization on Aave Horizon",
+     "src": "Observatorio Blockchain",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2o4OFZTS1piRlVvSk82MWxPRUZZZWZ3T3JacDFQVkw5N2RueGpKQ0ZhU21VQUtRcDZiTEZ1cjRDZ0ZNMmMxOUlTWFpEVTVJcUlyWmtwWUFxTFpJd3VseDFrdGpUUDBhN252Z2xOTmUwbmQ5OGQ3b0FZeDRjNXVqXzR1UUxTQnZUa0VHMTV0ellya0RqN2N5QWI4QjdiTTQ?oc=5",
+     "date": "2026-11-25",
+     "ts": "2026-11-25T17:00+08:00",
      "via": "Google"
     }
    ],
    "sfc": false,
    "hits": [],
    "role": "资讯"
-  },
-  {
-   "id": "newspeechbykelvinwongremarksatlistingcer",
-   "title": "New speech by Kelvin Wong: Remarks at Listing Ceremony of the First Company under the New Uncertificated Securities Market Regime",
-   "date": "2026-11-24",
-   "last": "2026-11-24",
-   "ts": "2026-11-24T10:00+08:00",
-   "topics": [
-    "SFC 其他"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "New speech by Kelvin Wong: Remarks at Listing Ceremony of the First Company under the New Uncertificated Securities Market Regime",
-     "src": "SFC",
-     "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR198",
-     "date": "2026-11-24",
-     "ts": "2026-11-24T10:00+08:00",
-     "via": "SFC"
-    }
-   ],
-   "sfc": true,
-   "hits": [],
-   "role": "监管"
   }
  ]
 }
