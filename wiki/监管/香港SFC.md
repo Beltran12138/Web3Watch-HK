@@ -47,17 +47,17 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-06
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-07
 
 - **[香港证监会出手！Hyperliquid 突遭点名，列入可疑平台名单！](https://www.techub.news/articleDetail/eb948002-23b7-44b1-a3d2-6763ff345e24)** (2026-11-19 | Alpha 88)
 - **[香港计划年底前推出法案扩大加密货币牌照覆盖范围](https://www.techub.news/articleDetail/fbd01000-967a-4a42-bc05-2c399e54b24f)** (2026-11-16 | Alpha 88)
 - **[香港证监会点名 Hyperliquid 列入可疑名单，涉嫌无牌在港揽客？](https://www.techflowpost.com/article/35533)** (2026-11-19 | Alpha 88)
 - **[[SFC] SFC bans Kim Chung Wan for life for serious misconduct](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR195)** (2026-11-17 | Alpha 88)
-- **[[SFC] SFC concludes consultation on further restricting use of misleading names by unregulated entities to protect investors](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR187)** (2026-11-06 | Alpha 88)
 - **[香港证监会拟限制未持牌机构使用误导性名称，监管范围延伸至虚拟资产交易平台](https://www.theblockbeats.info/flash/376075)** (2026-11-07 | Alpha 88)
 - **[MEXC CEO回应美国监管问题：正寻求建设性互动并已启动相关审查](https://www.theblockbeats.info/flash/376127)** (2026-11-07 | Alpha 88)
 - **[香港拟将加密货币牌照规则扩展至经纪商、顾问及托管人](https://www.techub.news/articleDetail/c3d1f7e9-b162-4f05-8643-f24e251a9323)** (2026-11-20 | Alpha 88)
 - **[香港打击虚拟资产业务冒牌宣传：冒称牌照申请人可判监两年，违规使用称衔可罚10万港元](https://www.theblockbeats.info/flash/378499)** (2026-11-21 | Alpha 88)
 - **[香港拟立法打击虚假加密牌照申请，最高可判监禁两年](https://www.techub.news/articleDetail/2c81f078-385d-48e5-a594-7729a34bb7c4)** (2026-11-21 | Alpha 88)
+- **[香港政府公布虚拟资产服务立法修订草案 四类服务纳入证监会监管](https://www.techub.news/articleDetail/7bbbc525-ec52-46da-8e45-a8ab20e033c6)** (2026-11-23 | Alpha 88)
 
 <!-- AUTO_NEWS_END -->
