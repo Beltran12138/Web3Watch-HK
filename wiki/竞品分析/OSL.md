@@ -43,7 +43,7 @@ sources: [OSL官网, SFC公告, BC Group财报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-07
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-08
 
 - **[OSL 集团与华赢证券加强合作，推动香港现货虚拟资产 ETF 实物申购赎回创新服务](https://www.techub.news/articleDetail/66fcccaa-7a1d-4263-9a0d-980ca0904a83)** (2026-11-28 | Alpha 78)
 
