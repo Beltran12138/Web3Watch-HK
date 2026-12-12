@@ -42,11 +42,12 @@ sources: [HashKey官网, SFC公告, 公开媒体报道]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-11
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-12
 
 - **[HashKey将被纳入MSCI全球微型股指数，国际化布局与机构级基础设施持续获认可](https://www.theblockbeats.info/flash/377546)** (2026-11-16 | Alpha 78)
 - **[HashKey Capital携手Epoch推出RWA贸易融资策略，以数字资本联结实体经济](https://www.theblockbeats.info/flash/377891)** (2026-11-18 | Alpha 78)
 - **[HSK Chain and Base Collaborate to Connect Asia’s Premier Onchain Asset with Global Liquidity](https://group.hashkey.com/en/hsk-chain-and-base-collaborate-to-connect-asias-premier-onchain-asset-with-global-liquidity/)** (2026-11-18 | Alpha 78)
+- **[HashKey Exchange 获 CoinDesk 交易所评级 A 级，全球排名第 11](https://www.techub.news/articleDetail/6b5d382e-cab4-4026-8941-d23e24a5bc2e)** (2026-12-11 | Alpha 78)
 - **[HashKey Exchange 成为高腾比特币 ETF 子托管人，该 ETF 今日在港交所上市](https://www.techub.news/articleDetail/3e194f79-beb2-4132-a046-24fb11bddce6)** (2026-11-20 | Alpha 78)
 - **[HashKey to Be Included in the MSCI Global Micro Cap Indexes, Gaining Broader Recognition with Its International Footprint and Institutional-Grade Infrastructure](https://group.hashkey.com/en/hashkey-to-be-included-in-the-msci-global-micro-cap-indexes-gaining-broader-recognition-with-its-international-footprint-and-institutional-grade-infrastructure/)** (2026-11-18 | Alpha 75)
 - **[HashKey On-Chain and Olea Partner to Tokenize Trade Receivables and Advance On-Chain Trade Finance](https://group.hashkey.com/en/hashkey-on-chain-and-olea-partner-to-tokenize-trade-receivables-and-advance-on-chain-trade-finance/)** (2026-11-18 | Alpha 72)
