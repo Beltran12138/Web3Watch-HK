@@ -47,7 +47,7 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-18
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-19
 
 - **[香港证监会出手！Hyperliquid 突遭点名，列入可疑平台名单！](https://www.techub.news/articleDetail/eb948002-23b7-44b1-a3d2-6763ff345e24)** (2026-11-19 | Alpha 88)
 - **[香港证监会点名 Hyperliquid 列入可疑名单，涉嫌无牌在港揽客？](https://www.techflowpost.com/article/35533)** (2026-11-19 | Alpha 88)
