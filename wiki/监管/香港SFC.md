@@ -49,8 +49,6 @@ sources: [SFC官网, 官方通告, 政府公报]
 
 > 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-19
 
-- **[香港证监会出手！Hyperliquid 突遭点名，列入可疑平台名单！](https://www.techub.news/articleDetail/eb948002-23b7-44b1-a3d2-6763ff345e24)** (2026-11-19 | Alpha 88)
-- **[香港证监会点名 Hyperliquid 列入可疑名单，涉嫌无牌在港揽客？](https://www.techflowpost.com/article/35533)** (2026-11-19 | Alpha 88)
 - **[香港拟将加密货币牌照规则扩展至经纪商、顾问及托管人](https://www.techub.news/articleDetail/c3d1f7e9-b162-4f05-8643-f24e251a9323)** (2026-11-20 | Alpha 88)
 - **[香港打击虚拟资产业务冒牌宣传：冒称牌照申请人可判监两年，违规使用称衔可罚10万港元](https://www.theblockbeats.info/flash/378499)** (2026-11-21 | Alpha 88)
 - **[香港拟立法打击虚假加密牌照申请，最高可判监禁两年](https://www.techub.news/articleDetail/2c81f078-385d-48e5-a594-7729a34bb7c4)** (2026-11-21 | Alpha 88)
@@ -59,5 +57,7 @@ sources: [SFC官网, 官方通告, 政府公报]
 - **[香港证监会点名无牌虚拟资产平台 Ju.com 聚币](https://www.techub.news/articleDetail/fa9ec64d-3072-4b0a-9af2-9e502548cd71)** (2026-12-02 | Alpha 88)
 - **[[SFC] SFC issues restriction notice to DA YUE Financial Group Limited](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197)** (2026-11-23 | Alpha 85)
 - **[香港证监会发布虚拟资产服务提供者反洗钱及恐怖融资通函](https://www.techub.news/articleDetail/18ba0517-0a2a-4e32-bc12-00f7103b1d5a)** (2026-11-20 | Alpha 85)
+- **[[SFC] SFC bans Pun Ko Fung for life for serious misconduct](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR213)** (2026-12-15 | Alpha 85)
+- **[加密早报：DeepSeek 千亿级融资落地，香港证监会将 Hyperliquid 列入可疑警示名单](https://www.techflowpost.com/article/35541)** (2026-11-20 | Alpha 82)
 
 <!-- AUTO_NEWS_END -->
