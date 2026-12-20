@@ -47,17 +47,17 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-19
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-20
 
-- **[香港拟将加密货币牌照规则扩展至经纪商、顾问及托管人](https://www.techub.news/articleDetail/c3d1f7e9-b162-4f05-8643-f24e251a9323)** (2026-11-20 | Alpha 88)
 - **[香港打击虚拟资产业务冒牌宣传：冒称牌照申请人可判监两年，违规使用称衔可罚10万港元](https://www.theblockbeats.info/flash/378499)** (2026-11-21 | Alpha 88)
 - **[香港拟立法打击虚假加密牌照申请，最高可判监禁两年](https://www.techub.news/articleDetail/2c81f078-385d-48e5-a594-7729a34bb7c4)** (2026-11-21 | Alpha 88)
 - **[香港政府公布虚拟资产服务立法修订草案 四类服务纳入证监会监管](https://www.techub.news/articleDetail/7bbbc525-ec52-46da-8e45-a8ab20e033c6)** (2026-11-23 | Alpha 88)
 - **[香港洗黑钱修法将明确定义监管虚拟资产，短期内提交立法会审议](https://www.techub.news/articleDetail/ef4e0804-f055-4609-b0f9-051c78dcfb77)** (2026-11-25 | Alpha 88)
 - **[香港证监会点名无牌虚拟资产平台 Ju.com 聚币](https://www.techub.news/articleDetail/fa9ec64d-3072-4b0a-9af2-9e502548cd71)** (2026-12-02 | Alpha 88)
 - **[[SFC] SFC issues restriction notice to DA YUE Financial Group Limited](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197)** (2026-11-23 | Alpha 85)
-- **[香港证监会发布虚拟资产服务提供者反洗钱及恐怖融资通函](https://www.techub.news/articleDetail/18ba0517-0a2a-4e32-bc12-00f7103b1d5a)** (2026-11-20 | Alpha 85)
 - **[[SFC] SFC bans Pun Ko Fung for life for serious misconduct](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR213)** (2026-12-15 | Alpha 85)
-- **[加密早报：DeepSeek 千亿级融资落地，香港证监会将 Hyperliquid 列入可疑警示名单](https://www.techflowpost.com/article/35541)** (2026-11-20 | Alpha 82)
+- **[吴杰庄：香港法币稳定币法案正在立法会审议，OTC 及托管牌照立法拟年底启动](https://www.techub.news/articleDetail/7665ba3f-b239-42ce-b339-69cb347d035e)** (2026-12-08 | Alpha 82)
+- **[[SFC] SFC suspends dealings in ContiOcean shares over suspected IPO rigging](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR208)** (2026-12-07 | Alpha 78)
+- **[美民主党议员要求调查特朗普家族加密项目WLFI，并暂缓其银行牌照最终审批](https://www.theblockbeats.info/flash/381111)** (2026-12-04 | Alpha 78)
 
 <!-- AUTO_NEWS_END -->

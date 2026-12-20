@@ -42,11 +42,9 @@ sources: [HashKey官网, SFC公告, 公开媒体报道]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-19
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-20
 
 - **[HashKey Exchange 获 CoinDesk 交易所评级 A 级，全球排名第 11](https://www.techub.news/articleDetail/6b5d382e-cab4-4026-8941-d23e24a5bc2e)** (2026-12-11 | Alpha 78)
-- **[HashKey Exchange 成为高腾比特币 ETF 子托管人，该 ETF 今日在港交所上市](https://www.techub.news/articleDetail/3e194f79-beb2-4132-a046-24fb11bddce6)** (2026-11-20 | Alpha 78)
 - **[HashKey Group Wins Excellence Award for GF Token Project at the 2026 Cross-Border Finance and Financial Innovation Service Awards, Earning Industry Recognition for Its End-to-End Tokenised Securities](https://group.hashkey.com/en/hashkey-group-wins-excellence-award-for-gf-token-project-at-the-2026-cross-border-finance-and-financial-innovation-service-awards-earning-industry-recognition-for-its-end-to-end-tokenised-securities/)** (2026-12-11 | Alpha 72)
-- **[GaoTeng Bitcoin ETF Lists on HKEX with Institutional-Grade Custody from HashKey Exchange](https://group.hashkey.com/en/gaoteng-bitcoin-etf-lists-on-hkex-with-institutional-grade-custody-from-hashkey-exchange/)** (2026-11-20 | Alpha 72)
 
 <!-- AUTO_NEWS_END -->
