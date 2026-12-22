@@ -47,7 +47,7 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-22
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-23
 
 - **[香港政府公布虚拟资产服务立法修订草案 四类服务纳入证监会监管](https://www.techub.news/articleDetail/7bbbc525-ec52-46da-8e45-a8ab20e033c6)** (2026-11-23 | Alpha 88)
 - **[香港洗黑钱修法将明确定义监管虚拟资产，短期内提交立法会审议](https://www.techub.news/articleDetail/ef4e0804-f055-4609-b0f9-051c78dcfb77)** (2026-11-25 | Alpha 88)
