@@ -47,17 +47,17 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-23
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-24
 
-- **[香港政府公布虚拟资产服务立法修订草案 四类服务纳入证监会监管](https://www.techub.news/articleDetail/7bbbc525-ec52-46da-8e45-a8ab20e033c6)** (2026-11-23 | Alpha 88)
 - **[香港洗黑钱修法将明确定义监管虚拟资产，短期内提交立法会审议](https://www.techub.news/articleDetail/ef4e0804-f055-4609-b0f9-051c78dcfb77)** (2026-11-25 | Alpha 88)
 - **[香港证监会点名无牌虚拟资产平台 Ju.com 聚币](https://www.techub.news/articleDetail/fa9ec64d-3072-4b0a-9af2-9e502548cd71)** (2026-12-02 | Alpha 88)
-- **[[SFC通函] Circular to intermediaries, SFC-licensed virtual asset service providers and associated entities – Reporting and notification of cybersecurity incidents](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC87)** (2026-12-21 | Alpha 88)
+- **[[SFC通函] Circular on examination requirements for licensed individuals engaging in virtual asset-related activities](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC76)** (2026-12-23 | Alpha 88)
 - **[[SFC通函] Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtua](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88)** (2026-12-21 | Alpha 88)
 - **[[SFC通函] Circular to licensed corporations – Safeguarding internet trading systems, monitoring client transactions and responding to and reporting suspicious transactions](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC89)** (2026-12-21 | Alpha 88)
+- **[[SFC通函] Circular to intermediaries, SFC-licensed virtual asset service providers and associated entities – Reporting and notification of cybersecurity incidents](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC87)** (2026-12-21 | Alpha 88)
 - **[香港证监会要求加密经纪商暂停提款，除非满足安全措施](https://www.techub.news/articleDetail/3646c6c8-ac8f-4bab-813f-83a1e4ccfb69)** (2026-12-21 | Alpha 88)
-- **[[SFC] SFC issues restriction notice to DA YUE Financial Group Limited](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197)** (2026-11-23 | Alpha 85)
+- **[香港证监会披露虚拟资产券商年内发生6起网安事故，部分从业者被要求放弃圣诞假防黑客](https://www.theblockbeats.info/flash/384311)** (2026-12-23 | Alpha 88)
+- **[香港证监会强化虚拟资产从业人员资质要求，现有持牌机构原则上须于6个月内满足新规](https://www.theblockbeats.info/flash/384438)** (2026-12-23 | Alpha 88)
 - **[[SFC] SFC bans Pun Ko Fung for life for serious misconduct](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR213)** (2026-12-15 | Alpha 85)
-- **[吴杰庄：香港法币稳定币法案正在立法会审议，OTC 及托管牌照立法拟年底启动](https://www.techub.news/articleDetail/7665ba3f-b239-42ce-b339-69cb347d035e)** (2026-12-08 | Alpha 82)
 
 <!-- AUTO_NEWS_END -->
