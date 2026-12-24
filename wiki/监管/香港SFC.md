@@ -47,7 +47,7 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-24
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-25
 
 - **[香港洗黑钱修法将明确定义监管虚拟资产，短期内提交立法会审议](https://www.techub.news/articleDetail/ef4e0804-f055-4609-b0f9-051c78dcfb77)** (2026-11-25 | Alpha 88)
 - **[香港证监会点名无牌虚拟资产平台 Ju.com 聚币](https://www.techub.news/articleDetail/fa9ec64d-3072-4b0a-9af2-9e502548cd71)** (2026-12-02 | Alpha 88)
