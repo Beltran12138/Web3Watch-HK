@@ -47,7 +47,7 @@ sources: [SFC官网, 官方通告, 政府公报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-30
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-31
 
 - **[香港证监会点名无牌虚拟资产平台 Ju.com 聚币](https://www.techub.news/articleDetail/fa9ec64d-3072-4b0a-9af2-9e502548cd71)** (2026-12-02 | Alpha 88)
 - **[[SFC通函] Circular on examination requirements for licensed individuals engaging in virtual asset-related activities](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC76)** (2026-12-23 | Alpha 88)

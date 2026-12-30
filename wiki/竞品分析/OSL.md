@@ -43,8 +43,8 @@ sources: [OSL官网, SFC公告, BC Group财报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-28
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2026-12-31
 
-- **[OSL 集团与华赢证券加强合作，推动香港现货虚拟资产 ETF 实物申购赎回创新服务](https://www.techub.news/articleDetail/66fcccaa-7a1d-4263-9a0d-980ca0904a83)** (2026-11-28 | Alpha 78)
+- **[OSL 与 Anchorage Digital Bank 推出合规稳定币 USDGO，五个月规模从 5000 万美元增至超 10 亿美元](https://www.techub.news/articleDetail/3a6fdb13-4e8a-4391-9233-30a10e202e06)** (2026-12-30 | Alpha 82)
 
 <!-- AUTO_NEWS_END -->
