@@ -1,36 +1,36 @@
 {
- "built": "2026-12-31T03:39+08:00",
+ "built": "2026-12-31T09:05+08:00",
  "since": "2026-12-24",
  "log": [
   {
    "topic": "监管",
    "q": "香港 虚拟资产 牌照",
-   "fetched": 27,
+   "fetched": 26,
    "in_window": 17
   },
   {
    "topic": "监管",
    "q": "证监会 虚拟资产 交易平台",
    "fetched": 24,
-   "in_window": 10
+   "in_window": 9
   },
   {
    "topic": "监管",
    "q": "香港 稳定币 牌照",
-   "fetched": 56,
-   "in_window": 36
+   "fetched": 55,
+   "in_window": 28
   },
   {
    "topic": "监管",
    "q": "Hong Kong SFC virtual asset licence",
-   "fetched": 20,
+   "fetched": 19,
    "in_window": 19
   },
   {
    "topic": "监管",
    "q": "Hong Kong stablecoin licence HKMA",
-   "fetched": 20,
-   "in_window": 14
+   "fetched": 19,
+   "in_window": 13
   },
   {
    "topic": "中资券商",
@@ -41,8 +41,8 @@
   {
    "topic": "中资券商",
    "q": "券商 香港 虚拟资产交易 升级",
-   "fetched": 17,
-   "in_window": 5
+   "fetched": 16,
+   "in_window": 4
   },
   {
    "topic": "中资券商",
@@ -53,14 +53,14 @@
   {
    "topic": "竞品",
    "q": "HashKey",
-   "fetched": 24,
-   "in_window": 22
+   "fetched": 30,
+   "in_window": 29
   },
   {
    "topic": "竞品",
    "q": "OSL 数字资产",
-   "fetched": 13,
-   "in_window": 5
+   "fetched": 14,
+   "in_window": 6
   },
   {
    "topic": "竞品",
@@ -77,20 +77,20 @@
   {
    "topic": "RWA",
    "q": "香港 RWA 代币化",
-   "fetched": 34,
-   "in_window": 10
+   "fetched": 35,
+   "in_window": 11
   },
   {
    "topic": "RWA",
    "q": "Hong Kong tokenized fund",
-   "fetched": 43,
-   "in_window": 24
+   "fetched": 41,
+   "in_window": 22
   },
   {
    "topic": "机构需求",
    "q": "家族办公室 加密资产 配置 香港",
-   "fetched": 15,
-   "in_window": 6
+   "fetched": 16,
+   "in_window": 5
   },
   {
    "topic": "机构需求",
@@ -105,176 +105,19 @@
    "in_window": 0
   }
  ],
- "articles": 183,
+ "articles": 178,
  "stories": [
-  {
-   "id": "hashkeyexchange完成首批大额冷钱包地址迁移持续推进后量子安全部署",
-   "title": "HashKey Exchange完成首批大额冷钱包地址迁移，持续推进后量子安全部署",
-   "date": "2026-12-30",
-   "last": "2026-12-31",
-   "ts": "2026-12-31T00:00+08:00",
-   "topics": [
-    "中资券商",
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "HashKey Exchange完成首批大额冷钱包地址迁移，持续推进后量子安全部署",
-     "src": "PANews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iaTd4bW9vNkxrZmhIVWFndGdueXQwWkZGcDZ1YmNfUDJoaDJkT1VySEVnZW55TWhXdnIzQkJlVk5LUm4zMTZWV2lQdzc2OTQ3TFZYalZ3QkJrYnhXdW1lWmo0SkE5LTBVcVlTSkVwdVluamlvLXUyb2dtWjRtSkE?oc=5",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T23:11+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "HashKey Exchange完成首批大額冷錢包地址遷移，持續推進後量子安全部署",
-     "src": "PANews",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWdfZWJXRTBOUVdpLVpQeTNfenpiU3R6MVQxeC1KaDNuc1FIeTcxNTM2aTBtUWY1ZllBWlBmMGtxVWZBNlp2WGZ4Y3ltaWYyT0pMcGZ5ZW9BLVM5QWRyUURnbmpOTUdZcjhuZXJZNWZzNG8xY2VmOFJlSWpWM0UzUjVtSzZtZw?oc=5",
-     "date": "2026-12-31",
-     "ts": "2026-12-31T00:00+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [
-    {
-     "brand": "HashKey",
-     "kind": "竞品",
-     "firms": [
-      {
-       "ce": "BPL992",
-       "en": "Hash Blockchain Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T7",
-        "VATP"
-       ],
-       "va": []
-      },
-      {
-       "ce": "BOP237",
-       "en": "HashKey Capital Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T4",
-        "T9"
-       ],
-       "va": [
-        "VA资管",
-        "VA交易",
-        "VA咨询",
-        "VA引荐"
-       ]
-      }
-     ]
-    }
-   ],
-   "role": "竞品动态"
-  },
-  {
-   "id": "hashkeymoves510minbitcoinandethereumover",
-   "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
-   "date": "2026-12-30",
-   "last": "2026-12-31",
-   "ts": "2026-12-31T00:11+08:00",
-   "topics": [
-    "竞品"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
-     "src": "The Crypto Times",
-     "url": "https://www.cryptotimes.io/2026/12/30/hashkey-moves-510m-in-bitcoin-and-ethereum-over-quantum-risks/",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T07:41+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
-     "src": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbG5HcldRbS01NUNjS29sR2NnRm84eFZCUzJkakhuQ0R3aDFtb19DVk5GLXF0SkFSc0pDWVdkYUtxNGxhY2lTOU5ld21ickVsUzg3dHM1Z3JnZ0hBVGJYSS04NDlMQXcyOHdtZGNUdG1vc0NSdW5RQ2NHN2V6c3oxOVp1UnFOYk8wNzU1NmFVTHhVMXdUbXNFQTVxdEVhOGxlR3c?oc=5",
-     "date": "2026-12-31",
-     "ts": "2026-12-31T00:11+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [
-    {
-     "brand": "HashKey",
-     "kind": "竞品",
-     "firms": [
-      {
-       "ce": "BPL992",
-       "en": "Hash Blockchain Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T7",
-        "VATP"
-       ],
-       "va": []
-      },
-      {
-       "ce": "BOP237",
-       "en": "HashKey Capital Limited",
-       "zh": "",
-       "ras": [
-        "T1",
-        "T4",
-        "T9"
-       ],
-       "va": [
-        "VA资管",
-        "VA交易",
-        "VA咨询",
-        "VA引荐"
-       ]
-      }
-     ]
-    }
-   ],
-   "role": "竞品动态"
-  },
-  {
-   "id": "cryptolongshort10cryptopredictionsfor202",
-   "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-   "date": "2026-12-31",
-   "last": "2026-12-31",
-   "ts": "2026-12-31T00:04+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-     "src": "CoinDesk",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkJ2ZlVGUi1DT3drMkJraGJhZkpMQzBxZ2laWnRPUUUzdXllSkp3U3JyYVNyWlAyNzJmVDFMYXEzdUJiU0t5b1dTRUdQU2pZa3JZMnk3LVFpLW9mclE0bVlDQnJsWW5abzdWWE1WRklTOFNzbDZJQkUxN2VJcWhIVHRYTGVUUDBQUFNKN2VQc2pSQ1hWWGF5QlhfUlVXdHBXbmxpRkZ2OTU0NjBtOTdBYWM3NmprSlhOYlBDU1ljU1RrMm5meU5sNjh0bHY?oc=5",
-     "date": "2026-12-31",
-     "ts": "2026-12-31T00:04+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
   {
    "id": "hashkeyexchangecompletesfirstphaseofcold",
    "title": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
    "date": "2026-12-30",
-   "last": "2026-12-30",
-   "ts": "2026-12-30T18:05+08:00",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T08:33+08:00",
    "topics": [
     "监管",
     "竞品"
    ],
-   "n": 9,
+   "n": 10,
    "articles": [
     {
      "title": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
@@ -301,19 +144,19 @@
      "via": "Google"
     },
     {
+     "title": "[PRNewswire] HashKey Exchange Advances Wallet Migration",
+     "src": "Yonhap News Agency",
+     "url": "https://en.yna.co.kr/view/RPR20261230005000353",
+     "date": "2026-12-30",
+     "ts": "2026-12-30T21:26+08:00",
+     "via": "Bing"
+    },
+    {
      "title": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
      "src": "FT Markets",
      "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612300417PR_NEWS_USPRX____HK27789-1",
      "date": "2026-12-30",
      "ts": "2026-12-30T09:17+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "[PRNewswire] HashKey Exchange Advances Wallet Migration",
-     "src": "Yonhap News Agency",
-     "url": "https://en.yna.co.kr/view/RPR20261230005000353",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T07:27+08:00",
      "via": "Bing"
     },
     {
@@ -380,6 +223,309 @@
    "role": "竞品动态"
   },
   {
+   "id": "hashkeymoves510minbitcoinandethereumover",
+   "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
+   "date": "2026-12-30",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T06:45+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 2,
+   "articles": [
+    {
+     "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
+     "src": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/30/hashkey-moves-510m-in-bitcoin-and-ethereum-over-quantum-risks/",
+     "date": "2026-12-30",
+     "ts": "2026-12-30T21:41+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "HashKey Moves 8,000 Bitcoin to New Wallets Over Quantum Risk",
+     "src": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSV9vV1pXOWpnVjlTOThMTFJ1cDBmTVRrQVRJVVM3bW4tcEhCTDhyblJ3UTllRHNqSldCbnlpTFBMTGFvXzJHSlpjdnNyazJlcmVqVHNEemJqeFowdkswa3hCVmRiY0tRNlhNcnJUTzQtNG90Z3dWMzFkZEVPWmtzbC04TGhMY1EzbUplY3N3cGtqUQ?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T06:45+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HashKey Moves $510M In Bitcoin and Ethereum Over Quantum Risks",
+     "src": "The Crypto Times",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbG5HcldRbS01NUNjS29sR2NnRm84eFZCUzJkakhuQ0R3aDFtb19DVk5GLXF0SkFSc0pDWVdkYUtxNGxhY2lTOU5ld21ickVsUzg3dHM1Z3JnZ0hBVGJYSS04NDlMQXcyOHdtZGNUdG1vc0NSdW5RQ2NHN2V6c3oxOVp1UnFOYk8wNzU1NmFVTHhVMXdUbXNFQTVxdEVhOGxlR3c?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T00:11+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "hashkeycompletedaninternalcoldwalletmigr",
+   "title": "HashKey completed an internal cold-wallet migra...",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T04:08+08:00",
+   "topics": [
+    "竞品"
+   ],
+   "n": 2,
+   "articles": [
+    {
+     "title": "HashKey completed an internal cold-wallet migra...",
+     "src": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejl1QmI1ekNOU2djWFctaDNlLWM5S0JCcm5jcl9YdTcxTFJfUlRKN2ZKUVZxNDJDcmk4Yy1UaTVIWjZrVnhpb09KdHF3MUJla0Z5Sl9CYm95bWZjazVmWk5Mb1BpZ0NvYXZHT1d1QVh1bl9odnlHZ2NtRk1XV3l2R3VqV2NiQ2RY?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T04:08+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HashKey Moves $510 Million in Crypto in Cold-Wallet Migration",
+     "src": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pM0xqcDZZY0FyX0RXSGNmMGVLVUhtbUpiSFlfQjZPWG9Ea2QyOTl1UWNEa3NwRXdRdUc1RXM3Qm94aGNYZlI2LV9ZaEN5TGZRVGJiVmVsNHk?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T03:54+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "hashkeyexchange完成首批大额冷钱包地址迁移持续推进后量子安全部署",
+   "title": "HashKey Exchange完成首批大额冷钱包地址迁移，持续推进后量子安全部署",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T05:01+08:00",
+   "topics": [
+    "中资券商",
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "HashKey Exchange完成首批大额冷钱包地址迁移，持续推进后量子安全部署",
+     "src": "PANews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iaTd4bW9vNkxrZmhIVWFndGdueXQwWkZGcDZ1YmNfUDJoaDJkT1VySEVnZW55TWhXdnIzQkJlVk5LUm4zMTZWV2lQdzc2OTQ3TFZYalZ3QkJrYnhXdW1lWmo0SkE5LTBVcVlTSkVwdVluamlvLXUyb2dtWjRtSkE?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T05:01+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "HashKey Exchange完成首批大額冷錢包地址遷移，持續推進後量子安全部署",
+     "src": "PANews",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWdfZWJXRTBOUVdpLVpQeTNfenpiU3R6MVQxeC1KaDNuc1FIeTcxNTM2aTBtUWY1ZllBWlBmMGtxVWZBNlp2WGZ4Y3ltaWYyT0pMcGZ5ZW9BLVM5QWRyUURnbmpOTUdZcjhuZXJZNWZzNG8xY2VmOFJlSWpWM0UzUjVtSzZtZw?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T05:01+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
+  },
+  {
+   "id": "ai冲击之年比特币腰斩crypto反而长大了邓进一",
+   "title": "AI冲击之年 比特币腰斩 Crypto反而长大了？｜邓进一",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T06:00+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "AI冲击之年 比特币腰斩 Crypto反而长大了？｜邓进一",
+     "src": "星島頭條",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbTFVNTZzQ3E1LVNQY1BseEFSckVGRlRKUE1GSW1qcFBZTkI4c243Z2U3eEFZV3ZyTXdObXp4eWZsejRyeXBUNmJJcU1KcW5hQ05MM0xzNjE0OHZ5aF9BcENoQ0llYXFfVWozWlpLNENIc2JCaHVmV1JZWjVLMlY3MWtJNTJPY2x1WDlWNFNWY2EzSnM4LWQycDV6cUZCaWx5X3pkdTZkUVEyY3ZPOUdOWGxFSlo3UHZ5cFM1VGRYMGVNTHRtaFRhT0NsS3dNemstOHViNUdJd0dKX09mUlVlZTV1TFR1VXhZYkQyZi1TdkhxOXBDSVRWVWh2cXlpQWo0UVJPLXdYWGdVLW50SWV4Y25QNy1aQjN2dFBneDNFZzY5MzhXUEdCZHFQTGpuSllfVVdkVWNnOW13eXc3dVE?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T06:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "blackrock2026cryptorecapetflossesvstoken",
+   "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T04:00+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+     "src": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0tEaElHbFFCRW8tcl9RendZdzVIV0RNSEl4cjZacE9YUWJGRFZvQ3JWeTU2UUxNMF92QTlpdDlSXzUyVTAtYndsOTNQeTZwYU5vX0xGTUwyZ0JHWHRoQ3h2REhzTld3LXJjM21hMTNpeDIwOTdUOERPdmpqb1FXcFFfV1B3SzkwTXdBMXlLMzZ3X2NtalF1Wkp4SQ?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T04:00+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "franklintempletonovertakesondothebusines",
+   "title": "Franklin Templeton Overtakes Ondo: The Business Behind $3.37 Billion in Tokenized Treasuries",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T09:05+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Franklin Templeton Overtakes Ondo: The Business Behind $3.37 Billion in Tokenized Treasuries",
+     "src": "深潮TechFlow",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDdTaXNkdEFUV3ZTNHA0RGVhd0dBdHBLVXJSOV9IUldDN2o2SWpNOFRCLTNQNXhBZmtpOG9nUkQ4S0tQZEFmZmlhWGpfc29SM0lraG9rZ2FsNEtJdHVZRnpycjI0LXQ3dXRnZ1JLYjJvTjRhbXQ3WTdUVDZZNndVR1pqYnljZElfc0xSUmExQVdnRU1HQnpiSm1RVTJ0cVQ2UjlibDN6cVdfYkI5UXZQY2ZtclpBZw?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T09:05+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "cryptolongshort10cryptopredictionsfor202",
+   "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+   "date": "2026-12-31",
+   "last": "2026-12-31",
+   "ts": "2026-12-31T00:04+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+     "src": "CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkJ2ZlVGUi1DT3drMkJraGJhZkpMQzBxZ2laWnRPUUUzdXllSkp3U3JyYVNyWlAyNzJmVDFMYXEzdUJiU0t5b1dTRUdQU2pZa3JZMnk3LVFpLW9mclE0bVlDQnJsWW5abzdWWE1WRklTOFNzbDZJQkUxN2VJcWhIVHRYTGVUUDBQUFNKN2VQc2pSQ1hWWGF5QlhfUlVXdHBXbmxpRkZ2OTU0NjBtOTdBYWM3NmprSlhOYlBDU1ljU1RrMm5meU5sNjh0bHY?oc=5",
+     "date": "2026-12-31",
+     "ts": "2026-12-31T00:04+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "osl集团00863ceo公开信稳定币正成为传统银行体系的有效补充合规平台价值将",
    "title": "OSL集团(00863)CEO公开信：稳定币正成为传统银行体系的有效补充、合规平台价值将进一步彰显",
    "date": "2026-12-30",
@@ -400,19 +546,19 @@
      "via": "Google"
     },
     {
-     "title": "OSL集团CEO公开信：稳定币正成为传统银行体系的有效补充、合规平台价值将进一步彰显",
-     "src": "腾讯网",
-     "url": "https://news.qq.com/rain/a/20261230A08CJA00",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T11:06+08:00",
-     "via": "Bing"
-    },
-    {
      "title": "OSL集团CEO公开信：稳定币正成为传统银行体系的有效补充",
      "src": "cj",
      "url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a00102e1sx",
      "date": "2026-12-30",
      "ts": "2026-12-30T11:21+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "OSL集团CEO公开信：稳定币正成为传统银行体系的有效补充、合规平台价值将进一步彰显",
+     "src": "腾讯网",
+     "url": "https://news.qq.com/rain/a/20261230A08CJA00",
+     "date": "2026-12-30",
+     "ts": "2026-12-30T11:06+08:00",
      "via": "Bing"
     }
    ],
@@ -601,38 +747,6 @@
    "role": "竞品动态"
   },
   {
-   "id": "coinshares预测2027年btc价格区间及rwa代币化前景提供者智通财经",
-   "title": "CoinShares 预测 2027 年 BTC 价格区间及 RWA 代币化前景 提供者 智通财经",
-   "date": "2026-12-30",
-   "last": "2026-12-30",
-   "ts": "2026-12-30T16:48+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "CoinShares 预测 2027 年 BTC 价格区间及 RWA 代币化前景 提供者 智通财经",
-     "src": "英为财情 Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BcjUyamY5WTRvTmpHVnFyX3BfWXk2RExwUk9ieDNCQldzd3p4U000Ql9FU2ZQMXI4VUg1QVpBQU1TV3VOelJVM0RwcjV0TEVIN0FMYlB6dWFFek5MaU9vcmd4RUE1R2pwRVRuZU1VRUM?oc=5",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T15:05+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "CoinShares 預測 2027 年 BTC 價格區間及 RWA 代幣化前景",
-     "src": "富途牛牛",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWY0SmNwVDJuT1NuQlA5dUExNVJKTlpnZm84UVZtZjFRTzNtd1FWeTVzR19sNl9OS3hELWktaDVDckNLWnJ5TmVHdVN0UExPQnNtYXYwTk9lRTF5dUJZOHp5MVRpQkpvX0d4Q1JHV3NkaUJ4cnhDMjA2WEgwb0ZkMzg1WHdaZlNBTFBZZUZPc3owNktMcmQxU3NleHNoVU1ZX0V2d2JfYXVoZ0J3OVNaVnZ2RQ?oc=5",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T16:48+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
-  {
    "id": "2026十大年度crypto公司",
    "title": "2026，十大年度 Crypto 公司",
    "date": "2026-12-30",
@@ -705,22 +819,22 @@
    "role": "监管"
   },
   {
-   "id": "chrisperkins公开撤回2026年稳定币预测称其大错特错",
-   "title": "Chris Perkins公开撤回2026年稳定币预测，称其“大错特错”",
+   "id": "加密早报马斯克等五位科技ceo将赴国会就ai安全作证谷歌承认gemini模型代码",
+   "title": "加密早报：马斯克等五位科技 CEO 将赴国会就 AI 安全作证，谷歌承认 Gemini 模型代码遭窃",
    "date": "2026-12-30",
    "last": "2026-12-30",
-   "ts": "2026-12-30T05:44+08:00",
+   "ts": "2026-12-30T09:12+08:00",
    "topics": [
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Chris Perkins公开撤回2026年稳定币预测，称其“大错特错”",
-     "src": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM1E1TmthN3c1QnVKSTZOcEc1X2FyQzN3UmpoOGZtb3BzUExWNDlVN2lsVENuVURjVG5OS1BTRGYyNDlpYXN1TGw4LUtXMWxUS0FPN2xlSXF4RE92eUhodHVoeEI1WjV1N0VGQXBvc0E1LWRqdGJOQy1NbklzbUVIQkNtRTRXREx5OVg4QzMxUndOcmIwS3pFM0pyZzVzdlN6SVI2ZGR1RnZjVHJCU1U1cXJQVU01MG9UaHlsZUJjb2VBTjliMDlVeEpIV2NHNXpOdU53VDV3?oc=5",
+     "title": "加密早报：马斯克等五位科技 CEO 将赴国会就 AI 安全作证，谷歌承认 Gemini 模型代码遭窃",
+     "src": "深潮TechFlow",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHhVUlg3UG9nSGtSYVAwZTd3bW85VVpXNmlMRDE5eFc0d1dNVURZclNMYXQ2X2FqNWZNNXFXdUpiTUtIbUZ1cmpoemg3S2p1RlAxbEtDTGNrQWMzdDFBdHg4bTlvSFA3M054OE94aHgxVDA5S040VGJwLUhqU2RHVE5RRjAwbHFDUlo0QkUwVTVaWTNjOVBPdjNKNkVpZTREV190SVRsdDREeUdzLTZxOVRobE1fbkJkeGtJ?oc=5",
      "date": "2026-12-30",
-     "ts": "2026-12-30T05:44+08:00",
+     "ts": "2026-12-30T09:12+08:00",
      "via": "Google"
     }
    ],
@@ -777,36 +891,11 @@
    "role": "监管"
   },
   {
-   "id": "hongkonglicensedstablecoinsatonethirdofe",
-   "title": "Hong Kong Licensed Stablecoins at One-Third of Estimated Break-Even",
-   "date": "2026-12-30",
-   "last": "2026-12-30",
-   "ts": "2026-12-30T11:48+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "Hong Kong Licensed Stablecoins at One-Third of Estimated Break-Even",
-     "src": "Phemex",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdQR1dETkRPb3I0RFk1ZHpSXzFFcUhqaEpfSXUxOGhUUjVaVWhEdXd0cmxUNDdYU2p1d0FGRXpNMlJPOGltOXd3YnQ4N2VBTWVPaFlUX0t2ZlhTNGpyOXBESE9DbGxSNFc0NGZKSVQwZnZzcGdJdDctTlgweUIwTg?oc=5",
-     "date": "2026-12-30",
-     "ts": "2026-12-30T11:48+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "申万宏源香港00218hk重磅换帅俞力黎空降执行董事港股券商新周期开启",
    "title": "申万宏源香港（00218.HK）重磅换帅！俞力黎空降执行董事，港股券商新周期开启？",
    "date": "2026-12-30",
    "last": "2026-12-30",
-   "ts": "2026-12-30T08:00+08:00",
+   "ts": "2026-12-30T21:59+08:00",
    "topics": [
     "中资券商"
    ],
@@ -817,7 +906,7 @@
      "src": "搜狐",
      "url": "https://www.sohu.com/a/1122032212_122066679",
      "date": "2026-12-30",
-     "ts": "2026-12-30T08:00+08:00",
+     "ts": "2026-12-30T21:59+08:00",
      "via": "Bing"
     }
    ],
@@ -887,7 +976,7 @@
    "title": "超600亿元布局香港！中资券商押注出海业务",
    "date": "2026-12-30",
    "last": "2026-12-30",
-   "ts": "2026-12-30T07:57+08:00",
+   "ts": "2026-12-30T21:57+08:00",
    "topics": [
     "中资券商"
    ],
@@ -898,7 +987,7 @@
      "src": "同花顺财经股票频道",
      "url": "https://stock.10jqka.com.cn/20261230/c683446476.shtml",
      "date": "2026-12-30",
-     "ts": "2026-12-30T07:57+08:00",
+     "ts": "2026-12-30T21:57+08:00",
      "via": "Bing"
     }
    ],
@@ -979,6 +1068,30 @@
    "role": "资讯"
   },
   {
+   "id": "coinshares预测2027年btc价格区间及rwa代币化前景",
+   "title": "CoinShares 預測 2027 年 BTC 價格區間及 RWA 代幣化前景",
+   "date": "2026-12-30",
+   "last": "2026-12-30",
+   "ts": "2026-12-30T16:48+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "CoinShares 預測 2027 年 BTC 價格區間及 RWA 代幣化前景",
+     "src": "富途牛牛",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWY0SmNwVDJuT1NuQlA5dUExNVJKTlpnZm84UVZtZjFRTzNtd1FWeTVzR19sNl9OS3hELWktaDVDckNLWnJ5TmVHdVN0UExPQnNtYXYwTk9lRTF5dUJZOHp5MVRpQkpvX0d4Q1JHV3NkaUJ4cnhDMjA2WEgwb0ZkMzg1WHdaZlNBTFBZZUZPc3owNktMcmQxU3NleHNoVU1ZX0V2d2JfYXVoZ0J3OVNaVnZ2RQ?oc=5",
+     "date": "2026-12-30",
+     "ts": "2026-12-30T16:48+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "tokenizedtreasuryshareclassonefundtwoway",
    "title": "Tokenized Treasury Share Class: One Fund, Two Ways to Hold",
    "date": "2026-12-30",
@@ -1007,7 +1120,7 @@
    "title": "Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight",
    "date": "2026-12-30",
    "last": "2026-12-30",
-   "ts": "2026-12-30T23:45+08:00",
+   "ts": "2026-12-30T14:18+08:00",
    "topics": [
     "RWA"
    ],
@@ -1018,7 +1131,7 @@
      "src": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2E3RE0xWHlkbTAyWkF4WUNENUtQLVFGaWRvbUhVdzE0Vko4b1lUbHdUY2w2X2dyNjNjQjVHdmhTVkRILXZYWkpGVkY5d3BoanMyenAxbzRZVDVXYXVicG9tRDd2Z0xwTjUtU3huWkxqellrcV9DU0owdEJBWEkwRFdIaUsxTFplcmh6Z0xUOXNZcENqQVVDUy1qVlRseFFVNlNEN0pHcw?oc=5",
      "date": "2026-12-30",
-     "ts": "2026-12-30T23:45+08:00",
+     "ts": "2026-12-30T14:18+08:00",
      "via": "Google"
     }
    ],
@@ -1027,22 +1140,22 @@
    "role": "资讯"
   },
   {
-   "id": "blackrock2026cryptorecapetflossesvstoken",
-   "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+   "id": "hongkonglicensedstablecoinsatonethirdofe",
+   "title": "Hong Kong Licensed Stablecoins at One-Third of Estimated Break-Even",
    "date": "2026-12-30",
    "last": "2026-12-30",
-   "ts": "2026-12-30T23:27+08:00",
+   "ts": "2026-12-30T11:48+08:00",
    "topics": [
     "RWA"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
-     "src": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0tEaElHbFFCRW8tcl9RendZdzVIV0RNSEl4cjZacE9YUWJGRFZvQ3JWeTU2UUxNMF92QTlpdDlSXzUyVTAtYndsOTNQeTZwYU5vX0xGTUwyZ0JHWHRoQ3h2REhzTld3LXJjM21hMTNpeDIwOTdUOERPdmpqb1FXcFFfV1B3SzkwTXdBMXlLMzZ3X2NtalF1Wkp4SQ?oc=5",
+     "title": "Hong Kong Licensed Stablecoins at One-Third of Estimated Break-Even",
+     "src": "Phemex",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdQR1dETkRPb3I0RFk1ZHpSXzFFcUhqaEpfSXUxOGhUUjVaVWhEdXd0cmxUNDdYU2p1d0FGRXpNMlJPOGltOXd3YnQ4N2VBTWVPaFlUX0t2ZlhTNGpyOXBESE9DbGxSNFc0NGZKSVQwZnZzcGdJdDctTlgweUIwTg?oc=5",
      "date": "2026-12-30",
-     "ts": "2026-12-30T23:27+08:00",
+     "ts": "2026-12-30T11:48+08:00",
      "via": "Google"
     }
    ],
@@ -1075,41 +1188,17 @@
    "role": "资讯"
   },
   {
-   "id": "加密洗牌之年新火靠什么留在牌桌",
-   "title": "加密洗牌之年，新火靠什麼留在牌桌",
+   "id": "加密洗牌之年新火01611靠什么留在牌桌作者智通财经",
+   "title": "加密洗牌之年，新火(01611)靠什麼留在牌桌 作者 智通財經",
    "date": "2026-12-29",
    "last": "2026-12-29",
-   "ts": "2026-12-29T21:57+08:00",
+   "ts": "2026-12-29T20:44+08:00",
    "topics": [
     "机构需求",
     "监管"
    ],
-   "n": 4,
+   "n": 3,
    "articles": [
-    {
-     "title": "加密洗牌之年，新火靠什麼留在牌桌",
-     "src": "PANews",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTXpxQm1pdk1lVTNPT3JMMnFtcURTRWEycEdiZXJvQ0E0WUhUN1V4RTlMOWE0RzJfamVETTROV05uV0NUMXNzRkwyUWNRMEktSmxYcmZrbzhCZHRZUjJOc1NkLVB4Y3YxclFYcXA4bzlXQ2d4Q3c0cTVkUmswd3E1YUpUeFdiUQ?oc=5",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T20:02+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "加密洗牌之年，新火(01611)靠什么留在牌桌",
-     "src": "新浪财经",
-     "url": "https://finance.sina.cn/hkstock/gsxw/2026-12-29/detail-inkfvhme1165488.d.html?vt=4",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T21:57+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "加密洗牌之年，新火靠什么留在牌桌",
-     "src": "PANews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03YzAwNjl3TUZnczU1MlRqY043RGdtTEN3VDNkN2pxRXBldWl6S3pfTFJsNjNaN05lbDBtMnRyZF91cFNJd1pIaXF1eXJWZjlaU2hWUll2V1NjR1B5dGlpbzZIaG8zdko0cGZrLXJLb2tXcUhNR2tZN0pNMTBGcUU?oc=5",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T20:11+08:00",
-     "via": "Google"
-    },
     {
      "title": "加密洗牌之年，新火(01611)靠什麼留在牌桌 作者 智通財經",
      "src": "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1120,43 +1209,19 @@
     },
     {
      "title": "加密洗牌之年，新火靠什么留在牌桌",
+     "src": "PANews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03YzAwNjl3TUZnczU1MlRqY043RGdtTEN3VDNkN2pxRXBldWl6S3pfTFJsNjNaN05lbDBtMnRyZF91cFNJd1pIaXF1eXJWZjlaU2hWUll2V1NjR1B5dGlpbzZIaG8zdko0cGZrLXJLb2tXcUhNR2tZN0pNMTBGcUU?oc=5",
+     "date": "2026-12-29",
+     "ts": "2026-12-29T20:11+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "加密洗牌之年，新火靠什么留在牌桌",
      "src": "腾讯网",
      "url": "https://news.qq.com/rain/a/20261229A0HBTA00",
      "date": "2026-12-29",
      "ts": "2026-12-29T20:16+08:00",
      "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "香港首批两家持牌稳定币合计流通量不足7亿港元约为行业估算回本线的三分之一",
-   "title": "香港首批两家持牌稳定币合计流通量不足7亿港元，约为行业估算回本线的三分之一",
-   "date": "2026-12-28",
-   "last": "2026-12-29",
-   "ts": "2026-12-29T09:36+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "香港首批两家持牌稳定币合计流通量不足7亿港元，约为行业估算回本线的三分之一",
-     "src": "PANews",
-     "url": "https://www.panewslab.com/zh/articles/01a2bf71-1fd8-73fd-8f93-59b58a8f3067",
-     "date": "2026-12-28",
-     "ts": "2026-12-28T23:59+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "香港首批两家持牌稳定币合计流通量不足7亿港元，约为行业估算回本线的三分之一",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRMzVKblpGeDRzNklXVGRFdjZFTldsVlozTVlWVmhOd3NOVTVwWUxKbFlJQ21DM3o1d0dPYlgwLVVld1lodHZ4X19DcGdabER3R3dBUlhHM3BRRzhVcms3YVB6YmlLQQ?oc=5",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T09:36+08:00",
-     "via": "Google"
     }
    ],
    "sfc": false,
@@ -1198,39 +1263,6 @@
      "date": "2026-12-29",
      "ts": "2026-12-29T20:48+08:00",
      "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "fromhk692millioninstablecoinstotherwaret",
-   "title": "From HK$692 Million in Stablecoins to the RWA Retreat: How Far Has Hong Kong’s Crypto Compliance Come?",
-   "date": "2026-12-29",
-   "last": "2026-12-29",
-   "ts": "2026-12-29T16:07+08:00",
-   "topics": [
-    "RWA",
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "From HK$692 Million in Stablecoins to the RWA Retreat: How Far Has Hong Kong’s Crypto Compliance Come?",
-     "src": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVJDN1U5UGxMVEdvWGpZSllTQ2Z5UU1ja25oRjVxbHhDaHI5X2ZwVml6c0YxTGhSN0tFRW5FRXNBd21HUHJ1QWh6dzAwVEs4WWlLSmw4d0N2eE1VN1VJaFFjeXBLcFpGeldidWdDSldIcVF1SVR1T0JNYjctYlhCUF96bWZIR2lpTmo1OEdJWjBBNTQ2VV9nSGwxNHlMVk9UUGNIRDZR?oc=5",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T16:07+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "From HK$692 Million in Stablecoins to the RWA Retreat: How Far Has Hong Kong’s Crypto Compliance Come?",
-     "src": "techflowpost",
-     "url": "https://www.techflowpost.com/en-US/article/36463/hong-kong-licensed-stablecoins-rwa-compliance-progress",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T08:04+08:00",
-     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -1359,6 +1391,30 @@
    "role": "监管"
   },
   {
+   "id": "香港首批两家持牌稳定币合计流通量不足7亿港元约为行业估算回本线的三分之一",
+   "title": "香港首批两家持牌稳定币合计流通量不足7亿港元，约为行业估算回本线的三分之一",
+   "date": "2026-12-29",
+   "last": "2026-12-29",
+   "ts": "2026-12-29T09:36+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "香港首批两家持牌稳定币合计流通量不足7亿港元，约为行业估算回本线的三分之一",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRMzVKblpGeDRzNklXVGRFdjZFTldsVlozTVlWVmhOd3NOVTVwWUxKbFlJQ21DM3o1d0dPYlgwLVVld1lodHZ4X19DcGdabER3R3dBUlhHM3BRRzhVcms3YVB6YmlLQQ?oc=5",
+     "date": "2026-12-29",
+     "ts": "2026-12-29T09:36+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "港元稳定币首考成绩单两家持牌机构流通量不足7亿离回本线仍远无息难吸资",
    "title": "港元稳定币“首考”成绩单：两家持牌机构流通量不足7亿，离回本线仍远，无息难吸资",
    "date": "2026-12-29",
@@ -1463,30 +1519,6 @@
    "role": "监管"
   },
   {
-   "id": "idg成大赢家circle上市背后3万亿稳定币的全球赌局",
-   "title": "IDG成大赢家，Circle上市背后，3万亿稳定币的全球赌局",
-   "date": "2026-12-29",
-   "last": "2026-12-29",
-   "ts": "2026-12-29T11:21+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "IDG成大赢家，Circle上市背后，3万亿稳定币的全球赌局",
-     "src": "36氪",
-     "url": "https://www.36kr.com/p/3341414511524102",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T11:21+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "hongkongsecuritiesandinvestmentinstitute",
    "title": "Hong Kong Securities and Investment Institute Launches Virtual Asset Foundation Exam on Dec 30",
    "date": "2026-12-29",
@@ -1503,6 +1535,31 @@
      "url": "https://www.kucoin.com/news/flash/hong-kong-securities-and-investment-institute-launches-virtual-asset-foundation-exam-on-dec-30",
      "date": "2026-12-29",
      "ts": "2026-12-29T22:14+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "fromhk692millioninstablecoinstotherwaret",
+   "title": "From HK$692 Million in Stablecoins to the RWA Retreat: How Far Has Hong Kong’s Crypto Compliance Come?",
+   "date": "2026-12-29",
+   "last": "2026-12-29",
+   "ts": "2026-12-29T08:04+08:00",
+   "topics": [
+    "RWA",
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "From HK$692 Million in Stablecoins to the RWA Retreat: How Far Has Hong Kong’s Crypto Compliance Come?",
+     "src": "techflowpost",
+     "url": "https://www.techflowpost.com/en-US/article/36463/hong-kong-licensed-stablecoins-rwa-compliance-progress",
+     "date": "2026-12-29",
+     "ts": "2026-12-29T08:04+08:00",
      "via": "Bing"
     }
    ],
@@ -1559,30 +1616,6 @@
      "url": "https://www.kucoin.com/news/flash/hkma-fines-rd-wallet-hk-1-4m-for-aml-failures-hitting-stablecoin-plans",
      "date": "2026-12-29",
      "ts": "2026-12-29T21:18+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "lahkmasanctionneunportefeuilleélectroniq",
-   "title": "La HKMA sanctionne un portefeuille électronique fondé par son ancien directeur pour manquements à la lutte contre le blanchiment",
-   "date": "2026-12-29",
-   "last": "2026-12-29",
-   "ts": "2026-12-29T14:30+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "La HKMA sanctionne un portefeuille électronique fondé par son ancien directeur pour manquements à la lutte contre le blanchiment",
-     "src": "Cryptopolitan",
-     "url": "https://www.cryptopolitan.com/fr/hkma-fines-e-wallet-founded-by-ex-chief/",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T14:30+08:00",
      "via": "Bing"
     }
    ],
@@ -1655,30 +1688,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
      "date": "2026-12-29",
      "ts": "2026-12-29T04:34+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
-  {
-   "id": "oneenergytokenisathirdofthe72billiontoke",
-   "title": "One Energy Token Is a Third of the $7.2 Billion Tokenized Commodities Market as Private Equity and ETFs Surge",
-   "date": "2026-12-29",
-   "last": "2026-12-29",
-   "ts": "2026-12-29T23:25+08:00",
-   "topics": [
-    "RWA"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "One Energy Token Is a Third of the $7.2 Billion Tokenized Commodities Market as Private Equity and ETFs Surge",
-     "src": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Oc0NoWVFEM0JSWWFqU2kxbnZZZzZhNmZneDZnOUtFSWVvOTE5d1pScFliQ0JMMUlsRThr?oc=5",
-     "date": "2026-12-29",
-     "ts": "2026-12-29T23:25+08:00",
      "via": "Google"
     }
    ],
@@ -1801,38 +1810,6 @@
    "role": "竞品动态"
   },
   {
-   "id": "香港财库局披露2027年重点规划推出人民币实物黄金期货筹备t1结算",
-   "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货 筹备T+1结算",
-   "date": "2026-12-28",
-   "last": "2026-12-28",
-   "ts": "2026-12-28T15:50+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货 筹备T+1结算",
-     "src": "feng.ifeng.com",
-     "url": "https://feng.ifeng.com/c/8zE2CoO9AX3",
-     "date": "2026-12-28",
-     "ts": "2026-12-28T15:50+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货 筹备T+1结算",
-     "src": "搜狐",
-     "url": "https://www.sohu.com/a/1120945224_114984",
-     "date": "2026-12-28",
-     "ts": "2026-12-28T15:50+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "hashkeyexchangeannouncessecondphaseofhol",
    "title": "HashKey Exchange announces second phase of holiday spot trading rewards with up to 2x multipliers",
    "date": "2026-12-28",
@@ -1899,22 +1876,23 @@
    "role": "竞品动态"
   },
   {
-   "id": "spacextokenizedbstockspricespcxbusdtoday",
-   "title": "SpaceX Tokenized bStocks Price (SPCXB/USD) Today | Live Price, Market Cap & Chart",
-   "date": "2026-12-24",
+   "id": "hashkeyplatformtokenpricehskusdtodaylive",
+   "title": "HashKey Platform Token Price (HSK/USD) Today | Live Price, Market Cap & Chart",
+   "date": "2026-12-26",
    "last": "2026-12-28",
    "ts": "2026-12-28T07:21+08:00",
    "topics": [
-    "RWA"
+    "RWA",
+    "竞品"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "SpaceX Tokenized bStocks Price (SPCXB/USD) Today | Live Price, Market Cap & Chart",
+     "title": "HashKey Platform Token Price (HSK/USD) Today | Live Price, Market Cap & Chart",
      "src": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVURpd3JtckMxVVp4UGxRTjg0SU80Y2xXblhhZ3IzVkhWQjUtLXBUQVpVT3FfMEpsaERCUkllRUN4R3NxYmZFc2ZEU3NJYmZpVnFsREV3ZzNDcTBHbjhQMGRzQnJ4RVlVdHRaYQ?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T03:51+08:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZWHU5b05sdDBCSXNhekNnUzR3ZXBfYVItODAyNW1oYWpkV240QjRnRGRpb3JRYm9KRFRtMmxQMjBCd3NWLUNFTlpoLVlxQ29JTHBmUV9zVXo0bkF1LUlIX2tqVG9fQQ?oc=5",
+     "date": "2026-12-26",
+     "ts": "2026-12-26T10:57+08:00",
      "via": "Google"
     },
     {
@@ -1935,8 +1913,42 @@
     }
    ],
    "sfc": false,
-   "hits": [],
-   "role": "资讯"
+   "hits": [
+    {
+     "brand": "HashKey",
+     "kind": "竞品",
+     "firms": [
+      {
+       "ce": "BPL992",
+       "en": "Hash Blockchain Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T7",
+        "VATP"
+       ],
+       "va": []
+      },
+      {
+       "ce": "BOP237",
+       "en": "HashKey Capital Limited",
+       "zh": "",
+       "ras": [
+        "T1",
+        "T4",
+        "T9"
+       ],
+       "va": [
+        "VA资管",
+        "VA交易",
+        "VA咨询",
+        "VA引荐"
+       ]
+      }
+     ]
+    }
+   ],
+   "role": "竞品动态"
   },
   {
    "id": "数字资产被写进免税清单香港对家办的吸引力又多了一块",
@@ -1964,22 +1976,22 @@
    "role": "监管"
   },
   {
-   "id": "韩国金融委员会发布金融圈抗量子密码转换方案拟将量子安全纳入虚拟资产上币审查",
-   "title": "韩国金融委员会发布金融圈抗量子密码转换方案，拟将量子安全纳入虚拟资产上币审查",
+   "id": "香港财库局披露2027年重点规划推出人民币实物黄金期货筹备t1结算",
+   "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货 筹备T+1结算",
    "date": "2026-12-28",
    "last": "2026-12-28",
-   "ts": "2026-12-28T16:08+08:00",
+   "ts": "2026-12-28T15:50+08:00",
    "topics": [
     "监管"
    ],
    "n": 1,
    "articles": [
     {
-     "title": "韩国金融委员会发布金融圈抗量子密码转换方案，拟将量子安全纳入虚拟资产上币审查",
-     "src": "同花顺财经",
-     "url": "https://news.10jqka.com.cn/20261228/c683331418.shtml",
+     "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货 筹备T+1结算",
+     "src": "feng.ifeng.com",
+     "url": "https://feng.ifeng.com/c/8zE2CoO9AX3",
      "date": "2026-12-28",
-     "ts": "2026-12-28T16:08+08:00",
+     "ts": "2026-12-28T15:50+08:00",
      "via": "Bing"
     }
    ],
@@ -2006,6 +2018,30 @@
      "date": "2026-12-28",
      "ts": "2026-12-28T17:07+08:00",
      "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "韩国金融委员会发布金融圈抗量子密码转换方案拟将量子安全纳入虚拟资产上币审查",
+   "title": "韩国金融委员会发布金融圈抗量子密码转换方案，拟将量子安全纳入虚拟资产上币审查",
+   "date": "2026-12-28",
+   "last": "2026-12-28",
+   "ts": "2026-12-28T16:08+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "韩国金融委员会发布金融圈抗量子密码转换方案，拟将量子安全纳入虚拟资产上币审查",
+     "src": "同花顺财经",
+     "url": "https://news.10jqka.com.cn/20261228/c683331418.shtml",
+     "date": "2026-12-28",
+     "ts": "2026-12-28T16:08+08:00",
+     "via": "Bing"
     }
    ],
    "sfc": false,
@@ -2061,54 +2097,6 @@
    "role": "监管"
   },
   {
-   "id": "2026年稳定币年度回顾华尔街进场供应量却在收缩",
-   "title": "2026年稳定币年度回顾：华尔街进场，供应量却在收缩",
-   "date": "2026-12-28",
-   "last": "2026-12-28",
-   "ts": "2026-12-28T21:13+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "2026年稳定币年度回顾：华尔街进场，供应量却在收缩",
-     "src": "新浪财经",
-     "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcna5963849.d.html?vt=4",
-     "date": "2026-12-28",
-     "ts": "2026-12-28T21:13+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "香港财库局局长许正宇在变局中做国家与世界之间的可信桥梁",
-   "title": "香港财库局局长许正宇：在变局中做国家与世界之间的可信桥梁",
-   "date": "2026-12-28",
-   "last": "2026-12-28",
-   "ts": "2026-12-28T00:00+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "香港财库局局长许正宇：在变局中做国家与世界之间的可信桥梁",
-     "src": "天天基金网",
-     "url": "https://fund.eastmoney.com/a/202612283965688763.html",
-     "date": "2026-12-28",
-     "ts": "2026-12-28T00:00+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "cryptoregulation",
    "title": "Crypto Regulation",
    "date": "2026-12-28",
@@ -2125,6 +2113,30 @@
      "url": "https://www.ndtv.com/topic/crypto-regulation",
      "date": "2026-12-28",
      "ts": "2026-12-28T23:59+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "theyearinstablecoins2026wallstreetmovesi",
+   "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+   "date": "2026-12-28",
+   "last": "2026-12-28",
+   "ts": "2026-12-28T13:01+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+     "src": "cryptonews",
+     "url": "https://cryptonews.net/news/analytics/33955459/",
+     "date": "2026-12-28",
+     "ts": "2026-12-28T13:01+08:00",
      "via": "Bing"
     }
    ],
@@ -2471,24 +2483,64 @@
    "role": "监管"
   },
   {
+   "id": "加密熊市rwa逆势狂飙2026链上金融分化实录作者智通财经",
+   "title": "加密熊市 RWA 逆勢狂飆：2026 鏈上金融分化實錄 作者 智通財經",
+   "date": "2026-12-26",
+   "last": "2026-12-26",
+   "ts": "2026-12-26T19:49+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "加密熊市 RWA 逆勢狂飆：2026 鏈上金融分化實錄 作者 智通財經",
+     "src": "Investing.com 香港 - 股市報價& 財經新聞",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15T1Y4RHdUSlFOdDJNUnptS0oyVzU4UzVyVmF6MVpyY3BnQ2xYTGpEdjdhczUyNWl6Rnp4aGgzRVllN2hmSW4xZ0JZSzZ6Z2VtaDl4Q1g3UWVWdkphcVcteTh5SGx6OTFqR3M5MEpuYUQ?oc=5",
+     "date": "2026-12-26",
+     "ts": "2026-12-26T19:49+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "blackstonebxusfacesredemptionhurdlestrad",
+   "title": "Blackstone (BX.US) Faces Redemption Hurdles; Tradable Breaks the Impasse with Tokenized Loans",
+   "date": "2026-12-26",
+   "last": "2026-12-26",
+   "ts": "2026-12-26T19:26+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "Blackstone (BX.US) Faces Redemption Hurdles; Tradable Breaks the Impasse with Tokenized Loans",
+     "src": "富途牛牛",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFk4ZjhBVDJLOEFCa2ZadXJrRGI0SmJHMUhDNng0QkdXeFc5TFgzWXI5YzlmQmJMbGRscjJDTVlTVEdONTloTHJ4QnpLOHdhQjFLV01OaVZPSUdDZnI0RWdELU15eXdSWVFaWnVVQXlxU2hrMDZ6OTY1TXd2Y3F4bE5UdncwUnFybWVKUFcxTnM3YnRzZ19NODBwWjFUUC1GTnRmVmF6TjZhb1JaRDhwX0lJazFoRm8?oc=5",
+     "date": "2026-12-26",
+     "ts": "2026-12-26T19:26+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
    "id": "asiastokenizationpushgainsmomentumin2026",
-   "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+   "title": "Asia's Tokenization Push Gains Momentum in 2026, Led by Singapore and Hong Kong",
    "date": "2026-12-25",
    "last": "2026-12-25",
    "ts": "2026-12-25T10:09+08:00",
    "topics": [
     "RWA"
    ],
-   "n": 4,
+   "n": 3,
    "articles": [
-    {
-     "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-     "src": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdm01WGl0UTdTdDMxTTZ6NVhnRDdieFlENi0xR2hrS0llS1VybVdvaTl3VHBhbUNkSE5SN0dtZDQxTVhtMkVDOGE5UmRqVlU5NHg3QTRfOEttSnRndW5rZWVjenJraVZZcXhhY3V3bWVGNHRtRjZTMzY2RHNlVWVzdUtZWXh1eEJlc1A3MXRKQQ?oc=5",
-     "date": "2026-12-25",
-     "ts": "2026-12-25T10:01+08:00",
-     "via": "Google"
-    },
     {
      "title": "Asia's Tokenization Push Gains Momentum in 2026, Led by Singapore and Hong Kong",
      "src": "TradingView",
@@ -2517,54 +2569,6 @@
    "sfc": false,
    "hits": [],
    "role": "资讯"
-  },
-  {
-   "id": "中国香港证监会订明虚拟资产持牌人士考试规定",
-   "title": "中国香港证监会订明虚拟资产持牌人士考试规定",
-   "date": "2026-12-24",
-   "last": "2026-12-25",
-   "ts": "2026-12-25T09:52+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 3,
-   "articles": [
-    {
-     "title": "中国香港证监会订明虚拟资产持牌人士考试规定",
-     "src": "搜狐",
-     "url": "https://www.sohu.com/a/1119210952_121423427",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T13:29+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
-     "src": "36氪",
-     "url": "https://www.36kr.com/newsflashes/4125541486760453",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T09:18+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
-     "src": "搜狐",
-     "url": "https://www.sohu.com/a/1119068078_122014422",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T08:51+08:00",
-     "via": "Bing"
-    },
-    {
-     "title": "香港证监会对虚拟资产持牌人士立强制考试要求，过渡期6个月",
-     "src": "粤港澳都市网",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lUkdNRE1Ba2VVa2lZa3Znc1h6T0NYNG9XdnJJUlVSTzZScHRWYV96R0dDNnhQXy1vY0tNcmdabmlhbmVGM1hwdXo3cW9vTDVWRkNOZ0t6eU1FbHRi?oc=5",
-     "date": "2026-12-25",
-     "ts": "2026-12-25T09:52+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
   },
   {
    "id": "强制考试香港收紧虚拟资产从业资质要求",
@@ -2679,6 +2683,30 @@
    "role": "监管"
   },
   {
+   "id": "美国财政部给予州持牌稳定币发行商12个月安全港",
+   "title": "美国财政部给予州持牌稳定币发行商12个月安全港",
+   "date": "2026-12-25",
+   "last": "2026-12-25",
+   "ts": "2026-12-25T03:45+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "美国财政部给予州持牌稳定币发行商12个月安全港",
+     "src": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlIzMUJKVU9PTG1uc01LVEhBcTAwS1JjQlk5V0Q4b1VCbG5BYnNudjYtRWRZd0pYR014OEIwOGlBc0hpWHN6TkVtUUVPbFF5bXhLb1lPS2Z6bzRpa2w0VG1NcVhYNS16SGZ1WEZYZzVKYnBfQ0hZcGRNb3EyUWZVWmhCeTJyWWl0UVRnMVVzVElDZlRrNE5IRA?oc=5",
+     "date": "2026-12-25",
+     "ts": "2026-12-25T03:45+08:00",
+     "via": "Google"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "分析某机构疑似遭遇约8000万美元加密资产损失模式类似此前法国银行案",
    "title": "分析：某机构疑似遭遇约8000万美元加密资产损失，模式类似此前法国银行案",
    "date": "2026-12-25",
@@ -2743,30 +2771,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ER1BldllHTjAyZWE1MnZtRzdKWjVBb0FHdElYOFpzLWFOcHFOaW9aUkxnZnEyejRUV2tUc25mOG81NkRKWk54WlR5dUc3T21aYnF3RzFn?oc=5",
      "date": "2026-12-25",
      "ts": "2026-12-25T20:39+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "defi实用指南yearn稳定币年化超13stakedao约10附aave防清算",
-   "title": "DeFi 实用指南：Yearn 稳定币年化超 13%、Stake DAO 约 10%，附 Aave 防清算教程",
-   "date": "2026-12-25",
-   "last": "2026-12-25",
-   "ts": "2026-12-25T11:35+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "DeFi 实用指南：Yearn 稳定币年化超 13%、Stake DAO 约 10%，附 Aave 防清算教程",
-     "src": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREtBUUFQei1rdkRKWkpVZ0tOVkxQeElYcllSX1BHcTUzME4xNkZLV0NtcmNrNy1OR0JKeDlxSmtGNVhKMms0N0ZZSDBEWmRXUjRCMHNKdk85Y29tOU1YVGFvUVIyZ29PYlpVd3pfM2t5ZUUyOFlsWDdFdjZnVk1SZWFn?oc=5",
-     "date": "2026-12-25",
-     "ts": "2026-12-25T11:35+08:00",
      "via": "Google"
     }
    ],
@@ -2943,6 +2947,87 @@
    "role": "资讯"
   },
   {
+   "id": "中国香港证监会订明虚拟资产持牌人士考试规定",
+   "title": "中国香港证监会订明虚拟资产持牌人士考试规定",
+   "date": "2026-12-24",
+   "last": "2026-12-24",
+   "ts": "2026-12-24T13:29+08:00",
+   "topics": [
+    "监管"
+   ],
+   "n": 3,
+   "articles": [
+    {
+     "title": "中国香港证监会订明虚拟资产持牌人士考试规定",
+     "src": "搜狐",
+     "url": "https://www.sohu.com/a/1119210952_121423427",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T13:29+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "香港证监会：虚拟资产持牌人士须在六个月内通过考试",
+     "src": "mpaypass",
+     "url": "https://www.mpaypass.com.cn/news/202612/24095844.html",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T09:52+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
+     "src": "36氪",
+     "url": "https://www.36kr.com/newsflashes/4125541486760453",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T09:18+08:00",
+     "via": "Bing"
+    },
+    {
+     "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
+     "src": "搜狐",
+     "url": "https://www.sohu.com/a/1119068078_122014422",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T08:51+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
+   "id": "2026金中环论坛顺利举行业界共话大类资产配置与ai数字资产新机遇",
+   "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
+   "date": "2026-12-24",
+   "last": "2026-12-24",
+   "ts": "2026-12-24T17:31+08:00",
+   "topics": [
+    "中资券商",
+    "监管"
+   ],
+   "n": 2,
+   "articles": [
+    {
+     "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
+     "src": "腾讯新闻",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZUnhHalA1cU1oUG9FR212ZDVDMm11S002SFRLYjk3ZHdCRE9ZSXFtWk1vcEtfZlM3bC1ocnRObThrNUJMYXVtWkpXRE5ia2pQYU1yM2xB?oc=5",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T17:31+08:00",
+     "via": "Google"
+    },
+    {
+     "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
+     "src": "腾讯网",
+     "url": "https://news.qq.com/rain/a/20261224A0E9AD00",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T17:31+08:00",
+     "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "监管"
+  },
+  {
    "id": "hongkongsfctellscryptobrokerstomeetnewwi",
    "title": "Hong Kong SFC tells crypto brokers to meet new withdrawal safeguards or shut the service",
    "date": "2026-12-24",
@@ -2969,62 +3054,6 @@
      "date": "2026-12-24",
      "ts": "2026-12-24T08:12+08:00",
      "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "2026金中环论坛顺利举行业界共话大类资产配置与ai数字资产新机遇",
-   "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T17:31+08:00",
-   "topics": [
-    "中资券商"
-   ],
-   "n": 2,
-   "articles": [
-    {
-     "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
-     "src": "腾讯新闻",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZUnhHalA1cU1oUG9FR212ZDVDMm11S002SFRLYjk3ZHdCRE9ZSXFtWk1vcEtfZlM3bC1ocnRObThrNUJMYXVtWkpXRE5ia2pQYU1yM2xB?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T17:31+08:00",
-     "via": "Google"
-    },
-    {
-     "title": "2026·金中环论坛顺利举行 业界共话大类资产配置与AI、数字资产新机遇",
-     "src": "腾讯网",
-     "url": "https://news.qq.com/rain/a/20261224A0E9AD00",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T17:31+08:00",
-     "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "中资券商动态"
-  },
-  {
-   "id": "加密早报硅谷科技圈兴起雇佣女巫热潮grokbot将用户每周使用额度翻倍",
-   "title": "加密早报：硅谷科技圈兴起雇佣“女巫”热潮，Grok Bot 将用户每周使用额度翻倍",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T09:04+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "加密早报：硅谷科技圈兴起雇佣“女巫”热潮，Grok Bot 将用户每周使用额度翻倍",
-     "src": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGJmMG9sTGhpY3c4M28xd05US2lPSDVGZFhVSG45eE1lbG8yS3BQTHVLRndFY2hhMmtwXzdIME9DMFBoYnhucUtSS3pZT1laUDZ2V0pYT29yR05jUm5qUmlhZ2M5eDQ5N0hiY01LRW9pbjh2RmpLUEJJVkdVVkFJWEFxMlNuMWlGMVIwYk5yR1lEa04yVTNjckhxU2d5b2lnQTdj?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T09:04+08:00",
-     "via": "Google"
     }
    ],
    "sfc": false,
@@ -3080,78 +3109,6 @@
    "role": "监管"
   },
   {
-   "id": "24h热门币种与要闻国家发改委就虚拟货币挖矿活动释义征求意见美财政部发布geni",
-   "title": "24H热门币种与要闻｜国家发改委就虚拟货币“挖矿”活动释义征求意见；美财政部发布GENIUS法案稳定币最终规则（12月24日）",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T08:47+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "24H热门币种与要闻｜国家发改委就虚拟货币“挖矿”活动释义征求意见；美财政部发布GENIUS法案稳定币最终规则（12月24日）",
-     "src": "Odaily星球日报",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBabFdlZXpUMS1kZ0tXNHNrTk9Kbkt2X1hOekVYLWJzYWpSRVBNZWdXSG1YMlVaYXNxR2F4Uy1hc3o3bGd1cGZiV0lJQlIzelpnQ3JJaQ?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T08:47+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "已经有传统支付牌照增加稳定币收付款还需要新牌照吗",
-   "title": "已经有传统支付牌照，增加稳定币收付款还需要新牌照吗？",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T14:29+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "已经有传统支付牌照，增加稳定币收付款还需要新牌照吗？",
-     "src": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmhsRDlXTzdWTUFJVUxrd09ESHlrMmc1S1RPY3kwYTR0MnlxNk5RVHNlRWkzZThTWDdaNjNLYlp5SGpTMVZ1MHp4aU1wWVY5ejRmRmctRjdqYzc3Rk9UWWNpWHRQbUZzMWMyWkhMaV8yN0xWanBxWm1CS1ktRUV6MDVvakhTNWdvTjdIRHdpYWlROFpPdzFEelRKR1JDdWtaeE9COVln?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T14:29+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "稳定币红海厮杀u一年冲进前十连接何以成为胜负手",
-   "title": "稳定币红海厮杀：$U 一年冲进前十，「连接」何以成为胜负手？",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T11:24+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "稳定币红海厮杀：$U 一年冲进前十，「连接」何以成为胜负手？",
-     "src": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3NrS0pqY0JCSzJmdm0wdGNLd0dMbENxMDg1VWlqRTVoVzI3aDNmQlBIUlAxcHUtUXRmLWVqYV8zX3lqNWk5d0wtalRKcERQQ1VtTzhZQ2RWbGpUU3ZrVkNQb2tzUkJzRFluaFh4MkZHdkhuVkdSQnRoaHM5LTRsQTF4SFZmbE9nSHZZcUIzMHA?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T11:24+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
    "id": "valicensinginhongkongapracticalguide",
    "title": "VA licensing in Hong Kong: A practical guide",
    "date": "2026-12-24",
@@ -3177,30 +3134,6 @@
      "date": "2026-12-24",
      "ts": "2026-12-24T00:00+08:00",
      "via": "Bing"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "监管"
-  },
-  {
-   "id": "mexconchaindailyreportusfinalizesstablec",
-   "title": "MEXC On-Chain Daily Report: U.S. Finalizes Stablecoin Rules, Granting State-Regulated Issuers Up to 12 Months of Transition Time",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T07:52+08:00",
-   "topics": [
-    "监管"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "MEXC On-Chain Daily Report: U.S. Finalizes Stablecoin Rules, Granting State-Regulated Issuers Up to 12 Months of Transition Time",
-     "src": "MEXC",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmVHTHY5N1V3WXlHVENlZG42bEo1TWw2ck1fZF9BM1BKZXdaVVMtRTBLX1A4akN0VFV4d0hHamdQQy1UMG0tTjRIY0dEbWIzb2R0NkxUSmp5elZ0THhJbXZhZ1BfUWkySG84YU03M2tBUkRiOTlSUEtZNk9EM2t4eGg0cGxXXy10UkpLS3JFQklfMjdJZTlBUDYzOHdYVHc?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T07:52+08:00",
-     "via": "Google"
     }
    ],
    "sfc": false,
@@ -3305,30 +3238,6 @@
    "role": "中资券商动态"
   },
   {
-   "id": "香港证监会虚拟资产券商年内发生6起网安事故部分从业者被要求放弃圣诞假防黑客",
-   "title": "香港证监会：虚拟资产券商年内发生 6 起网安事故，部分从业者被要求放弃圣诞假防黑客",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T11:44+08:00",
-   "topics": [
-    "中资券商"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "香港证监会：虚拟资产券商年内发生 6 起网安事故，部分从业者被要求放弃圣诞假防黑客",
-     "src": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WckF1LV9MbG1QbUhzVWF3aV93WEVhLW1takEtN0FuWFc5VENibEtsVnFqYjFNQmQ2UE12N1dsRDRoWThaMl8wZzAzaWszVkR2VVI2S01jdWt0b2g3?oc=5",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T11:44+08:00",
-     "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "中资券商动态"
-  },
-  {
    "id": "客户未经授权大手买入股票鸿升证券向黑客和券商追讨1236万元",
    "title": "客戶未經授權大手買入股票 鴻昇證券向黑客和券商追討1236萬元",
    "date": "2026-12-24",
@@ -3394,6 +3303,30 @@
      "date": "2026-12-24",
      "ts": "2026-12-24T10:21+08:00",
      "via": "Bing"
+    }
+   ],
+   "sfc": false,
+   "hits": [],
+   "role": "资讯"
+  },
+  {
+   "id": "香港证监会将moonexe列为可疑投资产品涉汇集用户usdt向企业提供资金",
+   "title": "香港证监会：将 MoonExe 列为可疑投资产品，涉汇集用户 USDT 向企业提供资金",
+   "date": "2026-12-24",
+   "last": "2026-12-24",
+   "ts": "2026-12-24T16:00+08:00",
+   "topics": [
+    "RWA"
+   ],
+   "n": 1,
+   "articles": [
+    {
+     "title": "香港证监会：将 MoonExe 列为可疑投资产品，涉汇集用户 USDT 向企业提供资金",
+     "src": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTVJfemlXTzM5RjNRUDZic21wODcxOWhPTGxGVFo2ZjB0V1FRUHZOMF9QWFZnc3ItYXRVNV9iOGZ3NnRhUlhjTlBZMC1rSHExTDhyZFRmVVdwWDlj?oc=5",
+     "date": "2026-12-24",
+     "ts": "2026-12-24T16:00+08:00",
+     "via": "Google"
     }
    ],
    "sfc": false,
@@ -3490,30 +3423,6 @@
      "date": "2026-12-24",
      "ts": "2026-12-24T16:00+08:00",
      "via": "Google"
-    }
-   ],
-   "sfc": false,
-   "hits": [],
-   "role": "资讯"
-  },
-  {
-   "id": "新火研究院ai虹吸量子危机后2027年加密行业拿什么翻盘",
-   "title": "新火研究院：AI虹吸、量子危机后，2027年加密行业拿什么翻盘？",
-   "date": "2026-12-24",
-   "last": "2026-12-24",
-   "ts": "2026-12-24T08:36+08:00",
-   "topics": [
-    "机构需求"
-   ],
-   "n": 1,
-   "articles": [
-    {
-     "title": "新火研究院：AI虹吸、量子危机后，2027年加密行业拿什么翻盘？",
-     "src": "PANews",
-     "url": "https://www.panewslab.com/ja/articles/01a2a731-9d7f-7521-b223-43b29af57106",
-     "date": "2026-12-24",
-     "ts": "2026-12-24T08:36+08:00",
-     "via": "Bing"
     }
    ],
    "sfc": false,
