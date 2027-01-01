@@ -43,7 +43,7 @@ sources: [OSL官网, SFC公告, BC Group财报]
 <!-- AUTO_NEWS_START -->
 ## 📡 最新动态（自动更新）
 
-> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2027-01-01
+> 来源：Web3Watch-HK · 近30天 Alpha≥60 文章 · 上次更新：2027-01-02
 
 - **[OSL 与 Anchorage Digital Bank 推出合规稳定币 USDGO，五个月规模从 5000 万美元增至超 10 亿美元](https://www.techub.news/articleDetail/3a6fdb13-4e8a-4391-9233-30a10e202e06)** (2026-12-30 | Alpha 82)
 
